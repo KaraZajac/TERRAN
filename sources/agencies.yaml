@@ -1,0 +1,1155 @@
+- id: "epa/1970_reorganization-plan-3"
+  title: "Reorganization Plan No. 3 of 1970"
+  publisher: "US Environmental Protection Agency (archive)"
+  date: "1970-07-09"
+  url: "https://www.epa.gov/archive/epa/aboutepa/reorganization-plan-no-3-1970.html"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "Section 1(b): 'There shall be at the head of the Agency the Administrator', appointed by the President with the Senate's advice and consent; a Deputy Administrator and up to five Assistant Administrators; the transfers to the Administrator include authority to prescribe regulations. The plan sets no term of office."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read sections 1(b)-(d) and 2 of the plan on the EPA archive page. 'No fixed term' is claude's reading of the absence of any term in section 1."
+
+- id: "epa/2026_regional-offices"
+  title: "Regional and Geographic Offices"
+  publisher: "US Environmental Protection Agency"
+  date: "2026-04-10"
+  url: "https://www.epa.gov/aboutepa/regional-and-geographic-offices"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII", "VIII"]
+  supports: "EPA has ten regional offices, 'each of which is responsible for the execution of our programs within several states and territories'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body (last updated 10 April 2026), with the list of regions 1-10."
+
+- id: "epa/2026_budget-and-spending"
+  title: "EPA's Budget and Spending"
+  publisher: "US Environmental Protection Agency"
+  date: "2026-05-01"
+  url: "https://www.epa.gov/planandbudget/budget"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "Enacted budget and workforce by fiscal year: FY2026 $8,816,888,000 and 12,312 FTE; FY2025 $9,135,171,000 and 14,130; FY2024 $9,158,894,000 and 15,130; FY2023 $10,135,433,000 and 15,115; FY1999 $7,590,352,000 and 18,110, the highest workforce in the table; FY1985 12,410 and FY1984 11,420. From FY2017 workforce figures are FTE ceilings rather than actuals."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the table and its footnotes (page last updated 1 May 2026). The peak and the 'lowest since 1984' comparison were computed by claude from the table."
+
+- id: "us/1946_apa-section-553"
+  title: "5 U.S. Code § 553 – Rule making"
+  publisher: "Legal Information Institute, Cornell Law School"
+  date: "1946"
+  url: "https://www.law.cornell.edu/uscode/text/5/553"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "General notice of proposed rule making in the Federal Register; interested persons may participate through 'written data, views, or arguments'; the agency incorporates 'a concise general statement of their basis and purpose'; a substantive rule is published at least 30 days before its effective date, with good-cause exceptions."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read subsections (b)-(d) on LII; the codified text dates from Pub. L. 89-554 (1966), amended 2023."
+
+- id: "federal-register/2026_epa-final-rules-2024-2025"
+  title: "Federal Register API: EPA final and proposed rules published in 2024 and 2025"
+  publisher: "Office of the Federal Register"
+  date: "2026"
+  url: "https://www.federalregister.gov/api/v1/documents.json?per_page=1000&fields[]=title&fields[]=document_number&conditions[agencies][]=environmental-protection-agency&conditions[type][]=RULE&conditions[publication_date][year]=2025"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VII", "VIII"]
+  supports: "EPA published 370 final rules in 2024 and 281 in 2025, and 242 proposed rules in 2025. By claude's count of titles (those beginning 'Air Plan' or naming an implementation plan), 140 of the 2024 final rules (38%) and 120 of the 2025 ones (43%) approved, disapproved, revised or replaced state and local air plans."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Queried the API on 14 October 2026 for type RULE in 2024 and 2025 (titles listed in full) and for type PRORULE in 2025 (count field). The title classification is claude's, by a simple text pattern."
+
+- id: "us/1977_epa-science-advisory-board-act"
+  title: "42 U.S.C. § 4365: Science Advisory Board"
+  publisher: "Legal Information Institute, Cornell Law School"
+  date: "1977-11-08"
+  url: "https://www.law.cornell.edu/uscode/text/42/4365"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "The Administrator 'shall establish a Science Advisory Board which shall provide such scientific advice as may be requested', of at least nine qualified members; proposed criteria documents, standards, limitations or regulations sent to other agencies for review must also go to the Board with the relevant scientific and technical information."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read subsections (a), (b) and (c)(1) on LII (Pub. L. 95-155, 1977, as amended)."
+
+- id: "us/1970_clean-air-act-section-109"
+  title: "42 U.S.C. § 7409 (Clean Air Act § 109): National primary and secondary ambient air quality standards"
+  publisher: "Legal Information Institute, Cornell Law School"
+  date: "1970-12-31"
+  url: "https://www.law.cornell.edu/uscode/text/42/7409"
+  tier: "primary"
+  kind: "law"
+  parts: ["III", "VIII"]
+  supports: "Subsection (d), added in 1977: standards are reviewed at five-year intervals; the Administrator appoints 'an independent scientific review committee composed of seven members including at least one member of the National Academy of Sciences, one physician, and one person representing State air pollution control agencies', which recommends revisions."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read subsection (d)(1)-(2) and the amendment notes on LII."
+
+- id: "lavelle/2025_epa-dismisses-science-advisers"
+  title: "Reset or Purge? Trump EPA Dismisses Agency Science Advisers"
+  authors: ["Marianne Lavelle"]
+  publisher: "Inside Climate News"
+  date: "2025-01-29"
+  url: "https://insideclimatenews.org/news/29012025/trump-epa-dismisses-agency-science-advisers/"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VIII"]
+  supports: "All members of the Science Advisory Board and the Clean Air Scientific Advisory Committee were dismissed by a letter from the acting administrator emailed on Tuesday 28 January 2025, some with two to three years left; EPA called it a 'reset' to 'reverse the politicization' of the previous administration; Biden's EPA chief installed a new CASAC slate in 2021; ozone standards of the first Trump administration were successfully challenged in 2021 partly because EPA had received contrary recommendations from outside advisers."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full article; the dismissal date follows from 'late Tuesday' in an article dated Wednesday 29 January 2025."
+
+- id: "us/1970_clean-air-act-section-110"
+  title: "42 U.S.C. § 7410 (Clean Air Act § 110): State implementation plans"
+  publisher: "Legal Information Institute, Cornell Law School"
+  date: "1970-12-31"
+  url: "https://www.law.cornell.edu/uscode/text/42/7410"
+  tier: "primary"
+  kind: "law"
+  parts: ["VII", "VIII"]
+  supports: "Each state adopts and submits, within 3 years of a new or revised standard, a plan providing for its implementation, maintenance and enforcement (a)(1); the Administrator 'shall promulgate a Federal implementation plan' within 2 years of finding that a state failed to submit, or of disapproving its plan, unless the state first corrects the deficiency (c)(1)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read subsections (a)(1) and (c)(1) on LII."
+
+- id: "epa/2026_npdes-state-program-authority"
+  title: "NPDES State Program Authority"
+  publisher: "US Environmental Protection Agency"
+  date: "2026-08-17"
+  url: "https://www.epa.gov/npdes/npdes-state-program-authority"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VII", "VIII"]
+  supports: "Status table of authorizations under Clean Water Act section 402(b): 47 of the 50 states hold an authorized NPDES permit program (Massachusetts, New Hampshire and New Mexico do not); states may be authorized for some components only, and EPA keeps the rest; EPA almost always keeps authority on tribal lands."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the introduction, the status table and its notes (page last updated 17 August 2026). State count by claude from the table."
+
+- id: "ecos/2025_green-report-state-agency-budgets"
+  title: "Green Report: Status of State Environmental Agency Budgets, Fiscal Years 2020 to 2023"
+  authors: ["Connor MacCartney", "Julia Henderson"]
+  publisher: "Environmental Council of the States"
+  date: "2025-08"
+  url: "https://www.ecos.org/wp-content/uploads/2025/08/Final-ECOS-2020-2023-Budget-Report.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VII", "VIII"]
+  supports: "State environmental agencies, 'rather than the EPA, run more than 90% of the federal environmental programs', through delegation, primacy or authorization; total budgets of the 49 reporting states rose from $14.6 billion in FY2020 to $23.8 billion in FY2023; federal funds averaged 26.3% of state agency budgets over the four years; without sufficient core federal funding, states 'may risk losing their primacy, delegation, or authorization agreements'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the executive summary and Table 1 of the PDF. A watermark garbled the layout text, so the opening sentence was re-read with pdftotext -raw. The 2.4-times comparison with EPA's FY2023 budget is claude's."
+
+- id: "epa/2026_enforcement-results-fy2025-civil"
+  title: "Enforcement and Compliance Assurance Annual Results for FY 2025: Civil Enforcement"
+  publisher: "US Environmental Protection Agency"
+  date: "2026-03-10"
+  url: "https://www.epa.gov/enforcement/enforcement-and-compliance-assurance-annual-results-fy-2025-civil-enforcement"
+  tier: "primary"
+  kind: "web"
+  parts: ["IX"]
+  supports: "In FY2025 EPA completed 2,127 civil enforcement cases, 'the highest in nine years', assessed over $650 million in civil penalties and obtained commitments of over $6.4 billion to return facilities to compliance. The agency's own account."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Opening paragraphs of the page (last updated 10 March 2026)."
+
+- id: "epa/2026_enforcement-results-fy2025-criminal"
+  title: "Enforcement and Compliance Assurance Annual Results for FY 2025: Criminal Enforcement"
+  publisher: "US Environmental Protection Agency"
+  date: "2026-03-10"
+  url: "https://www.epa.gov/enforcement/enforcement-and-compliance-assurance-annual-results-fy-2025-criminal-enforcement"
+  tier: "primary"
+  kind: "web"
+  parts: ["IX"]
+  supports: "Criminal enforcement is 'reserved for the most egregious and intentional violations'; FY2025: 187 new cases opened, 156 defendants charged (the most since 2016), over $600 million in fines, restitution and court-ordered relief. The agency's own account."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Opening paragraphs of the page (last updated 10 March 2026)."
+
+- id: "epa/2026_enforcement-results-fy2025-compliance"
+  title: "Enforcement and Compliance Assurance Annual Results for FY 2025: Compliance Assurance"
+  publisher: "US Environmental Protection Agency"
+  date: "2026-10-01"
+  url: "https://www.epa.gov/enforcement/enforcement-and-compliance-assurance-annual-results-fy-2025-compliance-assurance"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII", "IX"]
+  supports: "In FY2025 EPA conducted over 14,000 compliance monitoring activities and 20 reviews of state programs under the Clean Air Act, Clean Water Act, RCRA and Safe Drinking Water Act; over 1,600 federal and non-federal inspectors, including state and tribal ones, held EPA credentials. The agency's own account."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Section 'Sustaining the national inspector and compliance programs' (page last updated 1 October 2026)."
+
+- id: "us-supreme-court/2024_loper-bright"
+  title: "Loper Bright Enterprises v. Raimondo, No. 22-451 (2024)"
+  publisher: "Supreme Court of the United States"
+  date: "2024-06-28"
+  url: "https://www.supremecourt.gov/opinions/23pdf/22-451_7m58.pdf"
+  tier: "primary"
+  kind: "court"
+  parts: ["VIII", "IX"]
+  supports: "'Chevron is overruled.' Under the APA courts 'must exercise their independent judgment in deciding whether an agency has acted within its statutory authority' and may not defer because a statute is ambiguous; where a statute delegates authority consistent with constitutional limits, courts 'must respect the delegation, while ensuring that the agency acts within it'. Roberts wrote for six justices; Kagan dissented with Sotomayor, and with Jackson in the companion case."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the syllabus, the line-up and the concluding part of the opinion in the slip-opinion PDF."
+
+- id: "dla-piper/2026_slaughter-and-cook"
+  title: "Supreme Court overrules Humphrey's Executor, upholds Federal Reserve independence: Key takeaways from Trump v. Slaughter and Trump v. Cook"
+  authors: ["Samantha Chaifetz", "Peter Karanjia", "Joshua Gardner"]
+  publisher: "DLA Piper"
+  date: "2026-07-02"
+  url: "https://www.dlapiper.com/en-us/insights/publications/2026/07/supreme-court-overrules-humphreys-executor-upholds-federal-reserve-independence"
+  tier: "secondary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "On 29 June 2026 Trump v. Slaughter overruled Humphrey's Executor, making the heads of most independent regulatory agencies removable by the President at will; Trump v. Cook kept a 'substantial threshold' for removing Federal Reserve governors, which 'operates at a deliberate remove from the ordinary political process'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the law-firm alert; the Supreme Court opinions themselves were not opened."
+
+- id: "oecd/2014_governance-of-regulators"
+  title: "The Governance of Regulators (OECD Best Practice Principles for Regulatory Policy)"
+  publisher: "OECD Publishing"
+  date: "2014-07-29"
+  url: "https://doi.org/10.1787/9789264209015-en"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "Independent regulators use a governance board, a commission or a single member; 'a group of decision makers is less likely to be \"captured\" than an individual'; the great majority of independent regulators in OECD countries have a board or commission; stakeholder representation belongs in advisory or consultative committees, not on the governing body; regulators should not set their cost-recovery fees 'without arm's-length oversight'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The DOI landing page returned a bot check; read chapter 3 (principles and pp. 69-71) and the chapter 6 funding principles in the PDF on oecd.org, linked from a Wayback capture of the publication page."
+
+- id: "datla-revesz/2013_deconstructing-independent-agencies"
+  title: "Deconstructing Independent Agencies (and Executive Agencies)"
+  authors: ["Kirti Datla", "Richard L. Revesz"]
+  publisher: "Cornell Law Review"
+  date: "2013"
+  url: "https://scholarship.law.cornell.edu/clr/vol98/iss4/1/"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "Surveys removal protection, multimember structure, partisan balance, budget and congressional-communication authority, litigation and adjudication authority, and finds 'no single feature, structural or functional, that every agency thought of as independent shares-not even the for-cause removal provision'; all agencies fall on a spectrum from more to less independent."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the abstract and introduction in the PDF from Cornell's scholarship repository (98 Cornell L. Rev. 769)."
+
+- id: "hanretty-koop/2013_formal-and-actual-independence"
+  title: "Shall the law set them free? The formal and actual independence of regulatory agencies"
+  authors: ["Chris Hanretty", "Christel Koop"]
+  publisher: "Regulation & Governance"
+  date: "2013-06"
+  url: "https://doi.org/10.1111/j.1748-5991.2012.01156.x"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "Using data on the appointment of chief executives of Western European regulators as a proxy for actual independence from politics, finds formal independence 'an important determinant of actual independence', but the rule of law and the number of veto players matter as well."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Abstract only, via the OpenAlex record (which misnames the second author); authors and volume 7(2): 195-214 from the Crossref record."
+
+- id: "alesina-summers/1993_cbi-macro-performance"
+  title: "Central Bank Independence and Macroeconomic Performance: Some Comparative Evidence"
+  authors: ["Alberto Alesina", "Lawrence H. Summers"]
+  publisher: "Journal of Money, Credit and Banking"
+  date: "1993-05"
+  url: "https://doi.org/10.2307/2077833"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII", "OQ"]
+  supports: "In sixteen OECD countries, politically controlled central banks were more likely to pursue policies leading to high and variable inflation; little evidence that political control affects the level or variability of growth, unemployment or real interest rates."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Abstract only, via the OpenAlex record for the DOI."
+
+- id: "garriga-rodriguez/2020_cbi-inflation-developing"
+  title: "More effective than we thought: Central bank independence and inflation in developing countries"
+  authors: ["Ana Carolina Garriga", "Cesar M. Rodriguez"]
+  publisher: "Economic Modelling"
+  date: "2020"
+  url: "https://doi.org/10.1016/j.econmod.2019.05.009"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII", "OQ"]
+  supports: "Across 118 developing countries, 1980-2013, higher legal central bank independence is associated with lower inflation, more strongly the more democratic a country is."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Abstract only, on IDEAS/RePEc (vol. 85, pp. 87-105)."
+
+- id: "fda/2026_fy2026-operating-plan"
+  title: "FY 2026 FDA Operating Plan"
+  publisher: "US Food and Drug Administration"
+  date: "2026"
+  url: "https://www.fda.gov/media/192236/download?attachment"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "FY2026 final: total program level $7,055.869 million, of which user fees $3,630.219 million and discretionary budget authority $3,425.650 million; human drugs $2,497.984 million, of which user fees $1,813.143 million. Shares of 51% and 73% computed by claude."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the summary table in the PDF linked from FDA's '2026 Budget Summary' page."
+
+- id: "carpenter/2008_drug-review-deadlines"
+  title: "Drug-Review Deadlines and Safety Problems"
+  authors: ["Daniel Carpenter", "Evan James Zucker", "Jerry Avorn"]
+  publisher: "New England Journal of Medicine"
+  date: "2008-03-27"
+  url: "https://doi.org/10.1056/NEJMsa0706341"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "PDUFA deadlines concentrated FDA approvals in the weeks before them; drugs approved in the two months before their deadlines were more likely to be withdrawn for safety reasons (odds ratio 5.5; 95% CI 1.3-27.8) and to carry a later black-box warning (odds ratio 4.4)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Abstract only, via Europe PMC (PMID 18367738); the NEJM page returned a bot check. Volume 358, pp. 1354-1361, from Crossref."
+
+- id: "ema/2026_funding"
+  title: "Funding"
+  publisher: "European Medicines Agency"
+  date: "2026"
+  url: "https://www.ema.europa.eu/en/about-us/how-we-work/governance-reporting/funding"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII", "VIII"]
+  supports: "EMA's 2026 budget is €615.5 million: about 91.5% from fees and charges and 8.2% from the EU contribution; about €240.4 million is to be paid to national competent authorities, which do the scientific evaluation work with EMA (39% of the budget, claude's calculation)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026."
+
+- id: "eca/2025_eu-agencies-2024"
+  title: "Annual report on EU agencies for the financial year 2024"
+  publisher: "European Court of Auditors"
+  date: "2025-09-23"
+  url: "https://fra.europa.eu/sites/default/files/fra_uploads/annual-report-eu-agencies-2024-eca_en.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "In 2024: 43 agencies, €5.3 billion (4% of the EU budget), 17,037 staff at year-end (about 19% of EU staff); twelve agencies partly or fully financed by fees and charges. Staff and budgets: EMA 966 and €491.8 million, ECHA 590 and €126.6 million, ECDC 351 and €93.9 million, EEA 291 and €67.8 million."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the copy hosted by FRA: paras 1.15-1.17 and Figures 1.4-1.6 (budgets are 2024 appropriations)."
+
+- id: "iaea/2026_safeguards-implementation-report-2025"
+  title: "The Safeguards Implementation Report for 2025: Safeguards Statement and Background"
+  publisher: "International Atomic Energy Agency"
+  date: "2026"
+  url: "https://www.iaea.org/sites/default/files/sir-2025.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII", "XII"]
+  supports: "Safeguards applied in 190 States in 2025; 138 had comprehensive agreements and additional protocols, with the conclusion that all nuclear material remained in peaceful activities drawn for 75; States keep records and report under their agreements; verification's Regular Budget appropriation was €171.4 million for 2025 under a zero-real-growth policy since 2020, plus €24.5 million of extrabudgetary spending, while workload rises year on year; no verification in the DPRK since April 2009; after the June 2025 attacks the Agency withdrew its inspectors from Iran, Iran's law suspending cooperation took effect on 2 July 2025, and on 20 November Iran declared the September Cairo agreement terminated."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Safeguards Statement, sections B.1 (Iran, DPRK), B.5 and B.6 on expenditures in the PDF."
+
+- id: "who/2026_how-who-is-funded"
+  title: "How WHO is funded"
+  publisher: "World Health Organization"
+  date: "2026"
+  url: "https://www.who.int/about/funding"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Assessed contributions cover less than 20% of WHO's total budget; the rest is voluntary contributions."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page text, re-read on 14 October 2026; the page shows no date."
+
+- id: "eea/2026_who-we-are"
+  title: "Who we are"
+  publisher: "European Environment Agency"
+  date: "2026"
+  url: "https://www.eea.europa.eu/en/about/who-we-are"
+  tier: "primary"
+  kind: "web"
+  parts: ["III", "VIII"]
+  supports: "With its Eionet network of 32 member and 8 cooperating countries, the EEA informs decision-makers and the public on the environment; 'Compliance and enforcement of EU legislation are beyond our responsibility and are the sole responsibility of the European Commission.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026."
+
+- id: "eu/2006_reach-regulation"
+  title: "Regulation (EC) No 1907/2006 concerning the Registration, Evaluation, Authorisation and Restriction of Chemicals (REACH)"
+  publisher: "Official Journal of the European Union"
+  date: "2006-12-18"
+  url: "http://publications.europa.eu/resource/celex/32006R1907R(01)"
+  tier: "primary"
+  kind: "law"
+  parts: ["VII", "VIII", "IX"]
+  supports: "ECHA adopts dossier-evaluation decisions itself if no member state proposes amendments, or if the Member State Committee then agrees unanimously; otherwise the Commission decides (Art. 51); appeals to ECHA's Board of Appeal have suspensive effect (Arts. 89, 91); the Commission decides authorisations (Art. 64(8)) and restrictions (Art. 73) through committee procedure; member states maintain official controls and set penalties (Arts. 125-126)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The CELLAR url answered 404 to a plain request; read the original OJ L 396 text as the EUR-Lex PDF (CELEX 32006R1907), Arts. 51, 64, 73, 89, 91, 125 and 126."
+
+- id: "ema/2026_authorisation-of-medicines"
+  title: "Authorisation of medicines"
+  publisher: "European Medicines Agency"
+  date: "2026"
+  url: "https://www.ema.europa.eu/en/about-us/what-we-do/authorisation-medicines"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "EMA's committees assess and recommend, but 'under EU law EMA has no authority to actually permit marketing'; the Commission is the authorising body and 'takes a legally binding decision based on EMA's recommendation' within 67 days; most generic and non-prescription medicines are authorised nationally; pricing, reimbursement and clinical-trial authorisation are national."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page sections on the centralised procedure, patient access and national authorisation, read 14 October 2026."
+
+- id: "eu/2022_regulation-2022-2370"
+  title: "Regulation (EU) 2022/2370 amending Regulation (EC) No 851/2004 establishing a European centre for disease prevention and control"
+  publisher: "Official Journal of the European Union"
+  date: "2022-11-23"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2370"
+  tier: "primary"
+  kind: "law"
+  parts: ["VII", "VIII"]
+  supports: "ECDC's mission is to 'identify, assess and communicate' threats from communicable diseases; its recommendations, advice, guidance and opinions 'are inherently non-binding' (recital 11); the regulation 'should not confer any regulatory powers on the Centre' (recital 29); it sets up a permanent EU Health Task Force."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the recitals, including (1), (11), (29) and those on the Health Task Force, on EUR-Lex (OJ L 314, 6.12.2022)."
+
+- id: "cjeu/2014_c-270-12-esma"
+  title: "Judgment of the Court (Grand Chamber), Case C-270/12, United Kingdom v European Parliament and Council (ESMA short selling)"
+  publisher: "Court of Justice of the European Union"
+  date: "2014-01-22"
+  url: "https://curia.europa.eu/juris/document/document.jsf?docid=146621&doclang=EN"
+  tier: "primary"
+  kind: "court"
+  parts: ["VIII"]
+  supports: "Restates Meroni (Case 9/56): delegating 'clearly defined executive powers' subject to strict review against objective criteria differs from delegating 'a discretionary power implying a wide margin of discretion', which brings about 'an actual transfer of responsibility' (paras 41-42); ESMA's powers are 'precisely delineated and amenable to judicial review' and comply with Meroni (para 53)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Curia now redirects to a script-only InfoCuria page; read the Wayback capture of 21 February 2025 of the judgment, paras 41-53."
+
+- id: "grossi/2022_iaea-safeguards-bulletin"
+  title: "IAEA safeguards for international peace and security"
+  authors: ["Rafael Mariano Grossi"]
+  publisher: "IAEA Bulletin, vol. 63-3"
+  date: "2022-10"
+  url: "https://www.iaea.org/bulletin/iaea-safeguards-for-international-peace-and-security"
+  tier: "primary"
+  kind: "article"
+  parts: ["XII"]
+  supports: "Around 870 staff from nearly 100 countries make up the Department of Safeguards, of which about 275 inspectors are regularly deployed; more than 1,300 facilities and other locations are under safeguards; about 27,900 seals verified in 2021."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Director General's introduction on the Bulletin page."
+
+- id: "iaea/2026_board-of-governors"
+  title: "Board of Governors"
+  publisher: "International Atomic Energy Agency"
+  date: "2026"
+  url: "https://www.iaea.org/about/governance/board-of-governors"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII", "XII"]
+  supports: "The Board approves safeguards agreements, examines the budget and appoints the Director General with the General Conference's approval; it meets about five times a year; 35 members for 2026-2027 (count by claude)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, including the 2026-2027 membership list, which claude counted."
+
+- id: "iaea/2026_additional-protocol"
+  title: "Additional protocol for verification of nuclear safeguards"
+  publisher: "International Atomic Energy Agency"
+  date: "2026"
+  url: "https://www.iaea.org/topics/additional-protocol"
+  tier: "primary"
+  kind: "web"
+  parts: ["XII"]
+  supports: "Experience in Iraq and the DPRK in the early 1990s showed safeguards were 'not well-equipped to detect undeclared nuclear material and activities' in states with comprehensive agreements; the Board approved the Model Additional Protocol in May 1997 to add information and access rights."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026."
+
+- id: "opcw/2026_opcw-by-the-numbers"
+  title: "OPCW by the Numbers"
+  publisher: "Organisation for the Prohibition of Chemical Weapons"
+  date: "2026"
+  url: "https://www.opcw.org/media-centre/opcw-numbers"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VII", "XII"]
+  supports: "193 States Parties; 2024 budget €80,490,221; all 72,304 tonnes of declared agents destroyed; 5,181 industrial facilities subject to inspection; industry inspections since entry into force of 378 (Schedule 1), 1,136 (Schedule 2), 553 (Schedule 3) and 2,896 (other facilities), 4,963 in all (claude's sum); as of 1 September 2026, 131 States with implementing legislation covering all initial measures and 38 covering some."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full page text (figures as of 31 December 2025 and 1 September 2026)."
+
+- id: "opcw/2026_technical-secretariat"
+  title: "Technical Secretariat"
+  publisher: "Organisation for the Prohibition of Chemical Weapons"
+  date: "2026"
+  url: "https://www.opcw.org/about-us/technical-secretariat"
+  tier: "primary"
+  kind: "web"
+  parts: ["XII"]
+  supports: "The Technical Secretariat is made up of about 500 staff members recruited from over 80 Member States."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026."
+
+- id: "opcw/1997_cwc-article-ix"
+  title: "Chemical Weapons Convention, Article IX: Consultations, Cooperation and Fact-Finding"
+  publisher: "Organisation for the Prohibition of Chemical Weapons"
+  date: "1993-01-13"
+  url: "https://www.opcw.org/chemical-weapons-convention/articles/article-ix-consultations-cooperation-and-fact-finding"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["IX", "XII"]
+  supports: "Each State Party may request an on-site challenge inspection of any facility or location of another, to be 'conducted anywhere without delay' (para 8); the Executive Council may stop it within 12 hours only by 'a three-quarter majority of all its members' if it finds the request 'frivolous, abusive or clearly beyond the scope' (para 17)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read paragraphs 8 and 17 of Article IX on the OPCW site."
+
+- id: "opcw/2026_executive-council"
+  title: "Executive Council"
+  publisher: "Organisation for the Prohibition of Chemical Weapons"
+  date: "2026"
+  url: "https://www.opcw.org/about-us/executive-council"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII", "XII"]
+  supports: "41 Member States elected by the Conference for two-year terms with regard to geography, chemical industry and security interests; decisions of substance by two-thirds; 'a three-quarter majority of the Executive Council is required to stop a challenge inspection from proceeding'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body and the regional-group table, read 14 October 2026."
+
+- id: "jurina/2022_fact-finding-chemical-weapons"
+  title: "'No chemical or any other weapons of mass destruction were developed on my land': Fact Finding under the Chemical Weapons Regime"
+  authors: ["Florian Jurina"]
+  publisher: "Völkerrechtsblog"
+  date: "2022-03-17"
+  url: "https://voelkerrechtsblog.org/no-chemical-or-any-other-weapons-of-mass-destruction-were-developed-on-my-land-english/"
+  tier: "secondary"
+  kind: "web"
+  parts: ["IX", "XII"]
+  supports: "The challenge inspection 'has not been used once', although Syria and the Skripal and Navalny poisonings gave reason; the reasons are 'likely to be political rather than legal': a request is confrontational and escalatory, may fail to establish a breach, and may compromise sensitive sources."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the section 'The Sharpest Sword: Challenge Inspection'. Status after March 2022 not checked."
+
+- id: "opcw/2026_syria-undeclared"
+  title: "Deployment of OPCW expert team to Syrian Arab Republic finds chemical weapons previously undeclared to the Organisation"
+  publisher: "Organisation for the Prohibition of Chemical Weapons"
+  date: "2026-05-27"
+  url: "https://www.opcw.org/media-centre/news/2026/05/deployment-opcw-expert-team-syrian-arab-republic-finds-chemical-weapons"
+  tier: "primary"
+  kind: "news"
+  parts: ["XII"]
+  supports: "An OPCW team found 'a significant amount of undeclared chemical weapons' in Syria in 2026, confirming the Secretariat's assessment since 2014 that the former regime withheld information."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the press release body."
+
+- id: "who/2025_ihr-amendments-qa"
+  title: "Q&A: International Health Regulations: amendments"
+  publisher: "World Health Organization"
+  date: "2025"
+  url: "https://www.who.int/news-room/questions-and-answers/item/international-health-regulations-amendments"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII", "VIII"]
+  supports: "WHO 'will have no ability to impose any health measure, including lockdowns or other restrictions'; in determining a PHEIC the Director-General considers, among other things, the Emergency Committee's advice; Temporary Recommendations are 'not legally binding' and expire three months after issue, so committees reconvene at least every three months; amendments adopted by consensus on 1 June 2024."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Q&A answers on adoption, imposed measures, PHEIC criteria and implications."
+
+- id: "who/2025_amended-ihr-enter-into-force"
+  title: "Amended International Health Regulations enter into force"
+  publisher: "World Health Organization"
+  date: "2025-09-19"
+  url: "https://www.who.int/news/item/19-09-2025-amended-international-health-regulations-enter-into-force"
+  tier: "primary"
+  kind: "news"
+  parts: ["VII", "VIII"]
+  supports: "The IHR guide 196 States Parties; the 2024 amendments entered into force on 19 September 2025, adding a 'pandemic emergency' alert above a PHEIC and National IHR Authorities to coordinate implementation; eleven States Parties rejected them, so earlier versions apply to them."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "News release body."
+
+- id: "who/2025_pandemic-agreement-qa"
+  title: "Pandemic prevention, preparedness and response accord: questions and answers"
+  publisher: "World Health Organization"
+  date: "2025"
+  url: "https://www.who.int/news-room/questions-and-answers/item/pandemic-prevention--preparedness-and-response-accord"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII"]
+  supports: "The Pandemic Agreement was adopted on 20 May 2025 (WHA78.1); under its Article 31 it opens for signature only after the World Health Assembly adopts the PABS annex; it 'reaffirms the principle of the sovereignty of States'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the Q&A sections on adoption, signature and sovereignty."
+
+- id: "paho/2026_igwg-pabs-annex"
+  title: "PAHO and the Open-ended Intergovernmental Working Group (IGWG)"
+  publisher: "Pan American Health Organization"
+  date: "2026"
+  url: "https://www.paho.org/en/paho-and-open-ended-intergovernmental-working-group-igwg"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII"]
+  supports: "The 79th World Health Assembly in May 2026 agreed that the IGWG continue work on the PABS annex and submit the outcome to the 80th Assembly or an earlier special session; the agreement opens for signature only after the annex is adopted."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the introduction and the section 'WHA 79 and the PABS Annex'."
+
+- id: "who/2026_igwg-sessions"
+  title: "Intergovernmental Working Group (IGWG) on the WHO Pandemic Agreement: sessions"
+  publisher: "World Health Organization"
+  date: "2026"
+  url: "https://apps.who.int/gb/igwg/"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII"]
+  supports: "Lists IGWG sessions through A/IGWG/7 (6-17 July 2026) and A/IGWG/8 (14-18 September 2026)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Session list on the governance page. Session outcomes were not opened; no report of the annex's adoption was found."
+
+- id: "new-arab/2025_who-job-cuts"
+  title: "WHO to shed over 2,000 jobs by mid-2026, document shows"
+  publisher: "The New Arab (Reuters report)"
+  date: "2025-11-19"
+  url: "https://www.newarab.com/news/who-shed-over-2000-jobs-mid-2026-document-shows"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VIII"]
+  supports: "WHO projected its workforce would shrink by 2,371 posts by June 2026 from 9,401 in January 2025, through job cuts, retirements and departures, after its top donor, the United States, announced its departure; a spokesperson said by up to 22%."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Article body. Final headcounts for June 2026 were not checked."
+
+- id: "icao/1944_chicago-convention"
+  title: "Convention on International Civil Aviation (Doc 7300/9, ninth edition)"
+  publisher: "International Civil Aviation Organization"
+  date: "1944-12-07"
+  url: "https://www.icao.int/publications/Documents/7300_cons.pdf"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VII", "VIII"]
+  supports: "Article 37: each state undertakes to collaborate in securing 'the highest practicable degree of uniformity' in regulations, and ICAO adopts international standards; Article 38: a state that finds it impracticable to comply 'shall give immediate notification' of its differences, and within sixty days of an amendment it does not adopt."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The ICAO url now returns 404; read the Wayback capture of 25 December 2024 of the ninth edition (2006), Articles 37-38."
+
+- id: "icao/2026_about-icao"
+  title: "About ICAO"
+  publisher: "International Civil Aviation Organization"
+  date: "2026"
+  url: "https://www.icao.int/about-icao"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "The ICAO Assembly has 193 States and the ICAO Council 36 States."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "From the governance labels on ICAO's 'About ICAO' page ('ICAO Assembly (193 States)', 'ICAO Council (36 States)'); the page body is mostly navigation."
+
+- id: "icao/2025_usoap-cma-report-2022-2024"
+  title: "USOAP CMA Safety Report: Universal Safety Oversight Audit Programme Continuous Monitoring Approach, 2022-2024"
+  publisher: "International Civil Aviation Organization"
+  date: "2025"
+  url: "https://www.icao.int/sites/default/files/safety/CMAForum/USOAP_REPORT_2022-2024.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VII", "VIII"]
+  supports: "Almost 100 audit activities in 2022-2024; average effective implementation of States' safety oversight 68.67%; aircraft accident and incident investigation 56.05%; lowest critical elements: resolution of safety issues 57.14%, surveillance obligations 63.07%, qualified technical personnel 63.21%; ten activities postponed at States' request."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the foreword and executive summary in the PDF (published 2025)."
+
+- id: "imo/2026_member-state-audit-scheme"
+  title: "Member State Audit Scheme"
+  publisher: "International Maritime Organization"
+  date: "2026"
+  url: "https://www.imo.org/en/ourwork/msas/pages/default.aspx"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII", "VIII"]
+  supports: "Member States have 'the primary responsibility' to discharge their obligations as flag, port and coastal States; audits against the III Code became mandatory on 1 January 2016; 168 audits in the first cycle, which concluded in June 2026; reports are released to the public only where the audited Member State authorises."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, including 'Reporting from audits', read 14 October 2026."
+
+- id: "imo/2025_net-zero-talks-resume"
+  title: "IMO net-zero shipping talks to resume in 2026"
+  publisher: "International Maritime Organization"
+  date: "2025-10-17"
+  url: "https://www.imo.org/en/mediacentre/pressbriefings/pages/imo-net-zero-shipping-talks-to-resume-in-2026.aspx"
+  tier: "primary"
+  kind: "news"
+  parts: ["III", "VIII"]
+  supports: "The extraordinary session of the Marine Environment Protection Committee (14-17 October 2025) adjourned for twelve months its consideration of the Net-Zero Framework, which combines a global fuel standard and a global GHG emissions pricing mechanism."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Press briefing body. The vote count is not in it."
+
+- id: "lazell/2025_postponed-imo-vote"
+  title: "Impacts of Postponed IMO Vote on Global Carbon Pricing Rules on Shipping"
+  authors: ["Frederick Lazell", "Dan Feldman", "Matt J. Hardwick", "Zoë Bromage", "Dan Giemajner", "Anne-Eva Antonenko"]
+  publisher: "King & Spalding"
+  date: "2025-11-26"
+  url: "https://www.kslaw.com/insights/articles/impacts-of-postponed-imo-vote-on-global-carbon-pricing-rules-on-shipping"
+  tier: "secondary"
+  kind: "web"
+  parts: ["III", "VIII"]
+  supports: "On 17 October 2025, 57 states voted to postpone the vote on the Framework for one year, 49 to proceed, and 29 abstained or were absent; the United States urged rejection and 'outlined possible measures against nations that supported the Framework'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Law-firm article body; it cites an IMO press release for the count."
+
+- id: "imo/2026_submission-sbsta-64"
+  title: "Update on IMO's work to address GHG emissions from international shipping (note to SBSTA 64)"
+  publisher: "International Maritime Organization"
+  date: "2026-06"
+  url: "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/IMO%20submission%20to%20SBSTA%2064.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["III", "VIII"]
+  supports: "The adjournment was to 'forge a broader consensus'; MEPC 84 agreed to resume the adjourned extraordinary session on 4 December 2026, subject to confirmation by MEPC 85 (30 November to 3 December 2026)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read paragraphs 2 and 9 of the PDF."
+
+- id: "bipm/2026_metre-convention"
+  title: "The Metre Convention"
+  publisher: "Bureau International des Poids et Mesures"
+  date: "2026"
+  url: "https://www.bipm.org/en/metre-convention"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII"]
+  supports: "The Metre Convention, signed on 20 May 1875 and amended in 1921, is a treaty whose purpose was to create the BIPM, which lets Member States act together on measurement science."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026."
+
+- id: "bipm/2026_member-states"
+  title: "Member States"
+  publisher: "Bureau International des Poids et Mesures"
+  date: "2026"
+  url: "https://www.bipm.org/en/member-states"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII"]
+  supports: "There are currently 69 Member States and 34 Associate States and Economies."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026; the 2025 financial report gives 65 and 35 at the end of 2025."
+
+- id: "bipm/2026_cipm-mra"
+  title: "CIPM Mutual Recognition Arrangement (CIPM MRA)"
+  publisher: "Bureau International des Poids et Mesures"
+  date: "2026"
+  url: "https://www.bipm.org/en/cipm-mra"
+  tier: "primary"
+  kind: "web"
+  parts: ["VII"]
+  supports: "The CIPM MRA is the framework through which national metrology institutes demonstrate the international equivalence of their measurement standards and certificates; its outcomes are peer-reviewed and approved calibration and measurement capabilities, published in the KCDB database."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page body, read 14 October 2026."
+
+- id: "bipm/2026_financial-report-2025"
+  title: "Rapport financier 2025 / Financial Report 2025"
+  publisher: "Bureau International des Poids et Mesures"
+  date: "2026"
+  url: "https://www.bipm.org/documents/20126/33107615/Rapport-financier-BIPM-2025.pdf/b955fa14-a83c-e29c-acd6-f0056348471b?version=1.0&t=1782746071655&download=true"
+  tier: "primary"
+  kind: "report"
+  parts: ["VII", "VIII"]
+  supports: "76 staff at 31 December 2025 (58 permanent, 10 fixed-term, 8 complementary); 2026 dotation from Member States, subtotal €13,559,016; reserve fund kept at 50% of the coming year's dotation (€6,810 thousand); 65 States Parties and 35 Associates at the end of 2025."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the foreword, the staff table (Effectifs) and Table 8 (repartition of the 2026 dotation) in the PDF."
+
+- id: "germany/1949_grundgesetz"
+  title: "Basic Law for the Federal Republic of Germany (English translation)"
+  publisher: "Federal Ministry of Justice (gesetze-im-internet.de)"
+  date: "1949-05-23"
+  url: "https://www.gesetze-im-internet.de/englisch_gg/englisch_gg.html"
+  tier: "primary"
+  kind: "law"
+  parts: ["IV", "VII", "VIII"]
+  supports: "Art. 83: the Länder execute federal laws in their own right; Art. 84: federal oversight of legality, commissioners, the Bundesrat rules on uncorrected deficiencies, with appeal to the Constitutional Court; Art. 85: on federal commission, Land authorities follow federal instructions and oversight extends to 'legality and appropriateness'; Art. 108: Länder revenue authorities administer all taxes not reserved to federal ones, acting on federal commission where revenue accrues to the Federation; Art. 37: federal coercion with the Bundesrat's consent."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read Articles 37, 83, 84, 85 and 108 in the official English translation."
+
+- id: "bundestag/2006_wd3-249-06-bundeszwang"
+  title: "Möglichkeiten des Bundeszwangs nach Art. 37 Grundgesetz – Einsetzung eines 'Sparkommissars'? (WD 3 - 249/06)"
+  publisher: "Wissenschaftliche Dienste des Deutschen Bundestages"
+  date: "2006-07-19"
+  url: "https://www.bundestag.de/resource/blob/509068/067109a2408941c27a104f83edd34eba/Moeglichkeiten-des-Bundeszwangs.pdf"
+  tier: "secondary"
+  kind: "report"
+  parts: ["VII", "IX"]
+  supports: "The practical importance of federal coercion 'ist bisher gering': it has never been applied in the Federal Republic ('wurde er noch nie angewendet') and is seen as a reserve power for restoring order in a crisis."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read section 2 of the PDF (completed 19 July 2006)."
+
+- id: "rath/2024_bundeszwang-afd"
+  title: "So könnte Bundeszwang gegen AfD-regierte Länder aussehen"
+  authors: ["Christian Rath"]
+  publisher: "Legal Tribune Online"
+  date: "2024-04-02"
+  url: "https://www.lto.de/recht/hintergruende/h/afd-bundeszwang-polizei-artikel37"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VII", "IX"]
+  supports: "Federal coercion has not been applied once since 1949; conflicts between the Bund and the Länder have rather been fought out through constitutional litigation, so there is no state practice or case law; its Weimar predecessor, the Reichsexekution, was used several times."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the standfirst and the opening section of the article."
+
+- id: "destatis/2026_public-service-staff-2025"
+  title: "Beschäftigte des öffentlichen Dienstes nach Art des Dienst- oder Arbeitsverhältnisses, 30. Juni 2025"
+  publisher: "Statistisches Bundesamt (Destatis)"
+  date: "2026-06-22"
+  url: "https://www.destatis.de/DE/Themen/Staat/Oeffentlicher-Dienst/Tabellen/beschaeftigungsbereiche.html"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VII", "VIII"]
+  supports: "Provisional figures for 30 June 2025: 5,475,100 public employees; federal sector 531,300, including 168,100 career and fixed-term soldiers; Länder 2,715,600; municipal sector 1,844,000; social insurance 384,300. The federal share, 9.7%, is claude's calculation."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the table (status 22 June 2026)."
+
+- id: "switzerland/1999_federal-constitution"
+  title: "Federal Constitution of the Swiss Confederation"
+  publisher: "Constitute Project (English translation)"
+  date: "1999-04-18"
+  url: "https://www.constituteproject.org/constitution/Switzerland_2014"
+  tier: "primary"
+  kind: "law"
+  parts: ["VII", "VIII"]
+  supports: "Art. 46: the cantons implement federal law; the Confederation and cantons may agree goals and programmes with federal financial support; the Confederation allows the cantons 'all possible discretion'. Art. 49: federal law takes precedence and the Confederation ensures cantonal compliance. Art. 186: the Federal Council 'ensures compliance with federal law' and 'takes the measures required'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read Arts. 46, 49 and 186 in the Constitute Project English text (amendments through 2014); later amendments not checked."
+
+- id: "eu/2016_tfeu-article-291"
+  title: "Treaty on the Functioning of the European Union, Article 291 (consolidated version)"
+  publisher: "Official Journal of the European Union"
+  date: "2016-06-07"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12016E291"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VII", "VIII"]
+  supports: "Member States 'shall adopt all measures of national law necessary to implement legally binding Union acts'; where uniform conditions are needed, implementing powers go to the Commission, under rules for control by Member States."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read Article 291(1)-(4) on EUR-Lex."
+
+- id: "european-commission/2024_monitoring-report-2023"
+  title: "2023 Annual Report on monitoring the application of EU law"
+  publisher: "European Commission"
+  date: "2024-07-25"
+  url: "https://commission.europa.eu/law/application-eu-law/implementing-eu-law/infringement-procedure/2023-annual-report-monitoring-application-eu-law_en"
+  tier: "primary"
+  kind: "report"
+  parts: ["VII", "IX"]
+  supports: "In 2023 the Commission closed 1,038 infringement cases, 94% without deciding a referral to the Court; it decided 82 referrals; at the end of 2023, 80 Article 258 and 17 Article 260(2) procedures were still open after a Court ruling because Member States had not complied."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the text sections of the report page; the charts are interactive and were not read. No 2024 edition was listed on the Commission's index of these reports."
+
+- id: "european-commission/2025_environmental-implementation-review"
+  title: "Environmental Implementation Review"
+  publisher: "European Commission"
+  date: "2025"
+  url: "https://environment.ec.europa.eu/law-and-governance/environmental-implementation-review_en"
+  tier: "primary"
+  kind: "web"
+  parts: ["III", "VII"]
+  supports: "Fully implementing EU environmental laws 'could save the EU economy around EUR 180 billion every year in health costs and direct costs to the environment'; reviews were adopted in 2017, 2019, 2022 and 2025."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Page introduction, read 14 October 2026; the underlying cost study was not opened."
+
+- id: "us-supreme-court/1992_new-york-v-united-states"
+  title: "New York v. United States, 505 U.S. 144 (1992)"
+  publisher: "Supreme Court of the United States (via LII)"
+  date: "1992-06-19"
+  url: "https://www.law.cornell.edu/supremecourt/text/505/144"
+  tier: "primary"
+  kind: "court"
+  parts: ["VII"]
+  supports: "'The Federal Government may not compel the States to enact or administer a federal regulatory program'; Congress may pre-empt state law or offer incentives instead. O'Connor wrote for the Court; six justices joined the anti-commandeering holding."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the syllabus, the line-up and the concluding paragraph of the opinion on LII."
+
+- id: "us-supreme-court/1997_printz-v-united-states"
+  title: "Printz v. United States, 521 U.S. 898 (1997)"
+  publisher: "Supreme Court of the United States (via LII)"
+  date: "1997-06-27"
+  url: "https://www.law.cornell.edu/supremecourt/text/521/898"
+  tier: "primary"
+  kind: "court"
+  parts: ["VII"]
+  supports: "Five to four: the Federal Government may not 'command the States' officers, or those of their political subdivisions, to administer or enforce a federal regulatory program'; the Court's first experience of commandeering was 1970s EPA rules requiring states to run emissions programmes, which the government declined to defend; Hamilton's Federalist No. 36 suggested attaching state officers by paying them."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the line-up, the historical section and the conclusion of the opinion on LII."
+
+- id: "carpenter-moss/2013_preventing-regulatory-capture"
+  title: "Preventing Regulatory Capture: Special Interest Influence and How to Limit It"
+  authors: ["Daniel Carpenter", "David A. Moss"]
+  publisher: "Cambridge University Press"
+  date: "2013-10-21"
+  url: "https://doi.org/10.1017/CBO9781139565875"
+  tier: "secondary"
+  kind: "book"
+  parts: ["VIII"]
+  supports: "Defines capture as regulation 'consistently or repeatedly directed away from the public interest and toward the interests of the regulated industry, by the intent and action of the industry itself'; capture comes in degrees, weak and strong; Stigler and his followers saw strong capture as 'an inevitable fact of life in regulation' on a 'rather casual standard of causal inference'; a diagnosis needs a model of the public interest, a shift, and industry action; prevention strategies include subnational officials in notice and comment, consumer empowerment programmes, diverse independent experts, devil's advocates and review of agency inaction; research on prevention 'remains at an early stage'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Introduction and Conclusion PDFs published by the Tobin Project, which holds the copyright; the url is the publisher's DOI."
+
+- id: "dehaan/2015_revolving-door-sec"
+  title: "The revolving door and the SEC's enforcement outcomes: Initial evidence from civil litigation"
+  authors: ["Ed deHaan", "Simi Kedia", "Kevin Koh", "Shivaram Rajgopal"]
+  publisher: "Journal of Accounting and Economics"
+  date: "2015-11"
+  url: "https://doi.org/10.1016/j.jacceco.2015.07.010"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII", "IX"]
+  supports: "Career paths of 336 SEC lawyers across 284 civil accounting cases, 1990-2007: the overall evidence is consistent with the 'human capital' hypothesis (more aggressive enforcement), with some evidence of 'rent seeking' when lawyers are based in Washington DC and when defense firms employ more former SEC lawyers."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Abstract only, on IDEAS/RePEc (vol. 60(2-3), pp. 65-96); ScienceDirect returned a bot check."
+
+- id: "us/1962_18-usc-207"
+  title: "18 U.S.C. § 207: Restrictions on former officers, employees, and elected officials of the executive and legislative branches"
+  publisher: "Legal Information Institute, Cornell Law School"
+  date: "1962-10-23"
+  url: "https://www.law.cornell.edu/uscode/text/18/207"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "Permanent bar on representing others on particular matters a former employee worked on (a)(1); two years on matters under official responsibility (a)(2); one year for senior employees contacting their former agency (c); two years for very senior personnel (d)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read subsections (a), (c) and (d) on LII (added 1962, amended many times since)."
+
+- id: "lurie/2006_fda-advisory-conflicts"
+  title: "Financial Conflict of Interest Disclosure and Voting Patterns at Food and Drug Administration Drug Advisory Committee Meetings"
+  authors: ["Peter Lurie", "Cristina M. Almeida", "Nicholas Stine", "Alexander R. Stine", "Sidney M. Wolfe"]
+  publisher: "JAMA"
+  date: "2006-04-26"
+  url: "https://doi.org/10.1001/jama.295.16.1921"
+  tier: "secondary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "221 FDA drug advisory committee meetings, 2001-2004: a conflict disclosed in 73% of meetings; 28% of members and voting consultants disclosed one; only 1% of members recused; a weak relationship between some conflicts and votes, but excluding conflicted voters would not have changed the outcome of any meeting."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Abstract only, via Europe PMC (PMID 16639051); authors and volume 295(16) from Crossref."
+
+- id: "texas-sunset/2026_about"
+  title: "About Us (Texas Sunset Advisory Commission)"
+  publisher: "Texas Sunset Advisory Commission"
+  date: "2026"
+  url: "https://www.sunset.texas.gov/about-us"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Agencies under review are abolished unless continued by law; since 1977, 95 abolished (42 completely, 53 with functions transferred); fiscal-note estimates of about $1 billion in savings 1985-2023 and about $16 per $1 spent."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the page body."
+
+- id: "wegrich/2005_sunset-review-clauses"
+  title: "Effectiveness of sunset legislation and review clauses"
+  authors: ["Kai Wegrich", "Miriam Shergold", "Christian van Stolk", "Werner Jann"]
+  publisher: "Bertelsmann Stiftung (study by RAND Europe)"
+  date: "2005-10"
+  url: "https://bertelsmann-stiftung.de/fileadmin/files/BSt/Presse/imported/downloads/xcms_bst_dms_16216_16217_2.pdf"
+  tier: "secondary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "A substantial lack of empirical evidence on termination and review clauses; only limited effects on regulatory burdens; a sunset clause 'will primarily activate the capacities of anti-termination coalitions to mobilize resistance'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the English summary: Background and Results."
+
+- id: "nbim/2026_annual-report-2025"
+  title: "Government Pension Fund Global: Annual report 2025"
+  publisher: "Norges Bank Investment Management"
+  date: "2026"
+  url: "https://www.nbim.no/contentassets/6db259ec684645ebbf171cacbe7cc7de/annual-report-2025.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["IV"]
+  supports: "The fund is owned by the Norwegian people; the Ministry of Finance holds formal responsibility and sets the management mandate, and NBIM carries out operational management; value 21,268 billion kroner at the end of 2025, invested in 7,201 companies; annual management costs of 0.05% of assets in 2013-2025; employees by area, including subsidiaries, sum to 700 (claude's sum of 318, 192, 112 and 78)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the opening page, the Executive Board's report and the 'Management organisation' page in the PDF."
+
+- id: "worldbank/2026_wdi-world-population-2025"
+  title: "World Development Indicators: Population, total, World (SP.POP.TOTL), 2025"
+  publisher: "World Bank"
+  date: "2026-10-08"
+  url: "https://api.worldbank.org/v2/country/WLD/indicator/SP.POP.TOTL?date=2023:2025&format=json"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "World population of 8,215,424,893 in 2025, used for the per-terran cost estimate computed by claude."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "API JSON (lastupdated 2026-10-08)."

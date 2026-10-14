@@ -1,0 +1,1106 @@
+- id: "us-house/2026_committees"
+  title: "Committees"
+  publisher: "U.S. House of Representatives (house.gov)"
+  date: "2026"
+  url: "https://www.house.gov/committees"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Lists 20 standing committees (Agriculture to Ways and Means), plus the Permanent Select Committee on Intelligence, the select committee on China and the Joint Economic Committee; 'The House's committees consider bills and issues and oversee agencies, programs, and activities within their jurisdictions.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page; the quoted sentence heads the list, and the standing committees were counted by claude."
+
+- id: "us-senate/2026_committees"
+  title: "U.S. Senate: Committees (119th Congress)"
+  publisher: "United States Senate"
+  date: "2026"
+  url: "https://www.senate.gov/committees/index.htm"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "'the Senate divides its tasks among 20 permanent committees, 4 joint committees, and occasionally temporary committees'; the 119th Congress list shows 16 standing committees plus the Special Committee on Aging, the Select Committees on Intelligence and on Ethics, and Indian Affairs."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page; the quotation is in the text below the committee table, and the standing committees in the table were counted by claude."
+
+- id: "bundestag/2025_einsetzung-24-ausschuesse"
+  title: "Bundestag beschließt die Einsetzung von 24 ständigen Ausschüssen"
+  publisher: "Deutscher Bundestag (Textarchiv)"
+  date: "2025-05-15"
+  url: "https://www.bundestag.de/dokumente/textarchiv/2025/kw20-de-einsetzung-ausschuesse-1064982"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "On 15 May 2025 the Bundestag adopted the coalition motion (Drucksache 21/150) setting up 24 standing committees for the 21st term, with between 14 and 42 members each."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live article; the count, date and the list of committees with their sizes are in the first paragraphs."
+
+- id: "bundestag/2026_ausschuesse-21-wahlperiode"
+  title: "Ausschüsse und weitere Gremien der 21. Wahlperiode"
+  publisher: "Deutscher Bundestag"
+  date: "2026"
+  url: "https://www.bundestag.de/einleitungstext-21-866418"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Standing committees are formed 'als Spiegelbild der Regierung: In der Regel steht je einem Bundesministerium ein ständiger Ausschuss gegenüber'; the first Bundestag had 40 and the sixth 17; seats follow party strength; the lead committee puts a bill into a form the plenary can adopt (Beschlussempfehlung); committees may take up matters in their field on their own initiative."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page; its HTML title read 'Startseite', but the body carried the committees' introduction, where all the quoted passages appear. Translation in the note is claude's."
+
+- id: "european-parliament/2026_list-of-committees"
+  title: "List of Committees"
+  publisher: "European Parliament"
+  date: "2026"
+  url: "https://www.europarl.europa.eu/committees/en/about/list-of-committees"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Lists 24 standing committees, from Foreign Affairs to Petitions (including Security and Defence, Public Health and Tax Matters), and two special committees, on the European Democracy Shield and the Housing Crisis."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live site served a bot check; read the Wayback capture of 20 September 2026 and counted the 'Standing committees' list."
+
+- id: "european-parliament/2026_committees-introduction"
+  title: "Introduction (Committees)"
+  publisher: "European Parliament"
+  date: "2026"
+  url: "https://www.europarl.europa.eu/committees/en/about/introduction"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Committees 'instruct legislative proposals through the adoption of reports, propose amendments to Plenary and appoint a negotiation team', and 'scrutinise the other EU bodies and institutions'; a committee has 'between 25 and 90 full members'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 7 August 2026. The page still says 22 standing committees while the list page shows 24, so the note takes the count from the list."
+
+- id: "switzerland-parliament/2026_committees"
+  title: "Committees"
+  publisher: "The Federal Assembly — The Swiss Parliament"
+  date: "2026"
+  url: "https://www.parlament.ch/en/organe/committees"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "The National Council has 12 standing committees (9 specialist committees, 2 supervisory committees and the Immunity Committee) and the Council of States 11 (9 specialist, 2 supervisory); National Council committees generally have 25 members and every Council of States committee 13; the supervisory committees oversee the budget and the conduct of business."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page; the counts and sizes are in the introductory paragraphs."
+
+- id: "russell-benton/2011_selective-influence"
+  title: "Selective Influence: The Policy Impact of House of Commons Select Committees"
+  authors: ["Meg Russell", "Meghan Benton"]
+  publisher: "The Constitution Unit, University College London"
+  date: "2011-06"
+  url: "https://www.nuffieldfoundation.org/sites/default/files/files/Selective%20Influence_the%20policy%20impacty%20of%20house%20of%20commons%20select%20committees.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "Seven departmental select committees, 1997-2010; a sample of 1,906 recommendations aimed at central government: 40% fully or partially accepted against 33% fully or partially rejected, and roughly the same proportion as accepted implemented; around a third of calls for significant policy change succeeded; about 20% concerned flagship policies; 'generating fear' (anticipated reactions) perhaps the most important and least measurable influence; weaknesses include 'frequent failure to follow up their recommendations'. Select committees take no part in bills, which go to temporary, non-specialist public bill committees, whereas 'Most modern parliaments have just one set of specialist committees' for legislation and oversight; the system dates from 1979; from 2010 chairs were elected by secret ballot of the whole House."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full report (PDF hosted by the Nuffield Foundation, its funder): executive summary, the sections on the committee system and its reform, the acceptance and implementation tables, and the qualitative findings."
+
+- id: "european-parliament/2026_legislative-powers"
+  title: "Legislative powers"
+  publisher: "European Parliament"
+  date: "2026"
+  url: "https://www.europarl.europa.eu/about-parliament/en/powers-and-procedures/legislative-powers"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "'The \"right of initiative\" lies with the European Commission'; Parliament may ask the Commission to propose and a refusal must be explained; a committee appoints a rapporteur and political groups usually appoint shadow rapporteurs; 'There is no time limit on Parliament's first reading' and 'no time limit for the submission of a Commission proposal'; 'There are 24 official EU languages'; trilogue practice."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live page served a bot check; read the Wayback capture of 30 September 2026 (the address now redirects to a 'parliaments-powers' path): the step-by-step procedure, the deadlines notes and the glossary."
+
+- id: "costello-thomson/2010_rapporteurs-influence"
+  title: "The policy impact of leadership in committees: rapporteurs' influence on the European Parliament's opinions"
+  authors: ["Rory Costello", "Robert Thomson"]
+  publisher: "European Union Politics"
+  date: "2010"
+  url: "https://researchonline.lse.ac.uk/id/eprint/36616/"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "'the most important factor affecting the EP's opinion is the policy position of the median MEP, not a characteristic of the rapporteur'; rapporteurs influence the EP's opinions under early agreements in co-decision and under the consultation procedure, motivated mainly by national rather than party-group interests."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Only the abstract on LSE Research Online could be read; neither LSE nor Strathclyde's repository offers the full text. Citation: European Union Politics 11(2): 219-240, doi:10.1177/1465116510353459."
+
+- id: "crs/2003_discharge-rule-recent-use"
+  title: "The Discharge Rule in the House: Recent Use in Historical Context (97-856 GOV)"
+  publisher: "Congressional Research Service (via EveryCRSReport)"
+  date: "2003-04-17"
+  url: "https://www.everycrsreport.com/reports/97-856GOV.html"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "A discharge motion needs a petition signed by 218 Members; from 1931 through 2002, 563 petitions were filed, 47 obtained the signatures, the House voted to discharge 26 times and passed 19 of the measures, of which only two became law (two others changed House rules); overall about 16% of attempts produced a completed petition or floor action."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the April 2003 update on EveryCRSReport: the summary and the totals rows of the tables. The figures stop in 2002."
+
+- id: "bundestag/2025_statistik-gesetzgebung-wp20"
+  title: "Statistik der Gesetzgebung – 20. Wahlperiode"
+  publisher: "Deutscher Bundestag, Parlamentsdokumentation"
+  date: "2025-04-30"
+  url: "https://www.bundestag.de/resource/blob/870008/37b3d9f6f4648e7dbdbb7d95e9606a01/gesetzgebung_wp20.pdf"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "20th term (2021-2025), database as of 30 April 2025: 645 bills introduced in the Bundestag (354 from the government); 333 passed after second and third reading, 243 of them government bills; the AfD introduced 73 and passed none, the CDU/CSU 39 and 3; 329 laws promulgated."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the two-page PDF, sections 2, 4 and 7."
+
+- id: "eu/2016_teu-article-17"
+  title: "Treaty on European Union, Article 17 (consolidated version)"
+  publisher: "EUR-Lex"
+  date: "2016"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12016M017"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VIII"]
+  supports: "Re-checked for a new claim: Art. 17(2): 'Union legislative acts may only be adopted on the basis of a Commission proposal, except where the Treaties provide otherwise.' The Commission also initiates annual and multiannual programming."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the EUR-Lex HTML of Article 17 directly; paragraph 2."
+
+- id: "eu/2016_tfeu-article-225"
+  title: "Treaty on the Functioning of the European Union, Article 225 (consolidated version)"
+  publisher: "Official Journal of the European Union, C 202"
+  date: "2016-06-07"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12016E225"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VIII"]
+  supports: "Parliament, by a majority of its component Members, may request the Commission to submit a proposal; 'If the Commission does not submit a proposal, it shall inform the European Parliament of the reasons.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "EUR-Lex served a bot check; read the Wayback capture of 5 December 2025 of the article's HTML."
+
+- id: "eci/2026_results-and-follow-up"
+  title: "Successful European citizens' initiatives: results and follow-up"
+  publisher: "European Commission, Secretariat-General"
+  date: "2026"
+  url: "https://citizens-initiative.europa.eu/how-it-works/successful-european-citizens-initiatives-results-and-follow_en"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Re-checked: 135 initiatives registered and 25 million signatures collected; 14 initiatives reached 1 million signatures and received formal replies; the Commission credits Right2Water with higher drinking-water standards and the glyphosate initiative with transparency rules for food-safety studies."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the live page: 'Key figures' and 'How ECIs affect your daily life'."
+
+- id: "fouirnaies-hall/2018_interest-groups-committee-access"
+  title: "How Do Interest Groups Seek Access to Committees?"
+  authors: ["Alexander Fouirnaies", "Andrew B. Hall"]
+  publisher: "American Journal of Political Science"
+  date: "2018-01"
+  url: "https://www.gsb.stanford.edu/faculty-research/publications/how-do-interest-groups-seek-access-committees"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "Using over 440,000 candidate-committee observations across 99 US state legislatures, 1988-2014, and difference-in-differences designs, interest groups 'seek out committee members' and value 'indirect access': when a legislator gains procedural powers, groups reallocate considerable money to her."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "partial"
+    note: "Read only the abstract on Stanford GSB's publication page (AJPS 62(1): 132-147); the full article was not opened."
+
+- id: "uk-government/2008_post-legislative-scrutiny"
+  title: "Post-legislative Scrutiny – The Government's Approach (Cm 7320)"
+  publisher: "HM Government (presented by the Leader of the House of Commons)"
+  date: "2008-03"
+  url: "https://assets.publishing.service.gov.uk/media/5a7c82caed915d48c24103d5/7320.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "The department responsible for an Act should in most cases, 'generally between 3 and 5 years' after Royal Assent, publish a Memorandum for the relevant departmental select committee, which decides whether to conduct further post-legislative scrutiny; the Memorandum is not itself a full review; the approach applies to Acts passed in 2005 or later."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Command Paper PDF (March 2008), paragraphs 9 and 17-18 with footnotes 16-18."
+
+- id: "caygill/2020_uk-post-legislative-scrutiny-gap"
+  title: "The UK post-legislative scrutiny gap"
+  authors: ["Tom Caygill"]
+  publisher: "The Journal of Legislative Studies"
+  date: "2020"
+  url: "https://irep.ntu.ac.uk/id/eprint/43357/"
+  tier: "primary"
+  kind: "article"
+  parts: ["VIII"]
+  supports: "91 post-legislative memoranda published by departments 2008-2019; of 102 Acts given Royal Assent in the 2010-12 to 2013-14 sessions, 11 (11%) had memoranda and 4 (4%) received post-legislative scrutiny; the Home Office published 18 memoranda against one Home Affairs Committee inquiry; a 2011 Hansard Society survey found MPs spent 14% of their time on committee work."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the author's accepted manuscript on Nottingham Trent University's repository (published in JLS 26(3): 387-404, doi:10.1080/13572334.2020.1769367): the sections on the gap, Figures 1-2 and the discussion of committee time."
+
+- id: "switzerland-parliament/2019_control-committees-vademecum"
+  title: "Vademecum for the Federal Assembly control committees"
+  publisher: "Secretariat of the Control Committees, Swiss Federal Assembly"
+  date: "2019-12"
+  url: "https://www.parlament.ch/centers/documents/en/Vademecum%20GPK%202019%20EN.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "The Control Committees oversee the Federal Council, administration and courts under Art. 169 of the Constitution and Arts. 26 and 52 ParlA, focusing on legality, expediency and effectiveness; they 'do not have the power to amend or reverse the decisions of an administrative or judicial authority' and 'limit themselves to issuing recommendations and checking whether these have been followed'; they exchange information with the legislative committees; the Parliamentary Control of the Administration runs two to four evaluations a year with six permanent members (4.3 full-time positions)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the December 2019 English PDF: sections 1.1-1.2, 2.9, 3.3 and 5.2."
+
+- id: "uk-opc/2026_about-us"
+  title: "About us – Office of the Parliamentary Counsel"
+  publisher: "Office of the Parliamentary Counsel (GOV.UK)"
+  date: "2026"
+  url: "https://www.gov.uk/government/organisations/office-of-the-parliamentary-counsel/about"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "The Office is 'a group of government lawyers who specialise in drafting legislation', responsible for 'drafting all government bills'; 'We employ around 50 counsel and 10 support staff.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page: 'Responsibilities', 'Good law' and 'Who we are'."
+
+- id: "crs/2014_office-of-legislative-counsel-house"
+  title: "Office of Legislative Counsel: House (RS20735)"
+  publisher: "Congressional Research Service (via EveryCRSReport)"
+  date: "2014-05-21"
+  url: "https://www.everycrsreport.com/reports/RS20735.html"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "The House Office of Legislative Counsel has 'approximately 50 attorneys' and drafts at Members' request; 'There is no requirement in the rules of the House of Representatives that bills and resolutions must be drafted by the Office'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the May 2014 version on EveryCRSReport; the staff figure is dated."
+
+- id: "council-legal-service/2020_annual-activity-report-2019"
+  title: "2019 Annual Activity Report of the Authorising Officer by Delegation (Council Legal Service)"
+  publisher: "General Secretariat of the Council of the European Union"
+  date: "2020-04"
+  url: "https://www.consilium.europa.eu/media/44288/2019-aar-jur-final-publ.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "In 2019 the Quality of Legislation directorate (JUR 7) carried out the multilingual legal-linguistic finalisation of about 21,806 pages of legislative text (19,450 in 2018), chaired 65 meetings of the Working Party of Legal/Linguistic Experts, and its lawyer-linguists advised on the drafting quality of 143 texts during negotiations; the report gives no separate headcount for the directorate."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live PDF sat behind a browser check; read the Wayback capture of 2 March 2022: 'Check the Quality of legislation' and the human-resources table."
+
+- id: "uhlmann/2026_multilingual-drafting-switzerland"
+  title: "Multilingual Legislative Drafting in Switzerland: Burden or Blessing?"
+  authors: ["Felix Uhlmann"]
+  publisher: "University of Zurich (slides, International Conference on Legislative Drafting and Better Regulation, Macau)"
+  date: "2026-06-05"
+  url: "https://www.ius.uzh.ch/dam/jcr:0f5af243-ee19-4dcd-bc3f-eee72dfd7379/Uhlmann_Macau_2026_Multilingual_Drafting.pdf"
+  tier: "secondary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "German, French and Italian versions are equally authentic (Art. 14 PublG); federal drafts are co-revised in German and French by an internal drafting committee of two linguists and two lawyers that reviews all constitutional amendments, Acts and important ordinances; a draft going to parliament typically passes the translation office three times; translation reveals ambiguity ('If the translator got it wrong, other readers may too'); fewer than 10% of federal first drafts are in French and virtually none in Italian; neural machine translation under time pressure risks replacing translator-drafter exchange; 'Co-revision is the minimum; co-drafting remains the aspiration.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read all ten slides. Slide 6's claim that there is no Italian sub-commission in the parliamentary drafting committee conflicts with Parliament's own committee page, so the note does not use it."
+
+- id: "uk-cabinet-office/2025_guide-to-making-legislation"
+  title: "Guide to Making Legislation (September 2025)"
+  publisher: "Cabinet Office (Parliamentary Business and Legislation Committee Secretariat)"
+  date: "2025-09"
+  url: "https://assets.publishing.service.gov.uk/media/68c14f2b7596dbfa052bfde2/2025_Guide_to_Making_Legislation_-_September.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "'There are always more bids for legislation than there are places in the programme'; an example timetable requests bids 9-10 months before a session, after which the PBL Committee gives approved bills 'provisional drafting authority'; missed deadlines put a bill's place at risk; no substantive provision should come into force earlier than two months after Royal Assent unless the Law Officers consent."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the PDF: paragraphs 1.1, 5.7-5.8, 6.30, 8.16-8.17, 10.1-10.3, 3.44 and 9.60-9.61."
+
+- id: "uk-opc/2024_drafting-guidance"
+  title: "Office of the Parliamentary Counsel drafting guidance"
+  publisher: "Office of the Parliamentary Counsel"
+  date: "2024-03-19"
+  url: "https://www.gov.uk/government/publications/drafting-bills-for-parliament"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "The guidance aims at 'making it as easy as possible for readers to understand the Bills'; 1.1.1 'Take readers by the hand and lead them through the story'; 1.1.11 short sentences, 'one idea per sentence'; updated in 2024 on gender-neutral and sex-specific language."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the publication page (last updated 4 April 2024) and the linked PDF of 19 March 2024: introduction and Part 1."
+
+- id: "us-house-holc/2026_history-and-charter"
+  title: "History and Charter"
+  publisher: "Office of the Legislative Counsel, U.S. House of Representatives"
+  date: "2026"
+  url: "https://legcounsel.house.gov/about/history-and-charter"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Under title V of the Legislative Reorganization Act of 1970 the Office's purpose is 'the achievement of a clear, faithful, and coherent expression of legislative policies'; it must stay impartial on issues of legislative policy and not advocate, and it keeps an attorney-client relationship with Members and committees. House drafting began as an experiment in 1916."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page; section 502 of the Act is quoted in full there."
+
+- id: "eu/2025_joint-handbook-olp"
+  title: "Joint Handbook for the Presentation and Drafting of Acts Subject to the Ordinary Legislative Procedure (November 2025 edition)"
+  publisher: "European Parliament, Council of the European Union and European Commission"
+  date: "2025-11"
+  url: "https://www.consilium.europa.eu/media/ch2b24su/joint_handbook_en_28-november-2025_def_final.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "Drafted by the three institutions' legal and legal-linguistic services and not binding on the political bodies; its Annex I, the Joint Practical Guide, says legal acts 'SHALL BE DRAFTED CLEARLY, SIMPLY AND PRECISELY' (Guideline 1) and must respect 'THE MULTILINGUAL NATURE OF UNION LEGISLATION' (Guideline 5), since 'the original text must be particularly simple, clear and direct' and any ambiguity 'could result in inaccuracies, approximations or complete mistranslations' (5.2)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live PDF sat behind a browser check; read the Wayback capture of 21 March 2026: the foreword and Annex I, Guidelines 1 and 5."
+
+- id: "switzerland-parliament/2026_drafting-committee"
+  title: "Drafting Committee DrC"
+  publisher: "The Federal Assembly — The Swiss Parliament"
+  date: "2026"
+  url: "https://www.parlament.ch/en/organe/committees/other-committees/committee-drc"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "'The Drafting Committee checks the wording of the bills and legal texts and sets the final version before the final vote'; it has German, French and Italian sub-committees in each chamber."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page: the description and the membership lists by language."
+
+- id: "elster/1995_forces-and-mechanisms"
+  title: "Forces and Mechanisms in the Constitution-Making Process"
+  authors: ["Jon Elster"]
+  publisher: "Duke Law Journal"
+  date: "1995"
+  url: "https://scholarship.law.duke.edu/dlj/vol45/iss2/2/"
+  tier: "secondary"
+  kind: "article"
+  parts: ["XI"]
+  supports: "'constitutions ought to be written by specially convened assemblies and not by bodies that also serve as ordinary legislatures. Nor should the legislatures be given a central place in the process of ratification'; the process should mix secrecy (committee discussion) and publicity (plenary); 'The role of experts should be kept to a minimum ... Lawyers will tend to resist the technically flawed and deliberately ambiguous formulations that may be necessary to achieve consensus'; 'The assembly should work with a time limit, so that no group can use delaying tactics to get its way.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full article PDF from Duke's repository (45 Duke L.J. 364-396), especially the closing normative section."
+
+- id: "legislation-gov-uk/2026_public-general-acts-by-year"
+  title: "UK Public General Acts by year, 2023–2025 (legislation.gov.uk data feed)"
+  publisher: "The National Archives (legislation.gov.uk)"
+  date: "2026-10"
+  url: "https://www.legislation.gov.uk/ukpga/2025/data.feed"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "Re-checked: 57 UK Public General Acts in 2023, 25 in 2024 and 36 in 2025 (27 so far in 2026)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live site served a bot check; read the Wayback capture of 12 October 2026 of the Atom feed (updated 1 October 2026) and its year facet counts."
+
+- id: "congress-gov/2026_public-laws"
+  title: "Public Laws: 117th and 118th Congresses"
+  publisher: "Library of Congress (Congress.gov)"
+  date: "2026"
+  url: "https://www.congress.gov/public-laws/118th-congress"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "Re-checked: the 117th Congress's last public law is 117-362 and the 118th's is 118-274, so 362 and 274 public laws."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live 117th and 118th Congress public-law tables and took the highest law numbers."
+
+- id: "european-parliament/2024_olp-activity-report"
+  title: "Activity Report on the Ordinary Legislative Procedure, 9th parliamentary term (2019-2024)"
+  publisher: "European Parliament"
+  date: "2024"
+  url: "https://www.europarl.europa.eu/cmsdata/300399/1305846_EN.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "Re-checked: 415 ordinary-procedure files adopted in the ninth term, 86% at first reading; the urgent procedure applied to 61 files (nearly 15%) averaging 1.7 months; all files averaged 20 months, 24 without urgent files; early second readings averaged 39 months."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 9 July 2026 of the PDF: the foreword, the urgent-procedure section and section 2.4 on duration."
+
+- id: "bundestag/2026_heilmann-organklage-heizungsgesetz"
+  title: "Karlsruhe verwirft Heilmanns Organklage zum Heizungsgesetz"
+  publisher: "Deutscher Bundestag (Textarchiv)"
+  date: "2026-07-23"
+  url: "https://www.bundestag.de/dokumente/textarchiv/2026/kw30-bundesverfassungsgericht-geg-1200660"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VIII"]
+  supports: "The Constitutional Court's interim order of 5 July 2023 barred the second and third readings of the heating act in that sitting week, so it could not pass before the summer recess; the Bundestag passed it on 8 September 2023; on 23 July 2026 (2 BvE 4/23) the Second Senate unanimously dismissed Heilmann's complaint as inadmissible, holding that Art. 38(1) GG is breached where a procedure does not allow public exchange of argument and counter-argument and members' participation rights run empty."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the Bundestag's report, which summarises the court's press release; the judgment itself was not opened (the court's site timed out)."
+
+- id: "gallon/2026_tempolimit-aus-karlsruhe"
+  title: "Ein Tempolimit aus Karlsruhe"
+  authors: ["Johannes Gallon"]
+  publisher: "beck-aktuell"
+  date: "2026-07-23"
+  url: "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bverfg-2bve4-23-heizungsgesetz-heilmann-gesetzgebung-verfahren-tempo-2026-07-23"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VIII"]
+  supports: "In June 2023 the coalition fundamentally changed its bill after first reading but tabled the amendments only days before the final vote in the lead committee; the author describes a decades-old practice of filing amendments of more than a hundred pages a few hours before decisive committee sessions; the 2026 judgment develops requirements for the timing of legislative procedures from Arts. 38(1) and 42(1) GG (Rn. 84-117)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live guest article; the passages are in the sections on the legal problem and on the constitutionalisation of procedure."
+
+- id: "crs/2023_continuing-resolutions"
+  title: "Continuing Resolutions: Overview of Components and Practices (R46595)"
+  publisher: "Congressional Research Service (via EveryCRSReport)"
+  date: "2023-05-16"
+  url: "https://www.everycrsreport.com/files/2023-05-16_R46595_82d85db65cae0bf875180aaa9693cb8431c49a61.html"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "Congress enacted one or more continuing resolutions in all but three of the 47 fiscal years since FY1977 (no CRs in FY1989, FY1995 and FY1997); 200 CRs in FY1977-FY2023; CRs funded one or more regular appropriations acts for an average of 137 days before the process was completed; 'FY1997 was the most recent fiscal year that all regular appropriations bills were completed by the start of the fiscal year.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the May 2023 report on EveryCRSReport: the summary, introduction, Table 1 notes and footnote 17."
+
+- id: "eu/2016_tfeu-article-314"
+  title: "Treaty on the Functioning of the European Union, Article 314 (consolidated version)"
+  publisher: "Official Journal of the European Union, C 202"
+  date: "2016-06-07"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12016E314"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VIII"]
+  supports: "Annual budget procedure: estimates before 1 July; Commission draft by 1 September; Council position by 1 October; if Parliament within 42 days approves or 'has not taken a decision, the budget shall be deemed to have been adopted'; a Conciliation Committee has 21 days, and each institution then 14 days."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "EUR-Lex served a bot check; read the Wayback capture of 26 September 2024 of the article's HTML, paragraphs 1-7."
+
+- id: "eu/2016_tfeu-article-315"
+  title: "Treaty on the Functioning of the European Union, Article 315 (consolidated version)"
+  publisher: "Official Journal of the European Union, C 202"
+  date: "2016-06-07"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12016E315"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VIII"]
+  supports: "If the budget has not been adopted at the start of a financial year, 'not more than one twelfth' of the previous year's appropriations may be spent each month in respect of any chapter."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 3 December 2023 of the article's HTML, first paragraph."
+
+- id: "eu/2016_tfeu-article-312"
+  title: "Treaty on the Functioning of the European Union, Article 312 (consolidated version)"
+  publisher: "Official Journal of the European Union, C 202"
+  date: "2016-06-07"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:12016E312"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["VIII"]
+  supports: "The multiannual financial framework is set for at least five years by a Council regulation adopted unanimously after Parliament's consent; the annual budget must comply with it; if no new framework is adopted in time, the last year's ceilings 'shall be extended until such time as that act is adopted' (312(4))."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 17 February 2025 of the article's HTML, paragraphs 1-5."
+
+- id: "eu/2020_mff-regulation-2020-2093"
+  title: "Council Regulation (EU, Euratom) 2020/2093 of 17 December 2020 laying down the multiannual financial framework for the years 2021 to 2027"
+  publisher: "Official Journal of the European Union, L 433I, 22 December 2020"
+  date: "2020-12-17"
+  url: "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R2093"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "Adopted on 17 December 2020 after Parliament's consent of 16 December, applying from 1 January 2021; Article 21: 'Before 1 July 2025, the Commission shall present a proposal for a new multiannual financial framework'; recital 16 notes the rollover of ceilings under Art. 312(4) TFEU."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "EUR-Lex served a bot check; read the Wayback capture of 8 January 2026: title, recitals 1 and 16, and Articles 21-22."
+
+- id: "eprs/2025_mff-2028-2034-overview"
+  title: "EU budget 2028-2034: Overview of the Commission's proposal"
+  publisher: "European Parliamentary Research Service"
+  date: "2025-07-25"
+  url: "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2025)775885"
+  tier: "secondary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "The Commission presented its proposals for the 2028-2034 multiannual financial framework on 16 July 2025, a total of almost €1.8 trillion in commitments over seven years (constant 2025 prices)."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live page served a bot check; read the summary on the Wayback capture of 22 April 2026. The briefing's full PDF was not opened."
+
+- id: "legislation-gov-uk/2026_help-faq"
+  title: "Help: Frequently Asked Questions"
+  publisher: "The National Archives (legislation.gov.uk)"
+  date: "2026"
+  url: "https://www.legislation.gov.uk/help"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "'All Acts on Legislation.gov.uk are kept up to date'; 'We also create point in time versions of documents to show how they have changed over time'; the Changes to Legislation lists are updated with new effects only after editorial processes that 'typically take from four to eight weeks'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live site served a bot check; read the Wayback capture of 28 September 2026: the answers on revised content, outstanding changes and who produces revisions."
+
+- id: "eur-lex/2026_consolidated-texts"
+  title: "Consolidated texts"
+  publisher: "Publications Office of the European Union (EUR-Lex)"
+  date: "2026"
+  url: "https://eur-lex.europa.eu/collection/eu-law/consleg.html"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "Consolidated versions 'give the view of the act as applicable at a specific point in time'; 'Consolidated texts have no legal effect. They are intended for use as documentation only, although they do serve as a basis of codification.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live page served a bot check; read the Wayback capture of 1 October 2026 (and an April 2023 capture with the same wording), 'More on consolidated texts'."
+
+- id: "us-house-olrc/2026_positive-law-codification"
+  title: "Positive Law Codification"
+  publisher: "Office of the Law Revision Counsel, U.S. House of Representatives"
+  date: "2026"
+  url: "https://uscode.house.gov/codification/legislation.html"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "'A positive law title of the Code is itself a Federal statute. A non-positive law title of the Code is an editorial compilation'; 'There are currently 27 positive law titles in the Code.'"
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page; the count is in the section on positive law titles."
+
+- id: "us-house-olrc/2026_about-the-code"
+  title: "About the United States Code and This Website"
+  publisher: "Office of the Law Revision Counsel, U.S. House of Representatives"
+  date: "2026"
+  url: "https://uscode.house.gov/about_code.html"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "The Code 'currently consists of 54 titles and five appendices'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live page: 'In General' and 'Printed Version'."
+
+- id: "us-house-holc/2026_guide-to-legislative-drafting"
+  title: "HOLC Guide to Legislative Drafting"
+  publisher: "Office of the Legislative Counsel, U.S. House of Representatives"
+  date: "2026"
+  url: "https://legcounsel.house.gov/holc-guide-legislative-drafting"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII"]
+  supports: "'Neither the slip laws nor the Statutes at Large are updated to reflect amendment by later statute'; when citing a provision outside a positive law title, the citation must be to the underlying statute, so 'access to a compilation of the statute that includes the amendments is an enormous drafting aid'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live guide: the sections on public laws, the U.S. Code and citation."
+
+- id: "tauberer/2018_github-pull-request"
+  title: "How I changed the law with a GitHub pull request"
+  authors: ["Joshua Tauberer"]
+  publisher: "Ars Technica"
+  date: "2018-11-25"
+  url: "https://arstechnica.com/tech-policy/2018/11/how-i-changed-the-law-with-a-github-pull-request/"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VIII"]
+  supports: "Re-checked: DC's GitHub repository 'isn't a copy of the DC law. It is an authoritative source' that feeds the Council's code website; a typo fix submitted as a pull request was merged by 'DC's codification counsel'; pull requests are not 'going to replace public hearings, expert testimony, negotiations between stakeholders, votes by elected representatives'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the full article."
+
+- id: "dccouncil/2026_law-xml"
+  title: "DCCouncil/law-xml: DC Law - statutes and code - in XML format"
+  publisher: "Council of the District of Columbia (GitHub)"
+  date: "2026-10-10"
+  url: "https://github.com/DCCouncil/law-xml"
+  tier: "primary"
+  kind: "dataset"
+  parts: ["VIII"]
+  supports: "Re-checked: the repository is live, with commits on 1, 7 and 10 October 2026."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the repository page and the GitHub API commits endpoint."
+
+- id: "european-commission/2025_rsb-annual-report-2024"
+  title: "Regulatory Scrutiny Board – Annual Report 2024"
+  publisher: "European Commission, Regulatory Scrutiny Board"
+  date: "2025-05-14"
+  url: "https://commission.europa.eu/publications/regulatory-scrutiny-board-annual-report-2024_en"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "Negative first opinions on impact assessments: 42% (2016), 43% (2017), 28% (2018), 1 of 1 (2019), 46% (2020), 37% (2021), 34% (2022), 42% (2023); on evaluations, 10 of 19 (53%) in 2024; 'less than half (13 out of 29) of the evaluations that were planned for scrutiny in 2024 were delivered on time'; 'as many as one third of the evaluations carried out over the period 2019-2024 and scrutinised by the Board were not of sufficient quality to form an evidence informed basis to underpin the associated impact assessments'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the publication page (dated 14 May 2025) and the linked PDF: the summary, Table 1, Table 2 and section 3.1."
+
+- id: "oecd/2025_ex-post-evaluation"
+  title: "Ex post evaluation (Government at a Glance 2025)"
+  publisher: "OECD"
+  date: "2025"
+  url: "https://www.oecd.org/en/publications/government-at-a-glance-2025_0efd0bcd-en/full-report/ex-post-evaluation_5fd27bda.html"
+  tier: "primary"
+  kind: "report"
+  parts: ["VIII"]
+  supports: "'On a scale from 0 to 4, the average score across OECD countries for ex post evaluation of primary laws in 2024 was only 1.34'; 'Only 7 of 38 OECD countries (18%) require periodic ex post evaluations of all primary laws', and '14 (37%) have no requirements at all'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The live page sat behind a bot check; read the Wayback capture of 20 July 2026, main text and figure notes."
+
+- id: "thjodfundur/2010_national-forum"
+  title: "Þjóðfundur 2010 – English"
+  publisher: "Þjóðfundur 2010 (National Forum 2010)"
+  date: "2010-11"
+  url: "http://thjodfundur2010.is/english/"
+  tier: "primary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "Act No. 90/2010 required a National Forum of about a thousand people 'selected by means of random sampling from the National Population Register', spread across the country and by gender; 'Around 950 people participated' on 6 November 2010."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 9 January 2014 of the English page: the news items and 'The National Forum'."
+
+- id: "wikipedia/2026_icelandic-constitutional-reform"
+  title: "2010–2013 Icelandic constitutional reform"
+  publisher: "Wikipedia"
+  date: "2026"
+  url: "https://en.wikipedia.org/wiki/2010%E2%80%932013_Icelandic_constitutional_reform"
+  tier: "tertiary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "The Supreme Court ruled the November 2010 assembly election null and void on 25 January 2011; the Althingi then appointed most of the winners to a Constitutional Council, by 30 votes to 21 with 7 abstentions."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the live article: sections on the election, its annulment, the appointment vote and the stalling of the bill. Used only for the sequence of events."
+
+- id: "iceland-constitutional-council/2011_rules-of-procedure"
+  title: "Rules of procedure of the Constitutional Council"
+  publisher: "Stjórnlagaráð (Constitutional Council of Iceland)"
+  date: "2011-04-13"
+  url: "http://www.stjornlagathing.is/english/rules-of-procedure"
+  tier: "primary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "Council meetings held in public and broadcast live; documents and communications published; a 'progress document' on the website, with amendments 'normally ... tabled for process once a week'; alternative options allowed if each has 'the support of a minimum of one fifth of the Council delegates'; the public may comment 'in public and under their personal names'; two readings, the second at least two days after committee reports are published."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 16 December 2013: Articles 4-15."
+
+- id: "iceland-constitutional-council/2011_bill-handed-over"
+  title: "The Constitutional Council hands over the bill for a new constitution"
+  publisher: "Stjórnlagaráð (Constitutional Council of Iceland)"
+  date: "2011-07-29"
+  url: "http://www.stjornlagathing.is/english/"
+  tier: "primary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "The bill, a prologue and 114 articles in 9 chapters, was 'unanimously approved by all delegates' on 27 July 2011 and presented to the Speaker on 29 July 2011."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 10 April 2013 of the English page."
+
+- id: "statistics-iceland/2013_referendum-2012"
+  title: "Þjóðaratkvæðagreiðsla 20. október 2012 / Referendum 20 October 2012 (Hagtíðindi 2013:1)"
+  publisher: "Statistics Iceland (Hagstofa Íslands)"
+  date: "2013-04-18"
+  url: "https://hagstofas3bucket.hagstofa.is/hagstofan/media/public/054fde13-26b9-4a3f-8b7b-5b352f736630/pub_doc_cLUdNTs.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["XI"]
+  supports: "Advisory referendum of 20 October 2012: 236,850 registered, 115,890 voted (48.9%); on whether the Council's proposals should form the basis of a new constitution, 73,509 yes and 36,302 no, 66.9% of yes-or-no answers."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the PDF linked from Wikipedia's referendum page: the summary, Table 9 and the English summary."
+
+- id: "iceland/1944_constitution"
+  title: "Constitution of the Republic of Iceland (English translation)"
+  publisher: "Government Offices of Iceland"
+  date: "1944"
+  url: "http://www.government.is/constitution/"
+  tier: "primary"
+  kind: "law"
+  parts: ["XI"]
+  supports: "Art. 79: if the Althingi adopts an amendment, it 'shall immediately be dissolved and a general election held', and the amendment takes effect only if the new Althingi 'then passes the resolution unchanged'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read Article 79 on the Wayback capture of 31 March 2013 of the government's translation."
+
+- id: "gylfason/2013_democracy-on-ice"
+  title: "Democracy on ice: a post-mortem of the Icelandic constitution"
+  authors: ["Thorvaldur Gylfason"]
+  publisher: "openDemocracy"
+  date: "2013-06-19"
+  url: "https://www.opendemocracy.net/en/democracy-on-ice-post-mortem-of-icelandic-constitution/"
+  tier: "secondary"
+  kind: "article"
+  parts: ["XI"]
+  supports: "By a former Council member: the council had 25 members and did four months of intensive work in 2011, with citizens invited to comment on its interactive website; 32 of 63 MPs declared support for the bill in writing, but the opposition threatened a filibuster, the majority declined to stop it, and the bill was not passed before the 2013 election."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full article; the author was a Council member, so the note attributes his account."
+
+- id: "grapevine/2021_poll-new-constitution"
+  title: "Poll: Most Icelanders Still Want A New Constitution"
+  authors: ["Andie Sophia Fontaine"]
+  publisher: "The Reykjavík Grapevine"
+  date: "2021-07-13"
+  url: "https://grapevine.is/news/2021/07/13/poll-most-icelanders-still-want-a-new-constitution/"
+  tier: "secondary"
+  kind: "news"
+  parts: ["XI"]
+  supports: "A June 2021 Gallup poll (1,626 respondents) found 53% supporting change in keeping with the Council's draft and 13% wanting no change; 'no party in any of the ruling coalitions to follow have submitted this draft to Parliament for final approval'."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full article."
+
+- id: "nolte/2022_chile-reform-rebooted"
+  title: "Chile's Constitutional Reform Process Rebooted"
+  authors: ["Detlef Nolte"]
+  publisher: "GIGA Focus Lateinamerika, German Institute for Global and Area Studies"
+  date: "2022-09"
+  url: "https://doi.org/10.57671/gfla-22042"
+  tier: "secondary"
+  kind: "report"
+  parts: ["XI"]
+  supports: "About 80% voted for reform and a convention in 2020; independents won 88 of 155 seats and only 34 members had run for office before; the convention was gender-balanced (78 men, 77 women) with 17 seats reserved for Indigenous candidates, and the text needed two-thirds of the convention; 'With 388 articles the text of the draft constitution was very long ... In parts, the proposal resembles more of a political manifesto than a constitution'; trust in the convention fell from 51% (August 2021) to 30%, and only 22% rated citizens' inclusion positively; the draft lost 62% to 38% on 86% turnout under compulsory voting, carried in only 8 of 346 municipalities."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The DOI resolves to SSOAR, which served a bot check; read the Wayback captures of the landing page (11 June 2025) and of the full PDF (6 September 2025)."
+
+- id: "chile/2022_decree-2078-plebiscite"
+  title: "Decreto exento N° 2.078: convoca a plebiscito nacional constitucional (Diario Oficial N° 43.293-B)"
+  publisher: "Ministerio del Interior y Seguridad Pública, Diario Oficial de la República de Chile"
+  date: "2022-07-04"
+  url: "https://www.diariooficial.interior.gob.cl/publicaciones/2022/07/04/43293-B/01/2152161.pdf"
+  tier: "primary"
+  kind: "law"
+  parts: ["XI"]
+  supports: "Recites that the 25 October 2020 plebiscite approved a new constitution drafted by a convention 'integrada exclusivamente por miembros elegidos popularmente'; the Convention delivered its proposal to the President on 4 July 2022; convenes the exit plebiscite for 4 September 2022, with compulsory voting for those domiciled in Chile."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the two-page decree, considerations 1-6 and articles 1-2."
+
+- id: "wikipedia/2026_chilean-constitutional-convention"
+  title: "Constitutional Convention (Chile)"
+  publisher: "Wikipedia"
+  date: "2026"
+  url: "https://en.wikipedia.org/wiki/Constitutional_Convention_(Chile)"
+  tier: "tertiary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "The convention had to draft and approve a text within nine months of its first session (4 July 2021), extendable once by three, failing which it would dissolve; every decision needed two-thirds of its 155 members."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the live article's sections on the mandate and on voting the articles."
+
+- id: "wikipedia/2026_2022-chilean-referendum"
+  title: "2022 Chilean constitutional referendum"
+  publisher: "Wikipedia"
+  date: "2026"
+  url: "https://en.wikipedia.org/wiki/2022_Chilean_national_plebiscite"
+  tier: "tertiary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "Reject 7,891,415 (61.89%) and approve 4,859,103 (38.11%) of valid votes; turnout 85.86% of 15,173,929; voting compulsory for the first time since 2012."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the live article's results box and lead; the official tribunal's proclamation linked there required a login, so the figures rest on Wikipedia."
+
+- id: "chile/2023_ley-21533"
+  title: "Modifica la Carta Fundamental, con el objeto de establecer un procedimiento para la elaboración y aprobación de una nueva Constitución Política de la República (boletín 15614-07; Ley N° 21.533)"
+  publisher: "Cámara de Diputadas y Diputados de Chile"
+  date: "2023-01-17"
+  url: "https://www.camara.cl/legislacion/ProyectosDeLey/tramitacion.aspx?prmID=16143&prmBOLETIN=15614-07"
+  tier: "primary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "The bill establishing the second process, entered on 21 December 2022, became Ley N° 21.533 (Diario Oficial 17 January 2023); its subjects include the Expert Commission, the Technical Admissibility Committee, the Constitutional Council and the plebiscite."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the Chamber's bill-tracking page; the status line and subject list."
+
+- id: "wikipedia/2026_2023-chilean-referendum"
+  title: "2023 Chilean constitutional referendum"
+  publisher: "Wikipedia"
+  date: "2026"
+  url: "https://en.wikipedia.org/wiki/2023_Chilean_constitutional_referendum"
+  tier: "tertiary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "Under the December 2022 agreement, 50 elected councillors amended a draft by 24 experts appointed by Congress, needing three-fifths; right-wing parties won more than three-fifths; the Council approved a 216-article text by 33 votes to 17 on 30 October 2023; on 17 December 2023, 55.76% voted against and 44.24% in favour, on 84.48% turnout under compulsory voting."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the live article's results box and its background and drafting sections."
+
+- id: "ireland/2024_referendum-results-1937-2024"
+  title: "Referendum Results 1937-2024"
+  publisher: "Department of Housing, Local Government and Heritage (Ireland)"
+  date: "2024"
+  url: "https://assets.gov.ie/static/documents/referendum-results-1937-2024.pdf"
+  tier: "primary"
+  kind: "report"
+  parts: ["XI"]
+  supports: "Re-checked: marriage equality (22 May 2015) 1,201,607 for and 734,300 against; Thirty-sixth Amendment (25 May 2018) 1,429,981 for and 723,632 against; care amendment (8 March 2024), worded 'shall strive to support such provision', 393,053 for and 1,114,404 against."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the PDF's result pages for the three referendums; shares computed by claude."
+
+- id: "kildarenow/2024_varadkar-care-wording"
+  title: "Varadkar unsure Citizens' Assembly wording on carers stronger than amendment"
+  publisher: "Kildare Now"
+  date: "2024-02-22"
+  url: "https://www.kildarenow.com/news/varadkar-unsure-citizens-assembly-wording-on-carers-stronger-than-amendment-7214425"
+  tier: "secondary"
+  kind: "news"
+  parts: ["XI"]
+  supports: "Re-checked: the Citizens' Assembly on Gender Equality recommended wording that 'obliges the State to take reasonable measures to support care within the home and wider community'; the referendum text said the State 'shall strive to support' family care."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the article (the address now redirects to a /national/ path)."
+
+- id: "cdd-stanford/2017_mongolia-summary-results"
+  title: "Summary Results from the National Deliberative Poll in Mongolia on Constitutional Reform"
+  publisher: "Center for Deliberative Democracy, Stanford University"
+  date: "2017-08"
+  url: "https://cdd.sites.stanford.edu/news/summary-results-national-deliberative-poll-mongolia-constitutional-reform"
+  tier: "primary"
+  kind: "report"
+  parts: ["XI"]
+  supports: "First application of Mongolia's law on deliberative polling, April 2017: 785 invited and 669 attended; after deliberation, support for a single six-year presidential term fell from 61.5% to 41%, and support for letting the prime minister appoint and dismiss cabinet members rose from 57% to 73%."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "The page redirects to a Google Drive file (MongoliaSummaryAug2017.pdf), downloaded and read in full; results reported by the lab that advised on the poll."
+
+- id: "stanford-ddl/2017_mongolia-first-national-deliberative-poll"
+  title: "Mongolia's First National Deliberative Poll on Constitutional Amendments"
+  publisher: "Deliberative Democracy Lab, Stanford University"
+  date: "2017-04-29"
+  url: "https://deliberation.stanford.edu/news/mongolias-first-national-deliberative-poll-constitutional-amendments"
+  tier: "primary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "Re-checked: on 29-30 April 2017, 669 participants deliberated on six possible constitutional amendments, the first poll under a new law requiring Deliberative Polling."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Re-read the news page, which links to the summary results."
+
+- id: "odonkhuu/2020_mongolia-participatory-reform"
+  title: "Mongolia's Long, Participatory Route to Constitutional Reforms"
+  authors: ["Munkhsaikhan Odonkhuu"]
+  publisher: "ConstitutionNet (International IDEA)"
+  date: "2020-01-20"
+  url: "https://constitutionnet.org/news/mongolias-long-participatory-route-constitutional-reforms"
+  tier: "secondary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "The 2019 amendments followed deliberative polling and a cross-party drafting group; parliament 'received comments of 327,375 citizens'; the President vetoed the resolution for a referendum; a consensus group agreed that the prime minister appoints and dismisses ministers; the President signed the amendments on 26 November 2019; presidents now serve 'a single six-year term, instead of the renewable four-year term'; in force 25 May 2020."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the full article."
+
+- id: "wikipedia-et/2026_rahvakogu"
+  title: "Rahvakogu"
+  publisher: "Vikipeedia (Estonian Wikipedia)"
+  date: "2026"
+  url: "https://et.wikipedia.org/wiki/Rahvakogu"
+  tier: "tertiary"
+  kind: "web"
+  parts: ["VIII", "XI"]
+  supports: "In January 2013 any citizen could post proposals on rahvakogu.ee; Praxis grouped them into 49 subtopics; a deliberation day on 6 April 2013 with 314 participants produced 15 proposals, which the President handed to parliament on 9 April."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the live Estonian article. Several statements carry 'citation needed', and it gives two counts of proposals (over 3,000 ideas; over 1,300 proposals), so the note uses neither."
+
+- id: "rahvakogu/2026_past-assemblies"
+  title: "Toimunud rahvakogud"
+  publisher: "Rahvakogu (rahvakogu.ee)"
+  date: "2026"
+  url: "https://rahvakogu.ee/toimunud-rahvakogud-rahvakogu/"
+  tier: "primary"
+  kind: "web"
+  parts: ["VIII", "XI"]
+  supports: "The 2013 Rahvakogu began amid a party-financing scandal; it made party financing fairer, lowered the thresholds for founding a party and standing in elections, toughened penalties for banned donations, widened the supervisory committee's powers, raised support for parties below the threshold, and obliged parliament to debate collective addresses with at least 1,000 signatures."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the organisers' page; the 2013 entry is at the end."
+
+- id: "postimees/2014_best-law-2013"
+  title: "Selgusid 2013. aasta parim ja halvim seadus"
+  publisher: "Postimees"
+  date: "2014-02-26"
+  url: "https://www.postimees.ee/2709952/selgusid-2013-aasta-parim-ja-halvim-seadus"
+  tier: "secondary"
+  kind: "news"
+  parts: ["VIII", "XI"]
+  supports: "A selection committee named the amendments to the Political Parties Act, which began in the Rahvakogu and were passed by parliament, the best law of 2013."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the archived article's opening paragraphs."
+
+- id: "change-org/2016_voces-ciudadanas-cdmx"
+  title: "Voces ciudadanas en la nueva Constitución de la CDMX"
+  publisher: "Change.org"
+  date: "2016"
+  url: "https://www.change.org/m/voces-ciudadanas-en-la-nueva-constituci%C3%B3n-de-la-cdmx"
+  tier: "primary"
+  kind: "web"
+  parts: ["XI"]
+  supports: "The Working Group helping the Head of Government draft Mexico City's constitution committed to answer petitions above 5,000 signatures via its Technical Secretariat, to have three members receive the author of petitions above 10,000, and the whole group above 50,000; the movement lists 7 petitions and 286,341 supporters."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Fetched the live movement page; the commitments are in 'About the movement'."
+
+- id: "constitucionpoliticacd/2017_cdmx-constitution-approved"
+  title: "La Ciudad de México ya tiene Constitución Política"
+  publisher: "Constitución Política Ciudad de México (constitucionpoliticacd.mx)"
+  date: "2017-01-31"
+  url: "http://constitucionpoliticacd.mx/la-ciudad-de-mexico-ya-tiene-constitucion-politica/"
+  tier: "secondary"
+  kind: "news"
+  parts: ["XI"]
+  supports: "The Constituent Assembly approved the constitution on 31 January 2017 after four and a half months' work; installed on 15 September 2016, it held 534 meetings; the constitution applies from 17 September 2018."
+  checked:
+    by: "claude"
+    on: "2026-10-14"
+    result: "verified"
+    note: "Read the Wayback capture of 21 April 2017."

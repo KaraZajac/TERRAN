@@ -57,9 +57,19 @@ Made on 12 October 2026 from Kara's brief: name the form of government an isonom
 | [qualified-lot.md](qualified-lot.md) | Drawing by lot among the qualified: the IETF's nominating committee, lotteries in research funding, Florence and Venice, earned and lapsing membership, the epistocracy debate, capture by practitioners, and lived experience |
 | [mixed-panels.md](mixed-panels.md) | What happens when ordinary people and experts sit in one body: lay judges, mixed citizen–politician assemblies, experts inside deliberation, status in small groups, and designs that keep experts advising |
 
+## Round four: how the Commonwealth runs
+
+Made on 14 October 2026 from Kara's brief: how the government will actually work, who does what between decisions, whether to have standing committees and agencies like the EPA, and how enforcement works. Alongside these notes, [../thoughts/walkthroughs.md](../thoughts/walkthroughs.md) walks fourteen processes through the text and [../thoughts/stress-tests.md](../thoughts/stress-tests.md) war-games twelve scenarios. The proposal built from all five is [../proposals/running-the-commonwealth.md](../proposals/running-the-commonwealth.md).
+
+| Note | Covers |
+| --- | --- |
+| [agencies.md](agencies.md) | The EPA as the reference case, executive and independent agencies, EU agencies, planetary bodies like the IAEA and WHO, executive federalism, capture, and the departments the six planetary powers need |
+| [enforcement.md](enforcement.md) | Why anyone complies, the EU's borrowed courts, global regimes without police, members that refuse, following money across borders, environmental limits, people and companies, and arrest without armies |
+| [legislative-workflow.md](legislative-workflow.md) | Standing committees, oversight, drafting offices, throughput and budgets, keeping law current, and citizens drafting constitutions |
+
 ## How the research was done
 
-Round one was split into eleven strands, one per note, run in parallel. A twelfth pass checked the drafting session's research, and a review pass re-checked the claims the synthesis files lean on. Round two added seven strands, and round three three more. As of 12 October 2026 the three rounds had produced 1,305 sources after merging duplicates: 947 primary, 315 secondary and 43 tertiary, of which 1,084 are verified, 204 partial and 17 unverified ([SOURCES.md](../SOURCES.md) has the live counts). Every strand worked to the same rules:
+Round one was split into eleven strands, one per note, run in parallel. A twelfth pass checked the drafting session's research, and a review pass re-checked the claims the synthesis files lean on. Round two added seven strands, round three three more, and round four three more. As of 14 October 2026 the four rounds had produced 1,574 sources after merging duplicates: 1,173 primary, 353 secondary and 48 tertiary, of which 1,341 are verified, 216 partial and 17 unverified ([SOURCES.md](../SOURCES.md) has the live counts). Every strand worked to the same rules:
 
 - **Opened, not searched.** Claims rest only on pages that were opened and read; search snippets don't count. A source that mattered but couldn't be opened is cited only to say so, and is marked unverified.
 - **Primary first.** Strands preferred the statute, treaty, ruling, original paper or official statistics, and used scholarship and journalism for evaluation.
