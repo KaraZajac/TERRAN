@@ -1298,3 +1298,33 @@
     on: "2026-10-10"
     result: "verified"
     note: "Added on review. Lovdata page: s. 6 fifth paragraph 'Politiet skal i alminnelighet være bevæpnet med skytevåpen i tjenesten'; Ikrafttredelse 'Kongen bestemmer'; kunngjort 19.06.2026."
+
+- id: "un/1948_udhr"
+  title: "Universal Declaration of Human Rights"
+  publisher: "United Nations General Assembly"
+  date: "1948-12-10"
+  url: "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+  tier: "primary"
+  kind: "law"
+  parts: ["I", "VIII", "IX"]
+  supports: "Arts. 5 and 9-12: no torture, no arbitrary arrest, a fair and public hearing by an independent tribunal, the presumption of innocence, no retroactive offences, no arbitrary interference with privacy. Art. 15 (nationality), Art. 17 (property) and Art. 21 ('periodic and genuine elections') would clash with the Charter if adopted whole. Art. 29: rights may be limited only by law, for others' rights, morality, public order and the general welfare."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Articles 5, 9 to 13, 15, 17, 18, 20, 21, 27 and 29 on the UN page, for the fourth draft's Part I.5."
+
+- id: "un/1966_iccpr"
+  title: "International Covenant on Civil and Political Rights"
+  publisher: "United Nations General Assembly (text published by the University of Minnesota Human Rights Library)"
+  date: "1966-12-16"
+  url: "http://hrlibrary.umn.edu/instree/b3ccpr.htm"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["IX"]
+  supports: "Art. 9: anyone arrested is brought promptly before a judge. Art. 14: presumption of innocence; legal assistance without payment for those who can't pay; no compulsion to testify against oneself; review of conviction by a higher tribunal. Art. 15: no punishment for what was not an offence when done."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Arts. 9(3), 14(2), 14(3)(d) and (g), 14(5) and 15(1) on the University of Minnesota copy; the OHCHR page was blocked."

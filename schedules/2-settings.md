@@ -2,7 +2,7 @@
 
 *Generated from [numbers.yaml](numbers.yaml) by `make schedules`: edit the YAML, not this file · [All Schedules](README.md) · [The Terran Charter](../CHARTER.md)*
 
-These numbers tune how the Commonwealth works. A planetary act that is not urgent may set each one anywhere within its allowed range. Moving a range, or setting a number outside it, is a change made only as the Articles change (Part V.6). Where a setting has no value yet, the first act that sets it must stay within its range, and a setting with no range yet needs a change made as the Articles change. A change to the voting age takes effect only after the next yearly voting day. A change to the size or term of a body applies from its next regular draw or appointment, and never shortens or lengthens a term being served. The values, the ranges and these rules bind; the reasons explain.
+These numbers tune how the Commonwealth works. A planetary act that is not urgent may set each one anywhere within its allowed range. Moving a range, or setting a number outside it, is a change made only as the Articles change (Part V.6). Where a setting has no value yet, the first act that sets it must stay within its range, and a setting with no range yet needs a change made as the Articles change. A change to the voting age takes effect only after the next yearly voting day. A change to the size or term of a body applies from its next regular draw or appointment, and never shortens or lengthens a term being served. Money is in 2026 US dollars and adjusts each year for prices, as Article 1 says; that adjustment is not a change to a number. The values, the ranges and these rules bind; the reasons explain.
 
 ## Article 1 — The Culture of Enough
 

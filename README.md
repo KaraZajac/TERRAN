@@ -12,13 +12,13 @@ The Terran Commonwealth it describes grows by choice and in stages, never by for
 
 ## Read it
 
-The Charter is a small book, by Kara Zajac. This is its third working draft, of 12 October 2026.
+The Charter is a small book, by Kara Zajac. This is its fourth working draft, of 21 December 2026.
 
 | Layer | What it holds | How hard to change |
 | --- | --- | --- |
-| [The Foundations](CHARTER.md) | The Preamble and Parts I–V: who terrans are, the Seven Principles, the floor and the ceiling, a utopia of utopias, and how the Charter changes | Two-thirds in two votes of all terrans, a year apart |
+| [The Foundations](CHARTER.md) | The Preamble and Parts I–V: who terrans are, the Seven Principles, the floor and the ceiling, a utopia of utopias, and how the Charter changes | Two-thirds in two votes of all terrans a year apart, with a majority in most regions |
 | [The Articles of Terra](articles/README.md) | Nine short Articles on how the Commonwealth works, from the culture of enough to becoming the Commonwealth | Two votes of all terrans a year apart, each with a majority overall and in most regions |
-| [The Schedules](schedules/README.md) | Every number and list the Articles use, each with its reason and a range | Safeguards as the Articles; settings by planetary act, within a range |
+| [The Schedules](schedules/README.md) | The numbers and lists the other two layers use, with a reason and a range for each number | Safeguards as the Articles; settings by planetary act, within a range; the floor's level by planetary act, upward only |
 | [The Commentary](commentary/README.md) | Why each part says what it says, and the evidence | Not binding |
 
 What changed from draft to draft is in [CHANGELOG.md](CHANGELOG.md).

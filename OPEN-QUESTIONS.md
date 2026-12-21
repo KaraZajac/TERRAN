@@ -1,6 +1,6 @@
 # Open questions for the next draft
 
-*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
+*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 21 December 2026 for the fourth · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
 
 The draft's five open questions now have evidence and options behind them. The research also turned up a short list of fixes and credits, where the text contradicts itself, its sources, or the precedents it credits. And it raised about seventy narrower questions, listed by Part.
 
@@ -100,6 +100,8 @@ Whatever the choice, fix VIII.5, and hold keys on a k-of-n threshold with recove
 
 > Are half and nine in ten of humanity the right points for stages two and three?
 
+*In part: in the fourth draft, nations join only by a vote of their people (9.1), and stage three begins only once nine in ten have joined for a year (9.4). Whether the thresholds are right is still open.*
+
 **What the research says**
 
 - **The thresholds copy the Earth Constitution's population triggers but drop its other safeguards.** There, stage two also needs half of nations, referendums need 25% turnout, rivals may join in pairs, and members pledge never to use force against each other. ([commonwealth](research/commonwealth.md))
@@ -142,7 +144,7 @@ Whatever the choice, fix VIII.5, and hold keys on a k-of-n threshold with recove
 
 > Once nations are gone, may a community ever leave the Commonwealth, and on what terms?
 
-*Second draft: XII.8 adds a way out if safeguards fail. The people keep their floor rights, the community keeps its ceiling duties, and the Court keeps its authority over past acts (option B below). Leaving by choice is still open.*
+*Second draft: XII.8 adds a way out if safeguards fail. The people keep their floor rights, the community keeps its ceiling duties, and the Court keeps its authority over past acts (option B below). Leaving by choice is still open. Fourth draft: a community that leaves also stays bound by the ban on weapons of mass destruction (9.8).*
 
 **What the research says**
 
@@ -166,7 +168,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Preamble and Part I
 
 - [ ] Does the Charter bind every terran, or those who choose it? ([lineage](research/lineage.md))
-- [ ] Reconcile I.1's irrevocable standing with Principle IV and IX.4's fair hearing. Principle IV says those who take others' freedom without just cause "cannot claim the Charter's protection for their own". ([lineage](research/lineage.md), [commonwealth](research/commonwealth.md))
+- [ ] Reconcile I.1's irrevocable standing with Principle IV and IX.4's fair hearing. Principle IV says those who take others' freedom without just cause "cannot claim the Charter's protection for their own". ([lineage](research/lineage.md), [commonwealth](research/commonwealth.md)) *Sharper in the fourth draft, which guarantees every terran the Universal Declaration's rights (I.5).*
 - [ ] Does the Commonwealth's authority follow people, territory, or both? ([commonwealth](research/commonwealth.md))
 - [ ] Should the Charter address population, as Humanist Manifesto II and the Earth Charter do? ([lineage](research/lineage.md))
 - [ ] "For most of our history we have divided ourselves by nation" may read as anachronistic, since nations are fairly recent. Flagged, but not researched. ([lineage](research/lineage.md))
@@ -180,7 +182,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [x] Credit The Satanic Temple's Seven Tenets, and if so, how? Part II adapts their 2014 text in number, order and substance. ([lineage](research/lineage.md)) *Done in the third draft: "The Seven Principles adapt The Satanic Temple's Seven Fundamental Tenets."*
 - [ ] Do the Principles bind individuals, or only institutions? ([lineage](research/lineage.md))
 - [ ] Is Principle V a rule for public decisions, or for private belief, given that I.3 lets faith flourish? ([lineage](research/lineage.md))
-- [ ] Is Principle VII an aid to reading the text, or an override of it? ([lineage](research/lineage.md), [living charter](research/living-charter.md))
+- [x] Is Principle VII an aid to reading the text, or an override of it? ([lineage](research/lineage.md), [living charter](research/living-charter.md)) *Settled in the fourth draft: an override, but one only the Planetary Court may use, and only to protect a terran.*
 - [ ] Narrow Principle IV's forfeiture: limits set by a court after fair process, proportionate to harm, with an intent element. ([lineage](research/lineage.md))
 
 ### Part III
@@ -190,6 +192,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] Move the floor and ceiling lists into a revisable schedule? How can items be renamed or merged without counting as "lowering" under XI.4? ([floor and ceiling](research/floor-and-ceiling.md)) *In part: the third draft keeps both lists in the Foundations, and records the Earth Science Panel's ranges and the ceiling's limits in [Schedule 4](schedules/4-boundaries.md). Renaming or merging items is open.*
 - [x] Who certifies "the best available science", and who picks where in the risk zone a limit sits? ([floor and ceiling](research/floor-and-ceiling.md)) *Settled: an Earth Science Panel publishes recommended ranges every four years. Ceiling acts within them need two-thirds of a panel and the Council of Communities' key, and acts outside them are void (III, VIII.12).*
 - [ ] Seven of nine boundaries are already crossed. Replace the no-crossing rule with fair shares and timelines, and on what sharing principle? ([floor and ceiling](research/floor-and-ceiling.md)) *In part: a sharing principle, adopted as a Charter amendment, now divides the ceiling into fair shares with timelines, and where a limit is already crossed, everyone moves toward their share on that timeline (III). The principle itself is open.*
+- [ ] What level should each need in the floor have, and how should it allow for local prices and climates? *New in the fourth draft, which records the floor's level in [Schedule 6](schedules/6-floor.md) but sets none.* ([floor and ceiling](research/floor-and-ceiling.md))
 - [ ] Should the stricter of the safe and just limits govern, with a duty to protect and compensate people harmed? ([floor and ceiling](research/floor-and-ceiling.md))
 - [ ] Replace the per-person count with two headlines: the share of terrans above every floor item, and the distance to each boundary? ([floor and ceiling](research/floor-and-ceiling.md))
 - [ ] Should the Charter say anything about growth? ([floor and ceiling](research/floor-and-ceiling.md))
@@ -213,8 +216,8 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Part VI
 
 - [x] Credit Nozick's framework for utopia, naming the departure: a floor and a ceiling? ([lineage](research/lineage.md)) *Done in the third draft, where Part VI is Part IV: "A utopia of utopias draws on Robert Nozick's framework for utopia, joined here to a floor and a ceiling."*
-- [ ] What do communities owe children and people who leave: education to the floor standard, a fair share of communal assets? ([lineage](research/lineage.md))
-- [ ] May communities set entry conditions, given VIII.10's right to move to any community? ([deliberation](research/deliberation.md))
+- [ ] What do communities owe children and people who leave: education to the floor standard, a fair share of communal assets? ([lineage](research/lineage.md)) *In part: in the fourth draft, those who raise children act for them, in the child's interest, until they can choose for themselves (I.6). What leavers are owed is open.*
+- [ ] May communities set entry conditions, given VIII.10's right to move to any community? ([deliberation](research/deliberation.md)) *The right reaches nations too: one that joins is a member community (2.10 in the third draft), so any terran may move there.*
 
 ### Part VII
 
@@ -229,7 +232,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 
 - [x] What share of terrans, over what period and across how many regions, sends a proposal to an assembly? ([deliberation](research/deliberation.md)) *Settled: VIII.1, with twelve months to gather signatures.*
 - [ ] Keep the original proposal on the ballot beside the assembly's version, with a tie-break question, as Switzerland does? ([deliberation](research/deliberation.md))
-- [ ] Who checks proposals against the Seven Principles before a vote, and can the Court void a result? ([deliberation](research/deliberation.md)) *In part: the Court checks each act before its vote (VIII.4) and voids ceiling acts outside the science's range (VIII.12). Whether it can void other results is open.*
+- [x] Who checks proposals against the Seven Principles before a vote, and can the Court void a result? ([deliberation](research/deliberation.md)) *Settled: the Court checks each act before its vote (VIII.4), and in the fourth draft it may strike down any act that breaks the Charter (7.1).*
 - [x] Set the assembly's size, the traits it matches, a published selection algorithm and audits. Should regional assemblies feed a global one? ([deliberation](research/deliberation.md)) *Settled: VIII.3 and VIII.15. The draft doesn't nest regional assemblies.*
 - [x] Stewards: how long is the term, is re-election allowed, how is a Steward removed, and why a direct election? ([deliberation](research/deliberation.md)) *Settled: VIII.7.*
 - [ ] Ombudsman: selection, term, size, powers and oversight. May it review judgments? ([deliberation](research/deliberation.md), [accountability](research/accountability.md)) *In part: VIII.9 sets a council of five, drawn from certified candidates, on fixed terms, removable only for misconduct, with a protected budget, and the Court hears complaints against it. The third draft sets terms of seven years ([Schedule 1](schedules/1-safeguards.md)). Whether the term is single, as for Stewards and judges, and review of judgments are open.*
@@ -268,13 +271,17 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] What threshold do the 25-year review's proposals face, and may the review touch XI.4? ([living charter](research/living-charter.md)) *In part: review proposals are amendments, so XI.3 applies. Whether the review may touch XI.4 is open.*
 - [ ] Is 25 years too long between reviews? Jefferson proposed 19, and US states that put regular convention questions to voters use 9 to 20 years. ([living charter](research/living-charter.md))
 - [ ] A rule for when the floor and the ceiling conflict? ([living charter](research/living-charter.md))
-- [ ] Define "votes": how blanks count, the base, and any spread across regions. ([living charter](research/living-charter.md)) *In part: a change to the Articles now also needs a majority in a majority of the regions (V.5 in the third draft). How blanks count, and the base, are open.*
+- [ ] Define "votes": how blanks count, the base, and any spread across regions. ([living charter](research/living-charter.md)) *In part: a change to the Articles, and since the fourth draft to the Foundations, also needs a majority in a majority of the regions (V.4 and V.5). How blanks count, the base, and how many must join before a region counts are open.*
 
 ### Part XII
 
 - [ ] XII.5 matches the ICC's practice in the Philippines case, which kept jurisdiction over crimes committed while the state was a party even though the investigation was authorised after the exit. Article 127(2)'s text is narrower. Keep the wider wording on purpose? Add a one-year notice period, a duty to cooperate that survives exit, and a delay during armed conflict? ([commonwealth](research/commonwealth.md), [living charter](research/living-charter.md))
 - [ ] Do individuals keep digital citizenship if their nation leaves? ([commonwealth](research/commonwealth.md))
-- [ ] Who owes the floor before stage two? ([lineage](research/lineage.md))
+- [ ] Who owes the floor before stage two? ([lineage](research/lineage.md)) *In part: the Commonwealth owes it from stage two (V.9 in the fourth draft). Who owes it until then is open.*
+- [ ] How long may a joining nation take to dismantle its weapons of mass destruction, and who verifies it? The nuclear ban treaty's parties set ten years, extendable by five [sipri/2023_tpnw-first-msp]. ([commonwealth](research/commonwealth.md))
+- [ ] Should leaving take a vote of the people, as joining now does (9.1 and 9.5)?
+- [ ] May a community that leaves after stage three raise an army? 9.8 holds it only to the ban on weapons of mass destruction.
+- [ ] After stage three, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count?
 
 ### From the research of 9 October: dropped or unanswered
 

@@ -4,11 +4,11 @@
 
 Terrans plan as a species that intends to live for tens of thousands of generations and millions of years.
 
-1. **Future terrans.** Terrans not yet born are terrans too. Their claim on the floor and the ceiling is as strong as ours.
+1. **Future terrans.** The generations still to come have as strong a claim on the floor and the ceiling as we do. That gives no one standing before birth (Part I.1), and no one a right over another's body (Principle III).
 2. **No gambling the future.** No generation may spend down what later generations need, or take risks that could end the human story.
-3. **Guardians.** Guardians speak for future terrans and for the living world, because neither can vote. Half are drawn by lot from among all terrans and half are nominated by scientific bodies. Each serves one [ten-year][guardian-term] term, and successors are chosen automatically so no seat sits empty.
+3. **Guardians.** Guardians speak for future terrans, for children, and for the living world, because none of them can vote. Half are drawn by lot from among all terrans and half are nominated by scientific bodies. Each serves one [ten-year][guardian-term] term, and successors are chosen automatically so no seat sits empty.
 4. **The long-view test.** Every planetary act is weighed for its effects across generations, not only on the terrans alive today. Each carries the Guardians' long-term impact statement, prepared by independent scientists. If the Guardians find likely serious, irreversible harm, the act waits [one year][long-view-wait] and is decided again: by a fresh panel or, if all terrans passed it, by a new vote of all terrans.
-5. **Follow or explain.** Every institution must follow the Guardians' recommendations or publicly explain why not.
+5. **Follow or explain.** Every institution must follow the Guardians' recommendations or publicly explain why not. Courts are exempt when they judge.
 6. **Precaution.** Guardians may bring cases before the Planetary Court. Whoever proposes an activity that risks serious or lasting harm must show that it is safe.
 7. **Protected and accountable.** The Guardians' budget is a fixed share of planetary revenue that no vote or official can cut. Guardians are bound by duties of care, and the Court and the Ombudsman council oversee them as they oversee everyone else.
 

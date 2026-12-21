@@ -25,9 +25,10 @@ schedules:
       emergencies, protect terrans' power to propose and to call a vote, and fix the
       size of the bodies that guard against capture. They change only as the Articles
       do (Part V.6), so a passing majority can't use an ordinary act to loosen a check
-      on itself. Only the values bind. Each range shows where the research suggests the
-      number could sensibly sit, as advice for any future vote, and each reason explains
-      the choice.
+      on itself. Money is in 2026 US dollars and adjusts each year for prices, as Article 1
+      says; that adjustment is not a change to a number. Only the values bind. Each range
+      shows where the research suggests the number could sensibly sit, as advice for any
+      future vote, and each reason explains the choice.
   settings:
     file: 2-settings.md
     title: Schedule 2 — Settings
@@ -39,8 +40,9 @@ schedules:
       and a setting with no range yet needs a change made as the Articles change. A
       change to the voting age takes effect only after the next yearly voting day. A
       change to the size or term of a body applies from its next regular draw or
-      appointment, and never shortens or lengthens a term being served. The values,
-      the ranges and these rules bind; the reasons explain.
+      appointment, and never shortens or lengthens a term being served. Money is in 2026 US
+      dollars and adjusts each year for prices, as Article 1 says; that adjustment is not a
+      change to a number. The values, the ranges and these rules bind; the reasons explain.
 
 numbers:
 
@@ -187,7 +189,7 @@ numbers:
     range: up to 90 days
     why: >-
       Brings the ruling inside the 100 days terrans have to call a vote on the act (3.5).
-      The known failure is an umpire that never finds against the centre: the EU's Court
+      The known failure is an umpire that never finds against the center: the EU's Court
       has never voided a measure on subsidiarity grounds ([scale and
       federalism](../research/scale-and-federalism.md)). A deadline at least forces a
       ruling.
@@ -310,6 +312,20 @@ numbers:
       [royo/2020_decide-madrid]. A Swiss initiative needs about 1.8%
       [swissvotes/2026_dataset].
 
+  - id: petition-region-share
+    schedule: safeguards
+    name: Least share of the signatures needed that a region must supply to count
+    value: 0.05
+    show: 5%
+    range: 2% to 10% (a judgment)
+    why: >-
+      Without a minimum, one signature from each extra region would meet the spread rule.
+      The European Citizens' Initiative sets a minimum for each country it counts
+      [eci/2026_how-it-works], and Nigeria's president needs a quarter of the votes in each
+      state counted [nigeria/1999_constitution]. At 5%, a petition of one million needs
+      50,000 signatures from each region counted, however many sign in all, so opponents
+      can't sink a petition by signing it. No precedent for the figure itself.
+
   - id: signature-window
     schedule: safeguards
     name: Time to gather signatures
@@ -388,6 +404,19 @@ numbers:
       scale](../research/sortition-at-scale.md)), and one option floats samples of perhaps
       10,000 ([decision mechanisms](../research/decision-mechanisms.md)).
 
+  - id: panel-majority
+    schedule: safeguards
+    name: Share of a deciding panel's votes that passes an act, at least
+    value: 0.53
+    show: 53%
+    range: 52% to 54% (a judgment)
+    why: >-
+      A panel of 1,000 can miss all terrans' split by about 3 points, and a rejected act
+      gets a second panel. With a bare majority, an act that 49% of terrans support would
+      pass one of its two panels 44% of the time; at 53%, about 1%. The price is that an
+      act 52% support passes its first panel only 27% of the time (estimates, assuming
+      perfectly random panels).
+
   - id: rejected-wait
     schedule: settings
     name: Bar on an act rejected twice
@@ -400,6 +429,18 @@ numbers:
       No precedent in the research. The nearest is Switzerland, where a refused urgent
       act can't be renewed. A shorter bar would let an assembly resubmit an act until
       some panel passes it.
+
+  - id: popular-lock
+    schedule: safeguards
+    name: Time before a panel may change what a vote of all terrans decided
+    value: 3
+    show: three years
+    range: three years or longer
+    why: >-
+      Nevada bars its legislature from changing a law its voters initiated for three years,
+      and lets only another direct vote change a law they upheld in a referendum
+      [nevada/1864_constitution]. With no wait, a panel of 1,000 could undo at once what all
+      terrans had just decided.
 
   - id: veto-days
     schedule: safeguards
@@ -526,10 +567,10 @@ numbers:
 
   - id: budget-shares
     schedule: safeguards
-    name: Protected budget shares, for the independent offices, inspectors, Ombudsman council and Guardians
+    name: Protected budget shares, for the independent offices, Planetary Court, Ombudsman council and Guardians
     value: null
     show: Not yet set
-    where: ["4.5", "7.3", "7.11", "8.7"]
+    where: ["4.5", "7.1", "7.11", "8.7"]
     range: —
     why: >-
       Costa Rica's constitution gives its judiciary at least 6% of ordinary revenue
@@ -716,6 +757,18 @@ numbers:
     why: >-
       An option from the research, not a precedent: a panel drawn in advance confirms
       or ends the emergency long before its 21 days run out.
+
+  - id: redeclare-wait
+    schedule: safeguards
+    name: Time after an emergency ends unconfirmed when declaring it again needs a panel first
+    value: 1
+    show: a year
+    range: —
+    why: >-
+      New here. Otherwise the Stewards could declare the same emergency afresh each time it
+      ended unconfirmed, and no panel would ever have approved it. Swiss urgent acts, once
+      rejected, can't be renewed at all [switzerland/1999_federal-constitution]; a panel's
+      approval leaves room for a hazard that has grown.
 
   - id: emergency-panel
     schedule: safeguards
@@ -923,6 +976,17 @@ numbers:
       Russia, North Korea and Israel, all nuclear-armed, hold 9.5% of humanity
       [un-desa/2024_world-population-prospects; aca/2026_nuclear-who-has-what]. At nine in
       ten they could all stay outside; above about 90.5% they could not.
+
+  - id: stage-three-wait
+    schedule: safeguards
+    name: How long that share must hold before stage three begins
+    value: 1
+    show: a year
+    range: one to two years (a judgment)
+    why: >-
+      The right to leave ends when stage three begins (9.5), so members need warning. A year
+      takes in one voting day (3.5) and shows the share is no passing peak. No precedent in
+      the research.
 
   - id: tripwire-council
     schedule: safeguards

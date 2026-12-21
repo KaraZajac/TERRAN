@@ -776,3 +776,48 @@
     on: "2026-10-10"
     result: "verified"
     note: "CSV downloaded and filtered for Time 2026, Variant Medium (values in thousands); shares computed from these rows."
+
+- id: "un/1968_npt"
+  title: "Treaty on the Non-Proliferation of Nuclear Weapons"
+  publisher: "United Nations (text published by the US Department of State)"
+  date: "1968-07-01"
+  url: "https://2009-2017.state.gov/t/isn/trty/16281.htm"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["XII"]
+  supports: "Art. I: each nuclear-weapon State Party undertakes 'not to transfer to any recipient whatsoever nuclear weapons', or control over them, 'directly, or indirectly'."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Article I's transfer clause on the State Department's archived page, and compared it with the Wikisource copy. The UNODA page returned an empty shell and the IAEA's PDF was blocked. The clause binds nuclear-weapon states that are parties; aca/2026_nuclear-who-has-what lists the possessors outside the treaty."
+
+- id: "un/1972_bwc"
+  title: "Biological Weapons Convention"
+  publisher: "United Nations (text published by the US Department of State)"
+  date: "1972-04-10"
+  url: "https://2009-2017.state.gov/t/isn/4718.htm"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["XII"]
+  supports: "Art. III: each State Party undertakes 'not to transfer to any recipient whatsoever, directly or indirectly', any of the agents, toxins, weapons, equipment or means of delivery the Convention covers."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Article III's transfer clause on the State Department's archived page. The UNODA and ICRC pages returned empty shells."
+
+- id: "opcw/1997_cwc-article-i"
+  title: "Chemical Weapons Convention, Article I: General Obligations"
+  publisher: "Organisation for the Prohibition of Chemical Weapons"
+  date: "1993-01-13"
+  url: "https://www.opcw.org/chemical-weapons-convention/articles/article-i-general-obligations"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["XII"]
+  supports: "Each State Party undertakes 'never under any circumstances' to develop, produce, otherwise acquire, stockpile or retain chemical weapons, 'or transfer, directly or indirectly, chemical weapons to anyone'."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Article I(1) on the OPCW site."

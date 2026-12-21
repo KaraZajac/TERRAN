@@ -611,3 +611,18 @@
     on: "2026-10-10"
     result: "verified"
     note: "Read the page introduction and opening recitals; the adoption date is not shown on the page."
+
+- id: "un/1989_crc"
+  title: "Convention on the Rights of the Child"
+  publisher: "United Nations General Assembly (text published by UNICEF)"
+  date: "1989-11-20"
+  url: "https://www.unicef.org/child-rights-convention/convention-text"
+  tier: "primary"
+  kind: "treaty"
+  parts: ["I", "VI"]
+  supports: "Art. 3: the best interests of the child 'shall be a primary consideration'. Art. 5: parents and others responsible give guidance 'in a manner consistent with the evolving capacities of the child'. Art. 12: a child who can form views may express them, and they are given due weight."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Arts. 3(1), 5 and 12(1) on UNICEF's page, and compared them with the University of Minnesota copy; the OHCHR page was blocked."

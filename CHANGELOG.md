@@ -2,6 +2,96 @@
 
 The Charter's draft history, newest first. Each entry says what changed and why. The git history holds the exact wording of every version.
 
+## Fourth working draft — 21 December 2026
+
+Kara asked for a review of the third draft. Claude read it against itself, its sources and its notes, and a second AI reader went through the binding text alone. They found sixteen serious problems that the notes had missed or only touched on: clauses that contradicted each other, promises with nothing behind them, and rules that could be turned against their own purpose. This draft fixes them. It adopts neither pending proposal.
+
+**Kara's decisions**
+
+- **8.1** is about generations to come. It gives no one standing before birth.
+- **9.1.** Nations, cities and communities join only by a vote of their people.
+- **Principle VII.** Only the Planetary Court may let compassion, wisdom and justice override the wording, and only to protect a terran.
+
+**The Foundations**
+
+- **I.5 (new), Rights.** Every terran holds at least the rights in the Universal Declaration of Human Rights, read to fit this Charter. The third draft had one sentence on fair process and one on privacy, in a text meant to replace national constitutions.
+- **I.6 (new), Children.** No draft had mentioned them. They hold every right except those that wait for the voting age. Those who raise them act for them until then, or until a court finds them ready to choose.
+- **Principle VII**, as above. The same limit covers setting a law aside under Principle II, which says that "justice prevails" over laws and institutions. V.2 now reads the Charter by its spirit "within the limits of Principle VII".
+- **Part III.** A planetary act sets the level that meets each need, recorded in the new Schedule 6. It may rise, but never fall. Before, V.7 protected a floor whose height no one had set. Until a level is set, the list's own words apply.
+- **IV.6 (new), Weapons and armies.** The ban on weapons of mass destruction is stated for the first time; the Articles had only mentioned it. The design behind the second draft let the ban loosen "only as the science allows", but the second draft kept that rule for ceiling limits alone, and its entry below doesn't say so. IV.6 replaces both. From stage three, no community or private body may raise or keep an army.
+- **V.3.** The Schedules hold what both other layers use, since Part III now points to Schedule 6. The front of CHARTER.md says the same.
+- **V.4.** An amendment to the Foundations also needs a majority in most regions, as a change to the Articles already did. Without that, a bloc in a few populous regions could have changed the Foundations more easily than the Articles.
+- **V.6.** A planetary act that isn't urgent may set the floor's level or raise it. Choosing the first regions needs neither regional majorities nor draws by region.
+- **V.9 (new), The transition.** Until stage three, nations may be members, and a vote of all terrans counts only those who have joined. From stage two the Commonwealth owes the floor to those who have joined, and from stage three to everyone. The Articles already said most of this, but the Foundations said otherwise, and they prevail.
+
+**The Articles**
+
+- **Article 1.** The opening says "honor comes from", not "status". 1.1 defines greed as "far more than one needs", so it no longer condemns the comfort 1.3 allows. 1.8 still counts as a terran's own any wealth they put into a foundation, or another body with no owner, while they or their relatives control it. 1.13 covers businesses, since nonprofits have no ownership to share.
+- **2.4.** The planetary list adds the level of the floor.
+- **2.8.** Inspectors investigate, as a power of their own.
+- **2.10.** Communities choose delegates in proportion to their people, and no terran is counted twice.
+- **3.1.** Where signatures must span regions, a region counts only if it supplies at least 5% of the number needed. Before, one signature would have done.
+- **3.4.** An act needs at least 53% of a panel, not a bare majority.
+- **3.5.** A majority of the votes cast decides a vote of all terrans, except on changes to the Charter. The first draft said "a majority decides" when every terran voted; the second made that the panels' rule and left public votes without one.
+- **3.7.** For three years, an act that would change what all terrans decided goes back to them, not to a panel. Emergency measures lapse with their emergency, as 6.2 says; 3.7 had said they could be renewed. Since IV.6 now holds the weapons ban, 3.7 says that acts carrying it out never lapse, unless they were made urgent.
+- **3.8.** "The level of the floor" replaces "eligibility for the floor", which every terran is owed.
+- **The diagram** in Article 3 drops the doughnut account as a source of proposals, since 3.1 never named it. It adds the 53%, and the year's wait after all terrans pass a proposal the Guardians flagged (8.4).
+- **4.3.** Anyone can reproduce a draw, from a list that identifies no one, but a panel's list stays sealed until it has voted. If a panel proves to be wrongly drawn, a new one votes instead. The third draft let anyone rerun a draw at once, which would have revealed the panel before its vote. Emergency panels are kept secret too.
+- **4.5 and 7.3.** Inspectors form an independent office and bring cases to court themselves. They had answered to the Court that judges those cases. Only a court may order a search. Members of every independent office can be removed only for misconduct proven before the Planetary Court; the third draft didn't say who decides.
+- **6.1.** Once an emergency ends unconfirmed, the same hazard may be declared again within a year only if a panel confirms it first. Confirming an emergency, and extending it the first time, take the same 53% as an act, so an emergency never faces a smaller check.
+- **6.2 and 6.3.** No emergency may postpone a draw, or stop any body the Charter sets up. An urgent act may skip its named waits without counting as an emergency measure; read literally, 6.2 had outlawed 6.4. Article 6's opening says that no emergency may silence "a council", where it had named only the Ombudsman council.
+- **6.4.** If an urgent act that tightened a ceiling limit lapses, the earlier limit returns, unless the science has since ruled it out.
+- **7.1.** The Court's rulings bind, it may strike down any act, rule, emergency measure or member's law that breaks the Charter, and its budget is protected.
+- **7.4.** Fair process covers detention and the loss of assets, not only punishment. It adds the presumption of innocence, a lawyer, silence, appeal, and no punishment for what broke no law at the time, counting the Charter and international law.
+- **8.3 and 8.5.** Guardians speak for children too. Courts needn't follow or explain when they judge, since Guardians bring cases before them.
+- **9.2.** Nations dismantle their own weapons under verification, on a published timetable set by planetary act. The third draft had them hand the weapons to the Commonwealth. The nuclear, biological and chemical weapons treaties all bar that, and the Commonwealth has no army to guard them. The Article now credits the Treaty on the Prohibition of Nuclear Weapons for dismantling on a timetable.
+- **9.4.** Stage three begins a year after nine in ten have joined, if the share has held. It dismantles the armies of member nations, not of every nation.
+- **9.8.** A community that leaves stays bound by the weapons ban.
+- **Spelling** in the binding text is American: "defenses", "enroll", and "center" in Schedule 1.
+
+**Where the fixes changed on the way**
+
+Five fixes would have done harm as first proposed to Kara:
+
+- **The Universal Declaration** grants a nationality, protects property and requires elections. Adopted whole, it could have outlawed a Commonwealth without nations, the wealth limit, and deciding by lot. I.5 says how the Charter meets each.
+- **Wealth in foundations** was to count as held by whoever controls it. That would have charged the trustees of hospitals and churches with their endowments. 1.8 counts only what the giver still controls.
+- **Regional majorities in V.4** would have made the first regions impossible to choose, since there are none yet to count. V.6 exempts that one choice.
+- **Re-declaring a refused emergency** was to be barred outright. A small outbreak can grow, so a panel may confirm it first instead.
+- **The transition** was to let Article 9 override the Foundations. Article 9 changes by a lower bar, so a majority could then have suspended any right until stage three. V.9 names the only exceptions instead.
+
+The second reader then checked the new wording, and its corrections are in the text above.
+
+**The Schedules**
+
+- **Schedule 1** gains five safeguards: 53% to pass an act (3.4), 5% of the signatures from each region (3.1), three years before a panel may change what all terrans decided (3.7), a year in which an unconfirmed emergency needs a panel first (6.1), and a year before stage three (9.4). The protected budgets now include the Court's.
+- **Schedules 1 and 2** say that money adjusts each year for prices. Only Article 1's note had said so, while the Schedules fixed each amount.
+- **Schedule 3** lists both kinds of change that need regional majorities, and how the first regions are chosen.
+- **Schedule 6, The Floor (new)** has a row for each need. No level is set yet.
+
+**Defaults to confirm**
+
+- **The five new numbers.** 53% stops some acts that a slim majority supports: one with 52% support passes its first panel about a quarter of the time (estimate).
+- **The rules added along the way:** only a court may order a search (7.3); draws use lists that identify no one (4.3); an emergency takes 53% to confirm (6.1); misconduct is proven before the Planetary Court (4.5); a planetary act sets the timetable for dismantling weapons (9.2); and the Statistics Office announces when nine in ten have joined (9.4).
+
+**Where the pending proposals now meet the text**
+
+- [running-the-commonwealth.md](proposals/running-the-commonwealth.md): its rewrite of 7.1 would need to keep the new sentences on rulings and budget. Its addition to 7.3 is now done. Its additions to 6.2 fit beside the new wording and overlap I.5. Its 9.11 lets a founding assembly choose regions provisionally, which V.6 doesn't allow for.
+- [isonomy.md](proposals/isonomy.md): its Schedule 6, Fields, would become Schedule 7, and its 8.3 would need to keep children.
+
+**Still open**
+
+- **Principle IV** still says that those who take others' freedom "cannot claim the Charter's protection", which can undercut I.5's rights.
+- **V.7** still protects neither itself nor the rest of the Foundations, such as standing from birth (I.1), rights (I.5) and the right to leave (IV.3).
+- **Regions** count under V.4 and V.5 however few terrans there have joined, so a few hundred recruits could block a change to the Charter. A minimum would stop that, but while most regions are thin it would let one large nation decide alone.
+- **An emergency a panel confirmed** can still be declared again once it ends, which restarts its thresholds, and nothing says that planetary acts prevail over community law. The running-the-commonwealth proposal answers both.
+- **The stress tests' serious failures** mostly stand, from panels that volunteers can fill to checks with no deadline. The two proposals answer some of them.
+- **New questions**, in [CHARTER.md](CHARTER.md#open-questions-for-the-next-draft) and [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md): the floor's level, how long dismantling may take, whether leaving should take a popular vote, whether a community that leaves may raise an army, and whether terrans who never joined count after stage three.
+
+**Tools and housekeeping**
+
+- Seven source records are new, for the Universal Declaration, the Covenant on Civil and Political Rights, the Convention on the Rights of the Child, the three weapons treaties and Nevada's constitution. Two of them add to records already held.
+- The Commentary, the open questions, the READMEs and the header of [pressure-points.md](thoughts/pressure-points.md) follow the new text. The walkthroughs and stress tests still describe the third draft.
+
 ## Third working draft — 12 October 2026
 
 The Charter becomes a small book. One long document had mixed three kinds of text that should change at different speeds: principles meant to last, the machinery of government, and numbers that need tuning. Kara chose three binding layers, each easier to change than the one above it, and a commentary:
