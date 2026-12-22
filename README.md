@@ -33,6 +33,7 @@ What changed from draft to draft is in [CHANGELOG.md](CHANGELOG.md).
 | [proposals/](proposals/README.md) | Worked designs for the next draft: a modern, efficient Terran government, isonomy with a qualified lot, and how the Commonwealth runs day to day. |
 | [thoughts/](thoughts/README.md) | The reasoning: how the research became clauses, how the draft is built, where it's under strain, how things get done step by step, and what breaks under stress. |
 | [research/](research/README.md) | The drafting session's research, checks on its sources, a research note for every Part, a second round on how to govern a planet, a third on isonomy and the qualified lot, and a fourth on how the Commonwealth runs. |
+| [simulator/](simulator/README.md) | Plays the Charter's rules day by day, so you can test how they work and how they break. [What it found](simulator/RESULTS.md). |
 | [SOURCES.md](SOURCES.md) | Every source cited, with what it supports and how it was checked. Generated. |
 | [sources/](sources/README.md) | The source records behind SOURCES.md, one YAML file per research note. |
 | [CHANGELOG.md](CHANGELOG.md) | The Charter's draft history. |
@@ -43,7 +44,8 @@ The research, thoughts, proposals and source records were written against the se
 ## Working on it
 
 - **Change the Charter** by editing the Foundations, an Article or a Schedule, then add a line to CHANGELOG.md saying what changed and why. Article 2.5 asks for amendments to be recorded on an open, tamper-evident log; until the Commonwealth has one, this repository's history serves.
-- **Change a number** in [schedules/numbers.yaml](schedules/numbers.yaml), change the linked number in the Article to match, and run `make schedules`. `make check` fails if an Article shows a number its Schedule doesn't set.
+- **Change a number** in [schedules/numbers.yaml](schedules/numbers.yaml), change the linked number in the Article to match, and run `make schedules` and `make simulator`. `make check` fails if an Article shows a number its Schedule doesn't set.
+- **Test a change** with `make simulate`, which plays the Charter's procedures and reports which of its purposes hold ([simulator](simulator/README.md)).
 - **Add a source** to the matching file in `sources/` and cite it in a note by its id in square brackets. Then run `make sources` to validate the records and regenerate SOURCES.md. The record format is in [sources/README.md](sources/README.md).
 - **Mind who checked what.** Every source record says who checked it and when. The first pass, on 10 October 2026, was machine-performed by Claude; none of it is Kara's own verification.
 

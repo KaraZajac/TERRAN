@@ -282,7 +282,8 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [x] Should leaving take a vote of the people, as joining now does (9.1 and 9.5)? *Settled in the fifth draft: a community, city or nation leaves by a free vote of its people and a year's notice.*
 - [ ] May a community that leaves after stage three raise an army? 9.8 holds it only to the ban on weapons of mass destruction.
 - [x] After stage three, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count? *Settled in the fifth draft: only terrans who have joined ever count (9.9).*
-- [ ] How can a captured majority of the Planetary Court be removed? Only two-thirds of the other judges can remove one (7.2).
+- [ ] How can a captured majority of the Planetary Court be removed? Only two-thirds of the other judges can remove one (7.2). Meanwhile it can block any law by ruling against it every time. The [simulator](simulator/RESULTS.md#can-one-captured-body-stop-a-law-that-65-of-terrans-want) tests one answer: after two rulings against the same act, judges drawn by lot from the community courts decide.
+- [ ] What if a captured assembly rejects a petition that most terrans want? Short of 1% of signatures, that is the end of it (3.1), so the deadlines in 3.3 stop only an assembly that stalls. The [simulator](simulator/RESULTS.md#can-one-captured-body-stop-a-law-that-65-of-terrans-want) tests one answer: a rejected petition goes to a deciding panel as its backers wrote it.
 - [ ] How many terrans must join before the founding? At 100,000 the first bodies can't be filled at full size; a simulation puts the need near 200,000 (9.11).
 
 ### From the research of 9 October: dropped or unanswered

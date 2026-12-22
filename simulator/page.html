@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charter simulator</title>
+<meta name="claude:search" content="An interactive simulator of the Terran Charter, a draft planetary constitution. Pick a scenario, such as a petition, a pandemic or a power grab, set who supports it and who acts in bad faith, and watch it cross the Charter's bodies on a route map with the clause behind each step. Compare three drafts, then see charts of panel odds, captured courts and emergency rule. Also called a governance simulator or constitution sandbox.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#0d1c24);--land:light-dark(#fbfbf2,#13262f);--ink:light-dark(#13242e,#e9f1ef);--soft:light-dark(#465a66,#a9bcc4);--rule:light-dark(#d9ddd0,#29414c);--route:light-dark(#d6127e,#e83a8c);--blue:light-dark(#0f7c9c,#35a7cf);--brown:light-dark(#a8551b,#cf7a35);--on:light-dark(#fff,#0d1c24)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--sea);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.4vw,52px);padding-inline:max(4vw,16px)}
+.in{max-width:1240px;margin:auto}
+.land{background:var(--land)}
+h1{font-size:clamp(30px,4vw,44px);line-height:1.05;font-weight:800;margin:0}
+h2{font-size:clamp(24px,3vw,34px);line-height:1.1;font-weight:800;margin:0 0 10px;text-wrap:balance}
+h3{font-size:19px;line-height:1.25;font-weight:800;margin:0 0 4px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:inherit;text-underline-offset:3px}
+.top{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.top p{margin:6px 0 0}
+fieldset{border:0;margin:0;padding:0;display:flex}
+fieldset label{cursor:pointer}
+fieldset input{position:absolute;opacity:0}
+fieldset span{display:grid;place-items:center;min-height:44px;padding:0 16px;border:2px solid var(--ink);margin-left:-2px;font-weight:600}
+fieldset label:first-of-type span{border-radius:22px 0 0 22px}fieldset label:last-of-type span{border-radius:0 22px 22px 0}
+fieldset input:checked+span{background:var(--ink);color:var(--sea)}
+:focus-visible,fieldset input:focus-visible+span{outline:3px solid var(--route);outline-offset:2px}
+.play{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);background:var(--land);border-radius:14px;overflow:hidden}
+.left{padding:22px;border-right:1px solid var(--rule)}
+.right{padding:22px}
+.steps{margin-top:18px}
+label.f{display:block;margin-top:14px;font-weight:600;font-size:15px}
+label.f output{float:right;font-weight:800}
+select{width:100%;min-height:44px;font:600 16px Overpass,system-ui,sans-serif;color:var(--ink);background:var(--land);border:2px solid var(--ink);border-radius:8px;padding:0 10px;margin-top:4px}
+input[type=range]{width:100%;height:32px;accent-color:var(--route);margin:0}
+#blurb{font-size:15.5px;margin:12px 0 0;color:var(--soft)}
+button{min-height:44px;font:800 16px Overpass,system-ui,sans-serif;border:0;border-radius:22px;padding:0 20px;background:var(--ink);color:var(--land);cursor:pointer}
+.knobs button{width:100%;margin-top:18px}
+#headline{font-size:clamp(22px,2.6vw,30px);line-height:1.15;font-weight:800;margin:0;text-wrap:balance;max-width:none}
+#checks{list-style:none;margin:10px 0 14px;padding:0;display:grid;gap:4px;font-size:15.5px}
+#checks li{display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;align-items:start}
+.m{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;font-weight:800;font-size:14px;line-height:1;color:var(--on);background:var(--blue)}
+.m.bad{background:var(--ink);color:var(--land);border-radius:4px}.m.warn{background:var(--brown)}.m.step{background:none;border:3px solid var(--route)}
+#route{display:block;width:100%;touch-action:pan-y}
+svg text{font:14px Overpass,system-ui,sans-serif;fill:var(--soft)}
+svg .ink{fill:var(--ink);font-weight:600}
+#tip{position:fixed;z-index:9;pointer-events:none;background:var(--ink);color:var(--land);border-radius:8px;padding:8px 12px;font-size:14.5px;line-height:1.4;max-width:min(300px,80vw);opacity:0}
+#tip b{display:block}
+#log{list-style:none;margin:0;padding:0}
+#log li{display:grid;grid-template-columns:128px 24px minmax(0,1fr);gap:8px;padding:8px 0;border-top:1px solid var(--rule);font-size:16px}
+#log li.on{background:color-mix(in srgb,var(--route) 14%,transparent)}
+#log time{color:var(--soft);font-size:14.5px;padding-top:2px}
+#log a{font-weight:600;white-space:nowrap}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:16px}
+th,td{text-align:start;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:800;font-size:15px}
+td.v{white-space:nowrap}
+td.v b{font-weight:800}
+.never{display:inline-block;background:var(--ink);color:var(--land);font-weight:800;border-radius:4px;padding:1px 9px}
+.meter{display:block;height:8px;border-radius:0 4px 4px 0;background:var(--brown);margin-top:5px;min-width:0}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 48px;margin-top:26px}
+.chart svg{display:block;width:100%;height:280px}
+.chart p{font-size:15.5px;color:var(--soft);margin:0 0 6px}
+.keys{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:14.5px;margin:4px 0}
+.keys i{display:inline-block;width:18px;height:3px;border-radius:2px;margin-right:7px;vertical-align:middle}
+details{font-size:15px;margin-top:6px}summary{cursor:pointer;min-height:32px;font-weight:600}
+.big{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 48px}
+.big ul{margin:0;padding-left:20px}.big li{margin-bottom:8px}
+#more{margin-top:14px}
+@media(max-width:860px){.charts,.big{grid-template-columns:minmax(0,1fr)}.play{display:flex;flex-direction:column;gap:20px;padding:18px 16px}.left,.right{display:contents}.map{order:1}.knobs{order:2}.steps{order:3;margin:0}}
+@media(max-width:600px){body{font-size:16px}fieldset span{padding:0 12px;font-size:15px}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--soft)}.stack td:first-child{padding-inline-start:0;font-weight:800}.stack td:first-child::before{content:none}#log li{grid-template-columns:24px minmax(0,1fr)}#log time{grid-column:2;grid-row:1}#log .m{grid-row:1/3}#log li>span:last-child{grid-column:2}}
+@media(prefers-reduced-motion:no-preference){#path{transition:stroke-dashoffset 1.1s ease-out}}
+</style>
+</head>
+<body>
+<main>
+<section class="band"><div class="in">
+  <div class="top">
+    <div><h1>Charter simulator</h1><p>Set a situation, and watch it cross the Terran Charter's bodies day by day.</p></div>
+    <fieldset id="draft" aria-label="Which draft of the Charter to play"></fieldset>
+  </div>
+  <div class="play">
+    <div class="left">
+      <div class="pick">
+        <label class="f" for="scenario" style="margin-top:0">Situation</label>
+        <select id="scenario"></select>
+        <p id="blurb"></p>
+      </div>
+      <div class="knobs">
+        <div id="params"></div>
+        <button id="again" type="button">Play again with new luck</button>
+      </div>
+    </div>
+    <div class="right">
+      <div class="map">
+        <p id="headline" aria-live="polite"></p>
+        <ul id="checks"></ul>
+        <svg id="route" role="img" aria-label="The path through the Charter's bodies over time. Every stop is listed under Step by step."></svg>
+      </div>
+      <div class="steps">
+        <h3>Step by step</h3>
+        <ol id="log"></ol>
+        <button id="more" type="button" hidden></button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band land"><div class="in">
+  <h2>One captured body can still stop a popular law</h2>
+  <p>Each row gives one body to people who hate a petition that 65% of terrans support, and lets them make their best legal move. Under the third draft, five of these seven moves killed the petition for good. The fifth draft closes three of them. Two still work: an assembly can simply reject a petition, and the Court can rule against it every time.</p>
+  <div class="scroll"><table class="stack" id="captured"><thead><tr><th>Who is captured</th><th>Third draft</th><th>Fifth draft</th><th>With two more rules</th></tr></thead><tbody></tbody></table></div>
+  <p style="margin-top:18px">The two rules in the last column are not in the Charter. They were tested here first:</p>
+  <ul id="ideas" style="margin:0;padding-left:20px;max-width:68ch"></ul>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>Thirty years at once</h2>
+  <p>Laws, budgets, crises, ceilings and amendments all run together, and one actor in five acts in bad faith. The table shows how often each purpose of the Charter was defeated at least once in sixty such histories.</p>
+  <div class="scroll"><table class="stack" id="purposes"><thead><tr><th>What the Charter is for</th><th>Third draft</th><th>Fourth draft</th><th>Fifth draft</th></tr></thead><tbody></tbody></table></div>
+  <p style="margin:18px 0 0"><button id="histories" type="button">Play twenty new histories</button></p>
+  <p id="histout" aria-live="polite" style="margin-top:12px"></p>
+</div></section>
+
+<section class="band land"><div class="in">
+  <h2>What one run can't show</h2>
+  <div class="charts">
+    <div class="chart"><h3>How often a panel passes an act</h3><p>Panels are samples, and a rejected act gets a second one.</p>
+      <label class="f" for="c1need">Share of votes needed <output id="c1out"></output></label><input id="c1need" type="range" min="50" max="60" step="1">
+      <div class="keys" id="k1"></div><svg id="c1"></svg><details><summary>Show the numbers</summary><div class="scroll" id="t1"></div></details></div>
+    <div class="chart"><h3>Who fills a panel</h3><p>A disciplined movement always turns up. The rest of us often don't.</p>
+      <label class="f" for="c2size">Terrans in the movement <output id="c2out"></output></label><input id="c2size" type="range" min="0.5" max="10" step="0.5" value="2">
+      <div class="keys" id="k2"></div><svg id="c2"></svg><details><summary>Show the numbers</summary><div class="scroll" id="t2"></div></details></div>
+    <div class="chart"><h3>Stewards who cling to emergency rule</h3><p>Share of ten years under emergency, if they claim a new event each time.</p>
+      <div class="keys" id="k3"></div><svg id="c3"></svg><details><summary>Show the numbers</summary><div class="scroll" id="t3"></div></details></div>
+    <div class="chart"><h3>Packing the Court</h3><p>Chance that a faction ever holds most of the fifteen seats within 24 years.</p>
+      <div class="keys" id="k4"></div><svg id="c4"></svg><details><summary>Show the numbers</summary><div class="scroll" id="t4"></div></details></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="in">
+  <h2>What it can't tell you</h2>
+  <div class="big">
+    <div><p>This is a model, not a forecast. It plays the Charter's procedures step by step, but people only roughly: you set how many support an act and who acts in bad faith. It doesn't model persuasion, money, violence, or a nation that simply ignores the rules. A zero means that no legal move it knows defeats a purpose, not that none exists.</p><p>Its numbers come straight from the Charter's Schedules, and its ten regions are made up, since the real ones aren't chosen yet.</p></div>
+    <div><h3>Where the Charter is silent, it assumes</h3><ul id="assume"></ul></div>
+  </div>
+</div></section>
+</main>
+<div id="tip" role="status"></div>
+<script type="module">
+/* CODE */
+</script>
+</body>
+</html>

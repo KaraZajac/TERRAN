@@ -71,6 +71,10 @@ The merged text had 14 problems of its own, and these corrections go beyond the 
 - **What the two earlier proposals still offer:** departments, a drafting office, working groups, appeal boards, and a qualified third in every assembly.
 - The rest are in [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
 
+**Tools**
+
+- [simulator/](simulator/README.md) plays the Charter's procedures, on the Schedules' own numbers, in the third, fourth and fifth drafts. `make simulate` runs its tests and experiments, and [RESULTS.md](simulator/RESULTS.md) says what they found.
+
 ## Fourth working draft — 21 December 2026
 
 Kara asked for a review of the third draft. Claude read it against itself, its sources and its notes, and a second AI reader went through the binding text alone. They found sixteen serious problems that the notes had missed or only touched on: clauses that contradicted each other, promises with nothing behind them, and rules that could be turned against their own purpose. This draft fixes them. It adopts neither pending proposal.
