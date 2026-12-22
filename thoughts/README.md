@@ -1,6 +1,6 @@
 # Thoughts
 
-The reasoning behind the Charter. The first three files here cite the twelve Parts of the first and second drafts; the [changelog](../CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third draft's Foundations and Articles. The walkthroughs and stress tests read the third draft, and the [fourth](../CHANGELOG.md#fourth-working-draft--21-december-2026) answers some of what they found. For a reader's guide to the current text, part by part, see the [Commentary](../commentary/README.md).
+The reasoning behind the Charter. The first three files here cite the twelve Parts of the first and second drafts; the [changelog](../CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third draft's Foundations and Articles. The walkthroughs and stress tests read the third draft, and the [fourth](../CHANGELOG.md#fourth-working-draft--21-december-2026) and [fifth](../CHANGELOG.md#fifth-working-draft--21-december-2026) answer most of what they found. For a reader's guide to the current text, part by part, see the [Commentary](../commentary/README.md).
 
 | File | What it is |
 | --- | --- |

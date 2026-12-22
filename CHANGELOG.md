@@ -2,6 +2,75 @@
 
 The Charter's draft history, newest first. Each entry says what changed and why. The git history holds the exact wording of every version.
 
+## Fifth working draft — 21 December 2026
+
+Kara adopted [proposals/fifth-draft.md](proposals/fifth-draft.md), which closes the serious failures the [stress tests](thoughts/stress-tests.md) found, with parts of the two proposals before it. The proposal gives the reasons for each change. This entry lists what changed, and what the merged text needed beyond the proposal. An independent reader checked the wording twice, and a simulation of the rules found one more hole.
+
+**Kara's decisions**
+
+- **The Principles** guide every terran and bind institutions in how they use their power (Part II).
+- **Panel service** is a duty of a few days a year, which anyone may refuse on conscience (4.3, I.5).
+- **Shares of the ceiling** are equal per person until terrans choose another rule (Part III).
+- **The voting age** is 16 (3.5).
+
+**The Foundations**
+
+- **I.5.** A few days' panel service doesn't breach Principle III.
+- **Principle IV.** A court may limit the freedom of someone who takes another's, after a hearing and only as far as protecting others requires. They no longer lose "the Charter's protection".
+- **Part III.** An amendment may lower a floor level that was set too high, but never below what meets the need. The fourth draft had said that a level could never fall. Shares of the ceiling have a default, never too small to meet the floor, and are reached in 25 years.
+- **V.4 and V.5.** Changes to the Charter are proposed as other proposals are, and go to two yearly voting days in a row. If the Court doesn't check one in time, the Ombudsman council does. The Council of Communities may stop a change to the Articles, unless both votes reach two-thirds.
+- **V.7** protects itself, and standing, rights and the right to leave a community. "What the floor promises" replaces "the floor".
+- **V.9.** Only terrans who have joined ever count in a vote. A founding assembly's regions and numbers stand until they are replaced.
+
+**The Articles**
+
+- **1.6** counts all gains after inflation, sold or not, averaged over five years. **1.9** gives the Commons Fund an independent board. **1.11** lets an organization spend only what terrans give it to influence votes and public decisions, with a yearly cap of $1,000 each. Going to court or asking for a permit doesn't count. **1.12** averages pay over five years.
+- **2.3** names the system an isonomy, and everyone who leaves a planetary office gives a public account. **2.4** adds delivering the floor where a community fails. **2.9** lets a community make newcomers wait up to a year to vote. **2.10** lists the Council's power under V.5. **2.11 (new)** says who carries out planetary acts.
+- **3.1.** A petition also reaches an assembly with 1% of terrans, if that is fewer than a million.
+- **3.3 and 3.4.** The Agenda Council, the assemblies, the Court and the Guardians all have deadlines, and each deadline has a default. Assemblies choose their own experts, in public.
+- **3.5.** The voting day falls on the same date each year, with 60 days' notice of each question. A delegate may join three calls a year. Ceiling acts and budgets can't be called, and take effect once approved.
+- **3.6.** A boundary always has a limit. Regions are ranked by what their people consume, and the Council has 90 days to vote.
+- **3.7.** Urgent acts lapse unless ratified. **3.9 (new), The budget:** the last one continues until a new one takes effect, and a budget must fund every act in force.
+- **4.2.** Every vote of all terrans leaves a paper copy. Votes that were lost, forged, coerced or blocked can lead to a new vote. An attack can extend a vote by a week.
+- **4.3.** Draws take terrans of voting age, pay is at least the local median, and shares of regions round up. **4.4** opens every roster to anyone who passes an open assessment, and lets a planetary act change the criteria only for Stewards. **4.5** adds the Fund's board.
+- **5.1 to 5.3.** The clauses on removing Stewards agree. A council may suspend one, lots decide between approved candidates, and a rule called in needs its assembly's approval.
+- **6.1 to 6.4.** Emergencies and urgent acts can't restart from the beginning, an act the Guardians flag can't be urgent, and a court must find that a council can't act.
+- **7.1, 7.2 and 7.6.** The Court chooses its cases, but no one is left without a court. Judges' seats open one or two a year. Enforcement starts with help, and fines never touch the floor.
+- **8.3 and 8.4.** Twenty Guardians, half drawn from certified scientists. A finding takes a majority of them, and one second decision settles it.
+- **Article 9.** Ten years at most to dismantle weapons (9.2). Stage two stays once announced (9.3). Members on their way out don't count toward stage three (9.4). Leaving takes a popular vote and a year's notice, and some duties survive it (9.5). Budgets and pandemic defenses bind from the start (9.7). The Court may strike out a false certificate (9.8). Only terrans who have joined count (9.9). **9.11 (new), Founding.**
+
+**What changed after Kara approved the wording**
+
+The merged text had 14 problems of its own, and these corrections go beyond the proposal:
+
+- **Missing deadlines and next steps.** The Agenda Council has 90 days to assign a proposal (3.3), the Council 90 days to vote on a ceiling act (3.6), and a question 60 days' notice (3.5). The text now says what follows a rule called in (5.3), a continuity panel's 90 days (6.3), and the Guardians' second look (8.4), and who drafts a change to the Charter (V.4).
+- **7.1.** Cases against planetary bodies also start in community courts. Sending them straight to fifteen judges could have jammed the Court.
+- **3.9.** A budget must fund every act in force, or a budget panel could undo a public vote by giving it nothing.
+- **3.3.** A petition backed by 1% that an assembly lets lapse goes to all terrans, not to a panel. Otherwise silence would have served an assembly better than a refusal.
+- **6.4.** An urgent act ends on its end date even if a public vote has been called, or its supporters could call one to keep it alive.
+- **4.2.** A claim, not the Court's finding, must come within 30 days. Online voters send in a paper copy.
+- **9.11 and 4.3.** Lots set first terms for every body renewed in parts, and an assembly with no stated size has 450 members.
+- **6.1.** Within a year of a confirmed emergency, one for a *new* event needs two-thirds to confirm it. The simulation found that Stewards backed by 58% of terrans could otherwise rule by emergency 97% of the time, by naming a new event each time. With the rule, it is 30%.
+
+**The Schedules**
+
+- **30 new entries,** most of them time limits, and four numbers set that had been open: the voting age, the number of Guardians, the years over which pay is averaged, and the cap on spending. Many have no precedent in the research and say so.
+- **Six numbers are not yet set:** the protected budget shares, the sizes of a certifying panel, an independent office and a continuity panel (Schedule 1), and the size of a larger organization and the thresholds for transparency (Schedule 2).
+- **Schedules 3 and 6** follow 4.3, V.9 and Part III.
+
+**Defaults to confirm**
+
+- The new numbers above all, since the research seldom gives a precedent for a deadline.
+- **100,000 members** for the founding (9.11). At that size the first bodies can't be filled at full strength. The simulation puts the need near 200,000.
+
+**Still open**
+
+- **A captured majority of the Court** can't be removed (7.2). Seats that open yearly make capture less likely, not impossible.
+- **Sustained support for emergencies.** If two-thirds of terrans keep approving, emergencies can follow one another. Only the Court can then say that a hazard isn't real.
+- **A faction holding most of the Guardians' seats** could keep any act from being urgent.
+- **What the two earlier proposals still offer:** departments, a drafting office, working groups, appeal boards, and a qualified third in every assembly.
+- The rest are in [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
+
 ## Fourth working draft — 21 December 2026
 
 Kara asked for a review of the third draft. Claude read it against itself, its sources and its notes, and a second AI reader went through the binding text alone. They found sixteen serious problems that the notes had missed or only touched on: clauses that contradicted each other, promises with nothing behind them, and rules that could be turned against their own purpose. This draft fixes them. It adopts neither pending proposal.

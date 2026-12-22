@@ -1,6 +1,6 @@
 # The Schedules
 
-*The third layer of [The Terran Charter](../CHARTER.md) · fourth working draft, 21 December 2026*
+*The third layer of [The Terran Charter](../CHARTER.md) · fifth working draft, 21 December 2026*
 
 The Schedules hold the numbers and lists the other two layers use, so each can be checked, and changed, in one place. Every number carries its reason and a range.
 
@@ -11,7 +11,7 @@ The Schedules hold the numbers and lists the other two layers use, so each can b
 | [3. World Regions](3-regions.md) | The regions the Charter counts | Only as the Foundations do |
 | [4. The Boundaries](4-boundaries.md) | The Earth Science Panel's range and the ceiling's limit for each planetary boundary | Ranges as the Panel publishes them; limits by ceiling act |
 | [5. Hazards](5-hazards.md) | The hazards for which an emergency may be declared, and what is never one | Hazards by planetary act; what is never one as the Articles do |
-| [6. The Floor](6-floor.md) | The level that meets each need in the social floor | Set or raised by planetary act; never lowered |
+| [6. The Floor](6-floor.md) | The level that meets each need in the social floor | Set or raised by planetary act; lowered only by amendment |
 
 The Foundations keep their few numbers in their own text: two-thirds in two votes of all terrans, a year apart, with a majority in most regions, to amend them; a science review every four years; and a review of the whole Charter every 25 years. Those change only by amendment (Part V.4).
 

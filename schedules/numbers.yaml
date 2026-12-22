@@ -130,16 +130,16 @@ numbers:
 
   - id: pay-averaging
     schedule: settings
-    name: Years over which the highest pay is averaged
-    value: null
-    show: Not yet set
-    where: ["1.12"]
+    name: Years over which the highest pay, and yearly gains, are averaged
+    value: 5
+    show: five years
     range: three to five years
     min: 3
     max: 5
     why: >-
-      Averaging smooths one-off awards, so one unusual year doesn't set the ratio. US bill
-      S. 2818 averages over five years [us-senate/2025_s2818-tax-excessive-ceo-pay].
+      Averaging smooths one-off awards and market swings, so one unusual year doesn't
+      decide the tax. US bill S. 2818 averages pay over five years
+      [us-senate/2025_s2818-tax-excessive-ceo-pay].
 
   - id: larger-organization
     schedule: settings
@@ -158,14 +158,18 @@ numbers:
 
   - id: spending-cap
     schedule: settings
-    name: Cap on a terran's spending on a vote
-    value: null
-    show: Not yet set
-    where: ["1.11"]
-    range: —
+    name: Most a terran may give or spend each year to influence votes and public decisions
+    value: 1000
+    show: $1,000
+    range: $500 to $7,500
+    min: 500
+    max: 7500
     why: >-
-      A cap must leave room to speak: Strasbourg found a £5 limit on one campaigner
-      disproportionate [echr/1998_bowman-v-uk].
+      Canada caps a person's gifts to a party at C$1,500 a year, rising C$25 each
+      January [canada/2000_canada-elections-act], and France at €7,500 a year
+      [france-senat/2021_question-12087-l52-8]. A cap must leave room to speak:
+      Strasbourg found a £5 limit on one campaigner disproportionate
+      [echr/1998_bowman-v-uk].
 
   # ---- Article 2: Working Together ---------------------------------------------
 
@@ -243,6 +247,16 @@ numbers:
       than $2 million, and 2.9 million more than $10 million, so either line could serve.
       The EU Court of Justice struck down general public access to ownership registers
       [cjeu/2022_wm-sovim].
+
+  - id: newcomer-wait
+    schedule: safeguards
+    name: Longest a community may make newcomers wait to vote
+    value: 1
+    show: a year
+    range: up to a year
+    why: >-
+      Lets a small community meet its newcomers before they can outvote it, without
+      closing its doors. No precedent in the research for the length.
 
   # ---- Article 3: How Terrans Decide -------------------------------------------
 
@@ -456,17 +470,16 @@ numbers:
   - id: voting-age
     schedule: settings
     name: Voting age
-    value: null
-    show: Not yet set
-    where: ["3.1", "3.5", "5.3"]
+    value: 16
+    show: "16"
     range: 16 to 18
     min: 16
     max: 18
     why: >-
-      The research counts adults from about 18, while Paris's citizens' assembly and the
-      European Citizens' Panels take people from 16 ([sortition at
-      scale](../research/sortition-at-scale.md)). Every share of terrans in these
-      Schedules moves with it, so its range is fixed in advance.
+      Citizens' panels in Paris and the EU already take people from 16 ([sortition at
+      scale](../research/sortition-at-scale.md)), and others' say over a child ends at
+      this age (Part I.6). Every share of terrans in these Schedules moves with it, so
+      its range is fixed in advance.
 
   - id: veto-petition
     schedule: safeguards
@@ -508,6 +521,92 @@ numbers:
     why: >-
       A ceiling act binds everyone, so its panel is larger. At 3,000, its split matches
       all terrans' within about 1.8 points (estimate).
+
+  - id: draft-deadline
+    schedule: settings
+    name: Time for an assembly to draft
+    value: 12
+    show: twelve months
+    range: six to eighteen months
+    min: 6
+    max: 18
+    why: >-
+      Citizens drafted whole constitutions in four to twelve months ([legislative
+      workflow](../research/legislative-workflow.md)). Without a deadline, an assembly
+      could bury a petition by never answering it.
+
+  - id: draft-extension
+    schedule: settings
+    name: Extra time the Agenda Council may allow once
+    value: 6
+    show: six months
+    range: three to six months
+    min: 3
+    max: 6
+    why: >-
+      Chile's convention had nine months plus three ([legislative
+      workflow](../research/legislative-workflow.md)).
+
+  - id: experts-heard
+    schedule: safeguards
+    name: Experts an assembly hears on each contested point, at least
+    value: 2
+    show: two
+    range: two or more
+    why: >-
+      No disputed point should rest on one expert. In France's climate convention the
+      organizers chose the experts ([sortition at
+      scale](../research/sortition-at-scale.md)).
+
+  - id: check-days
+    schedule: safeguards
+    name: Time for the checks before a vote
+    value: 90
+    show: 90 days
+    range: —
+    why: >-
+      Without a deadline, the Court could hold any act for ever. No precedent in the
+      research for the length.
+
+  - id: council-calls
+    schedule: safeguards
+    name: Calls for a vote of all terrans a delegate may join each year
+    value: 3
+    show: three
+    range: —
+    why: >-
+      A call delays an act by up to a year. At three each, 200 delegates could call
+      twelve acts a year at most. No precedent in the research.
+
+  - id: assign-days
+    schedule: safeguards
+    name: Time for the Agenda Council to assign a proposal
+    value: 90
+    show: 90 days
+    range: —
+    why: >-
+      The same 90 days it has to answer a petition. Without a limit, the Agenda Council
+      could bury a petition that an assembly can't. No precedent in the research.
+
+  - id: ballot-cutoff
+    schedule: safeguards
+    name: Shortest notice before a question goes to a vote of all terrans
+    value: 60
+    show: 60 days
+    range: —
+    why: >-
+      Time to print ballots and hear both sides. No precedent in the research for the
+      length.
+
+  - id: ceiling-council-days
+    schedule: safeguards
+    name: Time for the Council of Communities to vote on a ceiling act
+    value: 90
+    show: 90 days
+    range: —
+    why: >-
+      Without a limit, the Council could leave a ceiling act hanging. No precedent in
+      the research.
 
   # ---- Article 4: Votes, Draws and Offices -------------------------------------
 
@@ -578,6 +677,78 @@ numbers:
       general, it has not worked very well" [mccleary/1991_earmarking]. The research
       estimates planetary costs, not revenue, and there is no planetary revenue until
       stage two (9.10).
+
+  - id: revote-days
+    schedule: safeguards
+    name: Time for the Court to find that a vote must be held again
+    value: 30
+    show: 30 days
+    range: —
+    why: >-
+      A result can't stay in doubt for long. No precedent in the research.
+
+  - id: poll-extension
+    schedule: safeguards
+    name: Longest extension of a vote disrupted by an attack or a disaster
+    value: 7
+    show: seven days
+    range: —
+    why: >-
+      Long enough to recover, too short to postpone. No precedent in the research.
+
+  - id: panel-service-days
+    schedule: safeguards
+    name: Most days a year a terran serves on a deciding or emergency panel
+    value: 5
+    show: five days
+    range: —
+    why: >-
+      A panel sits for two or three days ([the government
+      design](../proposals/modern-terran-government.md)). Jury service is the nearest
+      precedent for a duty this short.
+
+  - id: certify-days
+    schedule: safeguards
+    name: Time for a certifying panel to decide
+    value: 120
+    show: 120 days
+    range: —
+    why: >-
+      Stalled certification leaves seats empty. No precedent in the research.
+
+  - id: roster-lapse
+    schedule: settings
+    name: Life of a place on a roster
+    value: 5
+    show: five years
+    range: three to eight years
+    min: 3
+    max: 8
+    why: >-
+      The IETF's longest window for its volunteers is five years, and England's Care
+      Quality Commission asks for lived experience within eight ([qualified
+      lot](../research/qualified-lot.md)).
+
+  - id: certifying-panel
+    schedule: safeguards
+    name: Members of a certifying panel
+    value: null
+    show: Not yet set
+    where: ["4.4"]
+    range: —
+    why: >-
+      Needs a lay majority and enough experts to judge a field. The research gives no
+      size.
+
+  - id: office-size
+    schedule: safeguards
+    name: Members of each independent office
+    value: null
+    show: Not yet set
+    where: ["4.5"]
+    range: —
+    why: >-
+      The research gives no size.
 
   # ---- Article 5: The Stewards -------------------------------------------------
 
@@ -735,6 +906,26 @@ numbers:
       rule to its assembly. The EU's yellow card needs national parliaments holding a
       third of the votes [european-parliament/2026_subsidiarity-factsheet].
 
+  - id: steward-suspension
+    schedule: safeguards
+    name: Longest suspension of a Steward
+    value: 90
+    show: 90 days
+    range: —
+    why: >-
+      Time to examine a charge without leaving the Steward in charge of the records. No
+      precedent in the research.
+
+  - id: stewards-suspended
+    schedule: safeguards
+    name: Most Stewards suspended at once
+    value: 2
+    show: two
+    range: —
+    why: >-
+      At least five of the seven always remain, so suspension can't be used to empty the
+      council. No precedent in the research.
+
   # ---- Article 6: Emergencies --------------------------------------------------
 
   - id: emergency-days
@@ -857,6 +1048,59 @@ numbers:
       [switzerland/1999_federal-constitution]. The long-view wait (8.4) is also a year, so
       the two can clash.
 
+  - id: urgent-majority
+    schedule: safeguards
+    name: Share of a panel's votes that makes an act urgent
+    value: 0.6
+    show: 60%
+    range: —
+    why: >-
+      The share South Africa asks to extend an emergency after the first time
+      [south-africa/1996_constitution]. A bare majority could otherwise govern by urgent
+      acts.
+
+  - id: urgent-check-days
+    schedule: safeguards
+    name: Time for the checks on an act proposed as urgent
+    value: 14
+    show: 14 days
+    range: —
+    why: >-
+      Long enough to read an act, short enough for a crisis. No precedent in the
+      research.
+
+  - id: urgent-repeat
+    schedule: safeguards
+    name: Time before an act to the same effect may be made urgent again
+    value: 3
+    show: three years
+    range: —
+    why: >-
+      The same time a public vote stands (3.7). Switzerland bars renewing an urgent act
+      that voters have rejected [switzerland/1999_federal-constitution].
+
+  - id: new-event-share
+    schedule: safeguards
+    name: Share of a panel that confirms a new emergency within a year of the last
+    value: 0.6667
+    show: two-thirds
+    range: —
+    why: >-
+      New here, and found by simulating this draft: with a lower share, Stewards backed by 58% of terrans could rule by emergency almost without a
+      break, by naming a new event each time. Two-thirds is also what it takes to amend
+      the Foundations. A real new danger should clear it easily.
+
+  - id: continuity-panel
+    schedule: safeguards
+    name: Members of a continuity panel
+    value: null
+    show: Not yet set
+    where: ["6.3"]
+    range: —
+    why: >-
+      It acts for a council of 150 or 200, or for seven Stewards, so one size may not
+      fit all three. The research gives none.
+
   # ---- Article 7: Accountability -----------------------------------------------
 
   - id: judges
@@ -920,14 +1164,14 @@ numbers:
   - id: guardians
     schedule: safeguards
     name: Guardians
-    value: null
-    show: Not yet set
-    where: ["8.3"]
+    value: 20
+    show: "20"
     range: 10 to 20 (estimate)
     why: >-
-      No precedent in the research. New Zealand's guardian bodies have two to nine
-      members. Half drawn by lot and terms renewed a fifth at a time would need a
-      multiple of ten.
+      With half drawn from all terrans and a fifth renewed every two years, the number
+      must be a multiple of ten: at 20, four seats change at a time, two from each half.
+      New Zealand's guardian bodies have two to nine members. No precedent in the
+      research for the number.
 
   - id: guardian-term
     schedule: safeguards
@@ -1008,3 +1252,73 @@ numbers:
     range: —
     why: >-
       The longest a continuity panel may act (6.3). No precedent in the research.
+
+  - id: dismantle-years
+    schedule: safeguards
+    name: Longest timetable for dismantling weapons of mass destruction
+    value: 10
+    show: ten years
+    range: ten to fifteen years
+    why: >-
+      The nuclear ban treaty's parties set ten years, extendable by up to five
+      [sipri/2023_tpnw-first-msp].
+
+  - id: leave-notice
+    schedule: safeguards
+    name: Notice before a community, city or nation leaves
+    value: 1
+    show: a year
+    range: —
+    why: >-
+      The nuclear ban treaty asks twelve months' notice [un/2017_tpnw]. The African
+      Union and ECOWAS ask a year too ([enforcement](../research/enforcement.md)).
+
+  - id: certificate-days
+    schedule: safeguards
+    name: Time for the Court to strike out a false certificate
+    value: 30
+    show: 30 days
+    range: —
+    why: >-
+      Long enough to hear the case, short enough that a true failure still opens the way
+      out. No precedent in the research.
+
+  - id: tripwire-window
+    schedule: safeguards
+    name: How long the way out stays open
+    value: 1
+    show: a year
+    range: —
+    why: >-
+      Time for a community to vote on leaving, without leaving the door open for good.
+      No precedent in the research.
+
+  - id: founding-members
+    schedule: safeguards
+    name: Terrans who must have joined before the founding
+    value: 100000
+    show: "100,000"
+    range: —
+    why: >-
+      Enough to fill the first bodies: the emergency pool alone takes 20,000. No
+      precedent in the research.
+
+  - id: founding-countries
+    schedule: safeguards
+    name: Countries they must come from
+    value: 10
+    show: ten
+    range: —
+    why: >-
+      Keeps one country from founding the Commonwealth in its own image. No precedent in
+      the research.
+
+  - id: founding-vote
+    schedule: safeguards
+    name: Time before terrans vote on what the founding assembly set
+    value: 3
+    show: three years
+    range: —
+    why: >-
+      Gives the first bodies time to work before their numbers are judged. No precedent
+      in the research.

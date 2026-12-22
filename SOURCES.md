@@ -1,12 +1,12 @@
 # TERRAN — sources
 
-Every source cited in the research behind the Terran Charter: 1579 records, grouped by the Part of the Charter they inform, in the second working draft's numbering ([mapped to the third](CHANGELOG.md#third-working-draft--12-october-2026)). Generated from `sources/*.yaml` by `tools/build_sources.py`; do not edit by hand.
+Every source cited in the research behind the Terran Charter: 1580 records, grouped by the Part of the Charter they inform, in the second working draft's numbering ([mapped to the third](CHANGELOG.md#third-working-draft--12-october-2026)). Generated from `sources/*.yaml` by `tools/build_sources.py`; do not edit by hand.
 
-**Tiers:** 1178 primary · 353 secondary · 48 tertiary. **Checks:** 1346 verified · 216 partial · 17 unverified.
+**Tiers:** 1179 primary · 353 secondary · 48 tertiary. **Checks:** 1347 verified · 216 partial · 17 unverified.
 
 Every check names who made it and when. *Verified* means the cited claim was found on the fetched page; *partial* means only part of it, or only an abstract or landing page, could be confirmed; *unverified* means the page could not be opened. Checks by `claude` are machine-performed and are not Kara's own verification.
 
-[Preamble](#preamble) 26 · [I](#part-i--terrans) 58 · [II](#part-ii--the-seven-principles) 22 · [III](#part-iii--the-floor-and-the-ceiling) 119 · [IV](#part-iv--the-culture-of-enough) 171 · [V](#part-v--business) 153 · [VI](#part-vi--a-utopia-of-utopias) 44 · [VII](#part-vii--working-together) 304 · [VIII](#part-viii--how-terrans-decide) 652 · [IX](#part-ix--accountability) 332 · [X](#part-x--the-long-view) 96 · [XI](#part-xi--a-living-charter) 100 · [XII](#part-xii--becoming-the-commonwealth) 176 · [Open questions](#open-questions) 162
+[Preamble](#preamble) 26 · [I](#part-i--terrans) 58 · [II](#part-ii--the-seven-principles) 22 · [III](#part-iii--the-floor-and-the-ceiling) 119 · [IV](#part-iv--the-culture-of-enough) 171 · [V](#part-v--business) 153 · [VI](#part-vi--a-utopia-of-utopias) 44 · [VII](#part-vii--working-together) 304 · [VIII](#part-viii--how-terrans-decide) 653 · [IX](#part-ix--accountability) 332 · [X](#part-x--the-long-view) 96 · [XI](#part-xi--a-living-charter) 100 · [XII](#part-xii--becoming-the-commonwealth) 176 · [Open questions](#open-questions) 162
 
 ## Preamble
 
@@ -699,7 +699,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
 
 - [**Taxation du capital : le bilan 5 ans après la réforme**](https://www.actu-juridique.fr/fiscalite/fiscal-finances/taxation-du-capital-le-bilan-5-ans-apres-la-reforme/) — Annabelle Pando · Actu-Juridique · 2023-11-24  
   Summary of France Stratégie's final report and IPP report 47: ISF top rate 1.5% vs 0.1% effective for top 0.001%; 84% of EUR 100-200M declarants capped; cap cost ~EUR 2bn; departures 950/yr (2011-16) vs 260/yr (2018-21); departure rate ~0.2%; IFI revenue and payers.  
-  <sub>`actu-juridique/2023_bilan-fiscalite-capital` · secondary · news · verified 2026-10-10 by claude · cited in [wealth-and-tax](research/wealth-and-tax.md)</sub>
+  <sub>`actu-juridique/2023_bilan-fiscalite-capital` · secondary · news · verified 2026-10-10 by claude · cited in [fifth-draft](proposals/fifth-draft.md), [wealth-and-tax](research/wealth-and-tax.md)</sub>
 - [**Company Pay Ratios - 2026**](https://aflcio.org/paywatch/company-pay-ratios) — AFL-CIO · 2026  
   At least 20 US-listed companies reported ratios above 1,000:1 for 2025, including Starbucks 1,794:1 and Coca-Cola 1,739:1.  
   <sub>`aflcio/2026_company-pay-ratios` · secondary · dataset · verified 2026-10-10 by claude · cited in [drafting-session-checks](research/drafting-session-checks.md)</sub>
@@ -1254,7 +1254,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`canada-tbs/2006_reforming-political-party-financing` · primary · web · verified 2026-10-10 by claude · cited in [business](research/business.md)</sub>
 - [**Canada Elections Act, S.C. 2000, c. 9**](https://laws-lois.justice.gc.ca/eng/acts/E-2.01/FullText.html) — Government of Canada (Justice Laws Website) · 2000  
   s. 2 election advertising excludes editorials, news and similar content; s. 363 only citizens and permanent residents may contribute; s. 367 C$1,500 limit rising C$25 a year; s. 350 third-party limit C$350,000; corporations and groups may register as third parties.  
-  <sub>`canada/2000_canada-elections-act` · primary · law · verified 2026-10-10 by claude · cited in [business](research/business.md)</sub>
+  <sub>`canada/2000_canada-elections-act` · primary · law · verified 2026-10-10 by claude · cited in [fifth-draft](proposals/fifth-draft.md), [business](research/business.md), [2-settings](schedules/2-settings.md)</sub>
 - [**George J. Stigler, 'The Theory of Economic Regulation'**](https://doi.org/10.1093/oxfordhb/9780199646135.013.41) — Christopher Carrigan, Cary Coglianese · The Oxford Handbook of Classics in Public Policy and Administration (Oxford University Press) · 2016  
   Quotes Stigler's central thesis; judges his evidence limited and his strongest claims overstated; concentrated interests hold important advantages because voters have little incentive to follow policy.  
   <sub>`carrigan-coglianese/2016_stigler-theory` · secondary · book · verified 2026-10-11 by claude · cited in [failure-modes](research/failure-modes.md)</sub>
@@ -1362,7 +1362,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`fortune/2013_fagor-workers-lock-in` · secondary · news · verified 2026-10-10 by claude · cited in [business](research/business.md)</sub>
 - [**Question écrite n° 12087 (financement des campagnes par les partis) et réponse du ministère de l'Intérieur**](https://www.senat.fr/questions/base/2019/qSEQ190912087.html) — Sénat (France) · 2021-02-11  
   Code électoral L52-8 quoted: legal persons other than parties may not fund campaigns; EUR 4,600 per election for individuals; EUR 7,500 a year to parties; no cap on party funding of candidates; ministry did not treat pass-through as circumvention.  
-  <sub>`france-senat/2021_question-12087-l52-8` · primary · web · verified 2026-10-10 by claude · cited in [business](research/business.md)</sub>
+  <sub>`france-senat/2021_question-12087-l52-8` · primary · web · verified 2026-10-10 by claude · cited in [fifth-draft](proposals/fifth-draft.md), [business](research/business.md), [2-settings](schedules/2-settings.md)</sub>
 - [**G7 statement on global minimum taxes**](https://www.canada.ca/en/department-finance/news/2025/06/g7-statement-on-global-minimum-taxes.html) — G7 (published by the Department of Finance Canada, 2025 G7 presidency) · 2025-06-28  
   G7 'shared understanding' that 'A side-by-side system would fully exclude U.S. parented groups from the UTPR and the IIR in respect of both their domestic and foreign profits', in recognition of 'the existing U.S. minimum tax rules to which they are subject'; paired with a commitment to address 'any substantial risks' to the level playing field, Pillar Two simplifications, and changes for substance-based tax credits. Explicitly a trade: 'the removal of section 899 is crucial to this overall understanding' (the retaliatory tax proposed in the One Big Beautiful Bill Act). Shows a multilateral tax floor bending to one great power's refusal.  
   <sub>`g7/2025_global-minimum-taxes-statement` · primary · web · verified 2026-10-14 by claude · cited in [enforcement](research/enforcement.md)</sub>
@@ -3435,7 +3435,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`flanigan/2020_neutralizing-self-selection` · primary · article · partial 2026-10-11 by claude: Read the arXiv abstract page (version 2, 28 October 2020) only. · cited in [sortition-at-scale](research/sortition-at-scale.md)</sub>
 - [**Fair algorithms for selecting citizens' assemblies**](https://doi.org/10.1038/s41586-021-03788-6) — Bailey Flanigan et al. · Nature · 2021-08-04  
   Response rates typically 2–5%; pools over-represent groups such as college graduates; LEXIMIN raised minimum selection probabilities to 26–65% (median 49%) of the equal-chance level across ten panels, where LEGACY gave near zero; over 40 Sortition Foundation panels by June 2021; selection cannot run in polynomial time under standard assumptions; a 67-minute run for a pool of 1,727 and 110 seats; a live public lottery in Michigan.  
-  <sub>`flanigan/2021_fair-algorithms-citizens-assemblies` · primary · article · verified 2026-10-11 by claude · cited in [sortition-at-scale](research/sortition-at-scale.md)</sub>
+  <sub>`flanigan/2021_fair-algorithms-citizens-assemblies` · primary · article · verified 2026-10-11 by claude · cited in [fifth-draft](proposals/fifth-draft.md), [sortition-at-scale](research/sortition-at-scale.md)</sub>
 - [**Democracy Matters: Lessons from the 2015 Citizens' Assemblies on English Devolution**](https://discovery.ucl.ac.uk/id/eprint/1489702/1/Democracy%20Matters%20final%20report.pdf) — Matthew Flinders et al. · Democracy Matters (UCL Discovery) · 2016  
   A citizens-only assembly (32 members) ran beside a mixed one (23 citizens and 6 local councillors); after the first weekend 31% in the mixed assembly saw domination against 9%; 4 of 7 citizens who saw domination and 7 of 10 who reported influence named a politician; after tables were rebalanced the figures were 15% and 19%, and only 3 of 6 politicians returned; 'At least in the short term, inclusion of politicians decreases the quality of deliberation (including the amount of perceived domination)'; the share finding politicians useful rose from 55% to 71%.  
   <sub>`flinders/2016_democracy-matters` · primary · report · verified 2026-10-12 by claude · cited in [mixed-panels](research/mixed-panels.md)</sub>
@@ -3742,6 +3742,9 @@ Every check names who made it and when. *Verified* means the cited claim was fou
 - [**Programme for Government 2025: Securing Ireland's Future**](https://assets.gov.ie/318303/2cc6ac77-8487-45dd-9ffe-c08df9f54269.pdf) — Government of Ireland · 2025  
   Commits only to 'consider further plebiscites in Dublin and other cities'; diverts people found with drugs for personal use to health services; no decriminalisation pledge; no mention of a citizens' assembly.  
   <sub>`ireland/2025_programme-for-government` · primary · report · verified 2026-10-10 by claude · cited in [deliberation](research/deliberation.md)</sub>
+- [**Constitution of the Italian Republic, Article 75: Referenda**](https://www.constituteproject.org/constitution/Italy_2020) — Constitute Project (English translation) · 1947  
+  A referendum may repeal a law when 500,000 voters or five Regional Councils ask, but 'No referendum may be held on a law regulating taxes, the budget, amnesty or pardon, or a law ratifying an international treaty.'  
+  <sub>`italy/1947_constitution-art-75` · primary · law · verified 2026-12-21 by claude · cited in [articles](commentary/articles.md), [fifth-draft](proposals/fifth-draft.md)</sub>
 - [**Measuring digital development: Facts and Figures 2025**](https://www.itu.int/itu-d/reports/statistics/facts-figures-2025/) — International Telecommunication Union · 2025-11  
   Almost three-quarters of the world's population is online; 2.2 billion people remain offline.  
   <sub>`itu/2025_facts-and-figures` · primary · report · verified 2026-10-11 by claude · cited in [scale-and-federalism](research/scale-and-federalism.md)</sub>
@@ -6633,7 +6636,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`sep/2021_world-government` · tertiary · web · partial 2026-10-10 by claude: Kant's 'tyranny objection' (universal despotism) and Rawls preferring a federation of states to a world state. The doc's flee-or-rival-states framing comes from Somin, not SEP. · cited in [drafting-session-checks](research/drafting-session-checks.md)</sub>
 - [**The first meeting of states parties to the Treaty on the Prohibition of Nuclear Weapons**](https://www.sipri.org/sites/default/files/SIPRIYB23c08sIII.pdf) — Tytti Erästö · SIPRI Yearbook 2023 (chapter 8, section III) · 2023  
   The June 2022 meeting set a 10-year destruction deadline, extendable by up to five years, and 90 days to remove hosted weapons; no verifying authority named, as none is required until a nuclear-armed state joins.  
-  <sub>`sipri/2023_tpnw-first-msp` · secondary · report · verified 2026-10-10 by claude · cited in [OPEN-QUESTIONS](OPEN-QUESTIONS.md), [commonwealth](research/commonwealth.md)</sub>
+  <sub>`sipri/2023_tpnw-first-msp` · secondary · report · verified 2026-10-10 by claude · cited in [OPEN-QUESTIONS](OPEN-QUESTIONS.md), [fifth-draft](proposals/fifth-draft.md), [commonwealth](research/commonwealth.md), [1-safeguards](schedules/1-safeguards.md)</sub>
 - [**Exit tax**](https://www.skatteetaten.no/en/person/taxes/get-the-taxes-right/abroad/exit-tax/) — Norwegian Tax Administration (Skatteetaten) · 2026  
   Norway taxes latent gains on shares when a person becomes tax-resident abroad. Moves up to 28 Nov 2022: liability lapsed after five years. From 29 Nov 2022: 'The tax liability no longer has a time limit; previously, it was five years.' Moves from 20 March 2024 (rules from 20 Nov 2024): 'The tax must be paid within 12 years, unless you move back to Norway before the 12 years have passed'; only gains accrued while resident are taxed; NOK 3,000,000 basic deduction when moving abroad (NOK 100,000 for transfers to heirs); security may be required even for moves within the EEA. From 7 Oct 2024, 70 percent of dividends received during deferral go to the tax claim, and exit tax can be assessed up to 15 years after the move (previously five). The taxpayer chooses immediate payment, instalments over 12 years, or deferral of the whole amount for 12 years.  
   <sub>`skatteetaten/2026_exit-tax` · primary · web · verified 2026-10-14 by claude · cited in [enforcement](research/enforcement.md)</sub>
@@ -6690,7 +6693,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`un/1994_budapest-memorandum` · primary · treaty · verified 2026-10-10 by claude · cited in [commonwealth](research/commonwealth.md)</sub>
 - [**Treaty on the Prohibition of Nuclear Weapons**](https://treaties.un.org/doc/Treaties/2017/07/20170707%2003-42%20PM/Ch_XXVI_9.pdf) — United Nations · 2017-07-07  
   Art. 4 pathways (destroy then join; join, de-alert and destroy under a time-bound plan; competent international authority); Art. 15 entry into force after 50 ratifications; Art. 17 withdrawal after 12 months, extended during armed conflict.  
-  <sub>`un/2017_tpnw` · primary · treaty · verified 2026-10-10 by claude · cited in [articles](commentary/articles.md), [commonwealth](research/commonwealth.md)</sub>
+  <sub>`un/2017_tpnw` · primary · treaty · verified 2026-10-10 by claude · cited in [articles](commentary/articles.md), [commonwealth](research/commonwealth.md), [1-safeguards](schedules/1-safeguards.md)</sub>
 - [**General Assembly Overwhelmingly Adopts Resolution Demanding Russian Federation Immediately End Illegal Use of Force in Ukraine, Withdraw All Troops**](https://press.un.org/en/2022/ga12407.doc.htm) — United Nations Meetings Coverage (GA/12407) · 2022-03-02  
   The General Assembly deplored Russia's aggression against Ukraine by 141 votes to 5, with 35 abstentions.  
   <sub>`un/2022_ga-es-11-1` · primary · news · verified 2026-10-10 by claude · cited in [commonwealth](research/commonwealth.md)</sub>
@@ -7236,7 +7239,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`un/2015_paris-agreement` · primary · treaty · verified 2026-10-10 by claude · cited in [commonwealth](research/commonwealth.md)</sub>
 - [**Treaty on the Prohibition of Nuclear Weapons**](https://treaties.un.org/doc/Treaties/2017/07/20170707%2003-42%20PM/Ch_XXVI_9.pdf) — United Nations · 2017-07-07  
   Art. 4 pathways (destroy then join; join, de-alert and destroy under a time-bound plan; competent international authority); Art. 15 entry into force after 50 ratifications; Art. 17 withdrawal after 12 months, extended during armed conflict.  
-  <sub>`un/2017_tpnw` · primary · treaty · verified 2026-10-10 by claude · cited in [articles](commentary/articles.md), [commonwealth](research/commonwealth.md)</sub>
+  <sub>`un/2017_tpnw` · primary · treaty · verified 2026-10-10 by claude · cited in [articles](commentary/articles.md), [commonwealth](research/commonwealth.md), [1-safeguards](schedules/1-safeguards.md)</sub>
 - [**Montreal Protocol on Substances that Deplete the Ozone Layer, Article 4: Control of trade with non-Parties**](https://ozone.unep.org/treaties/montreal-protocol/articles/article-4-control-trade-non-parties) — UNEP Ozone Secretariat · 1987  
   Parties must ban imports of controlled substances from, and exports to, states not party to the Protocol.  
   <sub>`unep/1987_montreal-protocol` · primary · treaty · verified 2026-10-10 by claude · cited in [living-charter](research/living-charter.md)</sub>

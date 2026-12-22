@@ -1,8 +1,8 @@
 # Schedule 6 — The Floor
 
-*[All Schedules](README.md) · [The Terran Charter](../CHARTER.md) · levels are set or raised by planetary act, though not by an urgent act, and never lowered (Part V.6)*
+*[All Schedules](README.md) · [The Terran Charter](../CHARTER.md) · levels are set or raised by planetary act, though not by an urgent act, and lowered only by amendment (Part III, V.6)*
 
-For each need in the social floor (Part III), a planetary act sets the level that meets it, and this Schedule records it. A level may rise, but never fall. One measure may replace another only if it leaves no terran with less. No level is set yet.
+For each need in the social floor (Part III), a planetary act sets the level that meets it, and this Schedule records it. Only an amendment may lower a level, and never below what meets the need. One measure may replace another only if it leaves no terran with less. No level is set yet.
 
 | Need | What Part III promises | The level |
 | --- | --- | --- |

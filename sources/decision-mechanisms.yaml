@@ -1133,3 +1133,18 @@
     on: "2026-12-21"
     result: "verified"
     note: "Opened the full text and read both clauses in Article 19."
+
+- id: "italy/1947_constitution-art-75"
+  title: "Constitution of the Italian Republic, Article 75: Referenda"
+  publisher: "Constitute Project (English translation)"
+  date: "1947"
+  url: "https://www.constituteproject.org/constitution/Italy_2020"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "A referendum may repeal a law when 500,000 voters or five Regional Councils ask, but 'No referendum may be held on a law regulating taxes, the budget, amnesty or pardon, or a law ratifying an international treaty.'"
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Article 75 in the Constitute Project's text (version as amended to 2020). The Senate's PDF returned an empty page."

@@ -1,6 +1,6 @@
 # Open questions for the next draft
 
-*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 21 December 2026 for the fourth · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
+*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 21 December 2026 for the fourth and fifth · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
 
 The draft's five open questions now have evidence and options behind them. The research also turned up a short list of fixes and credits, where the text contradicts itself, its sources, or the precedents it credits. And it raised about seventy narrower questions, listed by Part.
 
@@ -62,7 +62,7 @@ These correct the text against itself, its sources, or the precedents it credits
 
 **Sub-questions**
 
-- [ ] What does "earn" mean in IV.6, and is there a minimum payment?
+- [ ] What does "earn" mean in IV.6, and is there a minimum payment? *In part: the fifth draft counts all gains after inflation, sold or not, averaged over five years (1.6). It sets no minimum payment.*
 - [ ] What schedule runs from 1% at $2M to the limit?
 - [ ] What are the rules on inheritance and gifts, and who counts as a "relative"?
 - [ ] Who pays the pay-ratio tax, and how are dividends and unvested stock counted?
@@ -72,7 +72,7 @@ These correct the text against itself, its sources, or the precedents it credits
 
 > Should Charter amendments stay on paper until online voting can be fully secured, or should every vote be digital?
 
-*Second draft: votes that change the Charter are cast on paper too, all votes of all terrans fall on one yearly day, and keys are held three-of-five (VIII.5, VIII.6, VIII.11). Whether every vote of all terrans should be on paper is still open.*
+*Second draft: votes that change the Charter are cast on paper too, all votes of all terrans fall on one yearly day, and keys are held three-of-five (VIII.5, VIII.6, VIII.11). Settled in the fifth draft: every vote of all terrans leaves a paper copy (4.2).*
 
 **What the research says**
 
@@ -144,7 +144,7 @@ Whatever the choice, fix VIII.5, and hold keys on a k-of-n threshold with recove
 
 > Once nations are gone, may a community ever leave the Commonwealth, and on what terms?
 
-*Second draft: XII.8 adds a way out if safeguards fail. The people keep their floor rights, the community keeps its ceiling duties, and the Court keeps its authority over past acts (option B below). Leaving by choice is still open. Fourth draft: a community that leaves also stays bound by the ban on weapons of mass destruction (9.8).*
+*Second draft: XII.8 adds a way out if safeguards fail. The people keep their floor rights, the community keeps its ceiling duties, and the Court keeps its authority over past acts (option B below). Leaving by choice after stage three is still open. Fourth draft: a community that leaves also stays bound by the ban on weapons of mass destruction (9.8).*
 
 **What the research says**
 
@@ -168,7 +168,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Preamble and Part I
 
 - [ ] Does the Charter bind every terran, or those who choose it? ([lineage](research/lineage.md))
-- [ ] Reconcile I.1's irrevocable standing with Principle IV and IX.4's fair hearing. Principle IV says those who take others' freedom without just cause "cannot claim the Charter's protection for their own". ([lineage](research/lineage.md), [commonwealth](research/commonwealth.md)) *Sharper in the fourth draft, which guarantees every terran the Universal Declaration's rights (I.5).*
+- [x] Reconcile I.1's irrevocable standing with Principle IV and IX.4's fair hearing. Principle IV says those who take others' freedom without just cause "cannot claim the Charter's protection for their own". ([lineage](research/lineage.md), [commonwealth](research/commonwealth.md)) *Settled in the fifth draft: Principle IV no longer takes protection away. A court may limit someone's freedom, after a hearing and only as far as protecting others requires.*
 - [ ] Does the Commonwealth's authority follow people, territory, or both? ([commonwealth](research/commonwealth.md))
 - [ ] Should the Charter address population, as Humanist Manifesto II and the Earth Charter do? ([lineage](research/lineage.md))
 - [ ] "For most of our history we have divided ourselves by nation" may read as anachronistic, since nations are fairly recent. Flagged, but not researched. ([lineage](research/lineage.md))
@@ -180,10 +180,10 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Part II
 
 - [x] Credit The Satanic Temple's Seven Tenets, and if so, how? Part II adapts their 2014 text in number, order and substance. ([lineage](research/lineage.md)) *Done in the third draft: "The Seven Principles adapt The Satanic Temple's Seven Fundamental Tenets."*
-- [ ] Do the Principles bind individuals, or only institutions? ([lineage](research/lineage.md))
-- [ ] Is Principle V a rule for public decisions, or for private belief, given that I.3 lets faith flourish? ([lineage](research/lineage.md))
+- [x] Do the Principles bind individuals, or only institutions? ([lineage](research/lineage.md)) *Settled in the fifth draft: they guide every terran and bind institutions in how they use their power.*
+- [x] Is Principle V a rule for public decisions, or for private belief, given that I.3 lets faith flourish? ([lineage](research/lineage.md)) *Settled in the fifth draft: it binds institutions, not anyone's beliefs.*
 - [x] Is Principle VII an aid to reading the text, or an override of it? ([lineage](research/lineage.md), [living charter](research/living-charter.md)) *Settled in the fourth draft: an override, but one only the Planetary Court may use, and only to protect a terran.*
-- [ ] Narrow Principle IV's forfeiture: limits set by a court after fair process, proportionate to harm, with an intent element. ([lineage](research/lineage.md))
+- [x] Narrow Principle IV's forfeiture: limits set by a court after fair process, proportionate to harm, with an intent element. ([lineage](research/lineage.md)) *Done in the fifth draft, without the intent element.*
 
 ### Part III
 
@@ -191,7 +191,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] Update the floor list to Raworth's 2025 version, or give a reason for each difference? The draft mixes her 2012 and 2017 lists. ([floor and ceiling](research/floor-and-ceiling.md))
 - [ ] Move the floor and ceiling lists into a revisable schedule? How can items be renamed or merged without counting as "lowering" under XI.4? ([floor and ceiling](research/floor-and-ceiling.md)) *In part: the third draft keeps both lists in the Foundations, and records the Earth Science Panel's ranges and the ceiling's limits in [Schedule 4](schedules/4-boundaries.md). Renaming or merging items is open.*
 - [x] Who certifies "the best available science", and who picks where in the risk zone a limit sits? ([floor and ceiling](research/floor-and-ceiling.md)) *Settled: an Earth Science Panel publishes recommended ranges every four years. Ceiling acts within them need two-thirds of a panel and the Council of Communities' key, and acts outside them are void (III, VIII.12).*
-- [ ] Seven of nine boundaries are already crossed. Replace the no-crossing rule with fair shares and timelines, and on what sharing principle? ([floor and ceiling](research/floor-and-ceiling.md)) *In part: a sharing principle, adopted as a Charter amendment, now divides the ceiling into fair shares with timelines, and where a limit is already crossed, everyone moves toward their share on that timeline (III). The principle itself is open.*
+- [ ] Seven of nine boundaries are already crossed. Replace the no-crossing rule with fair shares and timelines, and on what sharing principle? ([floor and ceiling](research/floor-and-ceiling.md)) *In part: a sharing principle, adopted as a Charter amendment, now divides the ceiling into fair shares with timelines, and where a limit is already crossed, everyone moves toward their share on that timeline (III). Fifth draft: until terrans choose another rule, shares are equal per person, reached over 25 years. Whether that is the right rule is open.*
 - [ ] What level should each need in the floor have, and how should it allow for local prices and climates? *New in the fourth draft, which records the floor's level in [Schedule 6](schedules/6-floor.md) but sets none.* ([floor and ceiling](research/floor-and-ceiling.md))
 - [ ] Should the stricter of the safe and just limits govern, with a duty to protect and compensate people harmed? ([floor and ceiling](research/floor-and-ceiling.md))
 - [ ] Replace the per-person count with two headlines: the share of terrans above every floor item, and the distance to each boundary? ([floor and ceiling](research/floor-and-ceiling.md))
@@ -200,7 +200,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 
 ### Part IV
 
-- [ ] Give the Commons Fund a charter. Who votes the shares it receives? What are its spending, sell-down and ethics rules? Do shares paid under IV.7 pass to workers? ([wealth and tax](research/wealth-and-tax.md), [business](research/business.md))
+- [ ] Give the Commons Fund a charter. Who votes the shares it receives? What are its spending, sell-down and ethics rules? Do shares paid under IV.7 pass to workers? ([wealth and tax](research/wealth-and-tax.md), [business](research/business.md)) *In part: in the fifth draft an independent board runs it, spends no more than it earns after inflation, and publishes how it votes its shares (1.9). Whether workers should vote them is open.*
 - [ ] Split IV.9: natural commons governed in nested, user-run layers, as Ostrom found works, kept apart from the financial fund? ([wealth and tax](research/wealth-and-tax.md))
 - [ ] How is flight handled between stages two and three, when members may still leave? ([wealth and tax](research/wealth-and-tax.md))
 - [ ] Is "nothing hidden" reporting public, or to authorities only? The EU Court of Justice struck down general public access to beneficial-ownership registers in 2022. ([wealth and tax](research/wealth-and-tax.md))
@@ -208,7 +208,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Part V
 
 - [x] Restore "full-time-equivalent" in V.3, as the research of 9 October said? "Full-time pay" lets an organization hire part-timers to lower the ratio. Name agency and franchise workers too? ([business](research/business.md)) *Done: V.3 now measures full-time-equivalent pay and counts agency and franchise workers.*
-- [ ] Define "political rights", and keep expression, petition, litigation and publishing. Add a category for civic associations, funded by capped individual gifts, that may campaign within limits? ([business](research/business.md))
+- [ ] Define "political rights", and keep expression, petition, litigation and publishing. Add a category for civic associations, funded by capped individual gifts, that may campaign within limits? ([business](research/business.md)) *In part: in the fifth draft, organizations may spend only what terrans give them for that purpose, within each person's yearly cap (1.11).*
 - [ ] Exempt press *content* rather than press *companies*, as the UK and Canada do? ([business](research/business.md))
 - [ ] Add a separate rule for lobbying? ([business](research/business.md))
 - [ ] Define "larger organization", "the board", "long-term" and "growing share". ([business](research/business.md)) *In part: [Schedule 2](schedules/2-settings.md) now lists the size of a larger organization as not yet set.*
@@ -226,7 +226,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] What wealth or office thresholds trigger VII.6's transparency? ([digital voting](research/digital-voting.md))
 - [x] Reword VII.5 as "tamper-evident public logs run and monitored by several independent bodies", with blockchain only where no single operator can be trusted? ([digital voting](research/digital-voting.md)) *Done.*
 - [x] Which matters are planetary, and who umpires disputes? ([deliberation](research/deliberation.md)) *Settled: VII.4 lists them, and the Court umpires, ruling within 90 days when a quarter of the Council of Communities object.*
-- [ ] What is the voting age? ([deliberation](research/deliberation.md)) *Now among the Charter's own open questions.*
+- [x] What is the voting age? ([deliberation](research/deliberation.md)) *Set at 16 in the fifth draft (3.5, [Schedule 2](schedules/2-settings.md)). A planetary act may move it between 16 and 18.*
 
 ### Part VIII
 
@@ -237,16 +237,16 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [x] Stewards: how long is the term, is re-election allowed, how is a Steward removed, and why a direct election? ([deliberation](research/deliberation.md)) *Settled: VIII.7.*
 - [ ] Ombudsman: selection, term, size, powers and oversight. May it review judgments? ([deliberation](research/deliberation.md), [accountability](research/accountability.md)) *In part: VIII.9 sets a council of five, drawn from certified candidates, on fixed terms, removable only for misconduct, with a protected budget, and the Court hears complaints against it. The third draft sets terms of seven years ([Schedule 1](schedules/1-safeguards.md)). Whether the term is single, as for Stewards and judges, and review of judgments are open.*
 - [x] Set a minimum turnout? The research of 9 October suggested one; the draft left it out, and the Venice Commission advises against turnout quorums. ([deliberation](research/deliberation.md)) *Settled for now: the second draft sets none, following the Venice Commission.*
-- [ ] Urgent acts and the long view clash. An urgent act lapses within a year unless ratified with the waits included (VIII.23), but the long-view wait is itself a year (X.4), and votes of all terrans come once a year. Can a flagged or challenged urgent act ever be ratified in time? ([decision mechanisms](research/decision-mechanisms.md), [long view](research/long-view.md))
+- [x] Urgent acts and the long view clash. An urgent act lapses within a year unless ratified with the waits included (VIII.23), but the long-view wait is itself a year (X.4), and votes of all terrans come once a year. Can a flagged or challenged urgent act ever be ratified in time? ([decision mechanisms](research/decision-mechanisms.md), [long view](research/long-view.md)) *Settled in the fifth draft: a flagged act can't be urgent, and the hundred days run while an urgent act is in force (6.4).*
 - [ ] One review panel per draft rule, or a sample of rules? VIII.15 gives every draft its own panel of 200, while the research advises reviewing a sample of delegated rules rather than convening a jury for each. ([sortition at scale](research/sortition-at-scale.md))
 - [ ] Single terms for ombudsmen and the independent offices, as for Stewards, judges and Guardians? The third draft sets their length, seven and eight years, but not whether they renew. ([accountability](research/accountability.md), [executive](research/executive-and-administration.md))
 - [x] Which bodies hold key shares, at what threshold, and is a vote re-run if the lost ballots couldn't change the outcome? ([digital voting](research/digital-voting.md)) *Settled: five independent bodies hold the keys, and any three can act. A failed audit means a hand count of the paper record, and a new vote only if the missing votes could change the result (VIII.6).*
 
 ### Part IX
 
-- [ ] How does the Planetary Court filter cases, and who pays for poor claimants? ([accountability](research/accountability.md)) *In part: appeals from community courts now reach it only on questions under this Charter (IX.1).*
+- [x] How does the Planetary Court filter cases, and who pays for poor claimants? ([accountability](research/accountability.md)) *Settled: cases start in community courts, and the Court chooses which it hears on published criteria (7.1). A lawyer is paid for when someone can't pay (7.4).*
 - [ ] Who certifies "qualified" judges? What are the term, age limit and removal vote? ([accountability](research/accountability.md)) *In part: certified pools (VIII.15), one twelve-year term, removal by two-thirds of the other judges (IX.2). No age limit yet.*
-- [ ] How are residents shielded, or money redirected to them, when funds are withheld? ([accountability](research/accountability.md))
+- [x] How are residents shielded, or money redirected to them, when funds are withheld? ([accountability](research/accountability.md)) *Settled in the fifth draft: fines never come out of the floor (7.6), and where a community fails to deliver the floor, the Commonwealth provides it directly (2.11).*
 - [ ] May officers arrest someone in the act, with prompt court review? ([accountability](research/accountability.md))
 - [ ] Which enforcement records are personal, and when do they expire? ([accountability](research/accountability.md))
 - [ ] What happens when someone refuses restorative justice? ([accountability](research/accountability.md))
@@ -257,7 +257,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [x] Who rules that a proposal "fails" the long-view test, and by what criteria? ([long view](research/long-view.md)) *Settled: a Guardian finding of likely serious, irreversible harm (X.4).*
 - [x] Which decisions get the test: "every planetary decision" (III), "every major decision" or "each planetary ballot" (X.4)? ([long view](research/long-view.md)) *Settled: every planetary act (X.4).*
 - [ ] What standard of proof applies under X.6, and how are the risks of not acting weighed? ([long view](research/long-view.md))
-- [ ] Which "scientific bodies" nominate Guardians without nations? Should place-based or Indigenous guardians exist? ([long view](research/long-view.md)) *Proposed in [isonomy](proposals/isonomy.md): draw the scientific half by lot from those qualified in the sciences of the Earth and the long term.*
+- [ ] Which "scientific bodies" nominate Guardians without nations? Should place-based or Indigenous guardians exist? ([long view](research/long-view.md)) *In part: the fifth draft draws the scientific half by lot from certified scientists (8.3). Place-based and Indigenous guardians are open.*
 - [ ] Shorter, staggered terms for Guardians drawn by lot? ([long view](research/long-view.md))
 - [ ] Should XI.4 entrench the Guardians and their budget? ([long view](research/long-view.md))
 - [ ] What happens when future terrans and the living world conflict? ([long view](research/long-view.md))
@@ -266,11 +266,11 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Part XI
 
 - [ ] Tiered entrenchment, with a lower bar for clerical repairs? ([living charter](research/living-charter.md)) *In part: the third draft tiers the Charter. The Foundations, the Articles and the Schedules each have their own bar (V.4 to V.6 in the third draft). A clerical repair still faces its layer's full bar.*
-- [ ] Can Part XI itself be amended? ([living charter](research/living-charter.md))
+- [x] Can Part XI itself be amended? ([living charter](research/living-charter.md)) *Settled in the fifth draft: yes, except that no amendment may weaken V.7 or the check that upholds it.*
 - [ ] A route to a wholesale rewrite, as Germany and Switzerland keep? ([living charter](research/living-charter.md))
-- [ ] What threshold do the 25-year review's proposals face, and may the review touch XI.4? ([living charter](research/living-charter.md)) *In part: review proposals are amendments, so XI.3 applies. Whether the review may touch XI.4 is open.*
+- [x] What threshold do the 25-year review's proposals face, and may the review touch XI.4? ([living charter](research/living-charter.md)) *Settled: review proposals are amendments, so XI.3 applies, and since the fifth draft no amendment may weaken XI.4 (V.7).*
 - [ ] Is 25 years too long between reviews? Jefferson proposed 19, and US states that put regular convention questions to voters use 9 to 20 years. ([living charter](research/living-charter.md))
-- [ ] A rule for when the floor and the ceiling conflict? ([living charter](research/living-charter.md))
+- [ ] A rule for when the floor and the ceiling conflict? ([living charter](research/living-charter.md)) *In part: in the fifth draft, no share of the ceiling may be too small to meet the floor, and an amendment may lower a floor level set too high (Part III).*
 - [ ] Define "votes": how blanks count, the base, and any spread across regions. ([living charter](research/living-charter.md)) *In part: a change to the Articles, and since the fourth draft to the Foundations, also needs a majority in a majority of the regions (V.4 and V.5). How blanks count, the base, and how many must join before a region counts are open.*
 
 ### Part XII
@@ -278,10 +278,12 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] XII.5 matches the ICC's practice in the Philippines case, which kept jurisdiction over crimes committed while the state was a party even though the investigation was authorised after the exit. Article 127(2)'s text is narrower. Keep the wider wording on purpose? Add a one-year notice period, a duty to cooperate that survives exit, and a delay during armed conflict? ([commonwealth](research/commonwealth.md), [living charter](research/living-charter.md))
 - [ ] Do individuals keep digital citizenship if their nation leaves? ([commonwealth](research/commonwealth.md))
 - [ ] Who owes the floor before stage two? ([lineage](research/lineage.md)) *In part: the Commonwealth owes it from stage two (V.9 in the fourth draft). Who owes it until then is open.*
-- [ ] How long may a joining nation take to dismantle its weapons of mass destruction, and who verifies it? The nuclear ban treaty's parties set ten years, extendable by five [sipri/2023_tpnw-first-msp]. ([commonwealth](research/commonwealth.md))
-- [ ] Should leaving take a vote of the people, as joining now does (9.1 and 9.5)?
+- [ ] Who verifies that a joining nation has dismantled its weapons of mass destruction? The fifth draft allows ten years at most (9.2). The nuclear ban treaty's parties set ten years, extendable by five [sipri/2023_tpnw-first-msp]. ([commonwealth](research/commonwealth.md))
+- [x] Should leaving take a vote of the people, as joining now does (9.1 and 9.5)? *Settled in the fifth draft: a community, city or nation leaves by a free vote of its people and a year's notice.*
 - [ ] May a community that leaves after stage three raise an army? 9.8 holds it only to the ban on weapons of mass destruction.
-- [ ] After stage three, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count?
+- [x] After stage three, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count? *Settled in the fifth draft: only terrans who have joined ever count (9.9).*
+- [ ] How can a captured majority of the Planetary Court be removed? Only two-thirds of the other judges can remove one (7.2).
+- [ ] How many terrans must join before the founding? At 100,000 the first bodies can't be filled at full size; a simulation puts the need near 200,000 (9.11).
 
 ### From the research of 9 October: dropped or unanswered
 

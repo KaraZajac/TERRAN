@@ -5,22 +5,31 @@
 The Commonwealth grows by choice and in stages, never by force, until nations are no longer needed.
 
 1. **Joining.** Any terran may take up digital citizenship in the Commonwealth from anywhere, before their nation joins. Communities, cities, and nations join by adopting this Charter in a free vote of their people, and organizations by adopting it.
-2. **Stage one: shared limits.** Joining nations dismantle their weapons of mass destruction under the Commonwealth's verification, on a published timetable set by planetary act. They commit to the ecological ceiling, and accept the Planetary Court's authority over breaches of this Charter.
-3. **Stage two: the floor and the commons.** When [half][stage-two] of humanity has joined, the Commonwealth takes on the social floor, the wealth limit, and planetary revenue.
-4. **Stage three: one Commonwealth.** When [nine in ten][stage-three] terrans have joined, the Statistics Office announces it, and stage three begins [a year][stage-three-wait] later if the share has held. Then the armies of member nations are dismantled, and those nations become self-governing communities within the Commonwealth.
-5. **Leaving.** Until stage three, any member may leave. The Planetary Court keeps its authority over acts committed while it was a member.
+2. **Stage one: shared limits.** Joining nations dismantle their weapons of mass destruction under the Commonwealth's verification, on a published timetable of at most [ten years][dismantle-years], set by planetary act. They commit to the ecological ceiling, and accept the Planetary Court's authority over breaches of this Charter.
+3. **Stage two: the floor and the commons.** When the Statistics Office announces that [half][stage-two] of humanity has joined, the Commonwealth takes on the social floor, the wealth limit, and planetary revenue, and keeps them if the share later falls.
+4. **Stage three: one Commonwealth.** When [nine in ten][stage-three] terrans have joined, the Statistics Office announces it. Stage three begins [a year][stage-three-wait] later if the Audit Office confirms that [nine in ten][stage-three] still have, not counting the people of members that have given notice to leave. Then the armies of the member nations that remain are dismantled, and those nations become self-governing communities within the Commonwealth.
+5. **Leaving.** Until stage three, any member may leave: people and organizations at any time, and a community, city, or nation by a free vote of its people and [a year][leave-notice]'s notice, which holds even if stage three begins meanwhile. A member that leaves stays bound by its ceiling duties, as they stood when it left, and by the ban on weapons of mass destruction (Part IV.6). The Planetary Court keeps its authority over both, and over acts committed while it was a member.
 6. **Never by force.** The Commonwealth grows by what it offers, such as the floor, open knowledge, and a voice for every terran, never by conquest.
-7. **Proven before binding.** Each assembly and its panels begin in advisory form, except those for the ceiling, the ban on weapons of mass destruction, and the standards for identity and voting. An assembly gains binding power only when the Audit Office finds that it meets criteria published in advance. Until then, its acts also need approval in a vote of all terrans.
-8. **A way out if safeguards fail.** After stage three, the Ombudsman council or [a quarter][tripwire-council] of the Council of Communities may certify that a scheduled vote was postponed, an emergency ran past its last permitted extension, or the Court could not sit for [90 days][tripwire-days]. Any community may then leave Commonwealth institutions. Its people keep their floor rights, it keeps its ceiling duties and stays bound by the ban on weapons of mass destruction (Part IV.6), and the Planetary Court keeps its authority over acts committed before it left.
-9. **Who counts until stage three.** Until stage three, votes, signatures, and draws, the shares of terrans they are measured against, and the Council of Communities' seats by population count only terrans who have joined, by living in a member community or by taking up digital citizenship.
+7. **Proven before binding.** Each assembly and its panels begin in advisory form, except those for the budget, the ceiling, the ban on weapons of mass destruction, minimum defenses against pandemics and other threats (2.4), and the standards for identity and voting. An assembly gains binding power only when the Audit Office finds that it meets criteria published in advance. Until then, its acts also need approval in a vote of all terrans.
+8. **A way out if safeguards fail.** After stage three, the Ombudsman council or [a quarter][tripwire-council] of the Council of Communities may certify that a scheduled vote was postponed, an emergency ran past its last permitted extension, or the Court could not sit for [90 days][tripwire-days]. The Planetary Court may strike out a false certificate within [30 days][certificate-days], unless it concerns the Court itself. Any community may then leave Commonwealth institutions within [a year][tripwire-window]. Its people keep their floor rights, it keeps its ceiling duties and stays bound by the ban on weapons of mass destruction (Part IV.6), and the Planetary Court keeps its authority over those duties and over acts committed before it left.
+9. **Who counts.** Votes, signatures, and draws, the shares of terrans they are measured against, and the Council of Communities' seats by population count only terrans who have joined, by living in a member community or by taking up digital citizenship.
 10. **Funding until stage two.** Until the Commonwealth takes on planetary revenue, members fund its bodies by assessed shares in proportion to their means, published every year.
+11. **Founding.** Once at least [100,000][founding-members] terrans in [ten][founding-countries] countries have joined, a founding assembly of [450][assembly-size], drawn by lot from among them, gets the Commonwealth started. It sets provisional regions and the numbers the Schedules leave unset, within any range they give. Until each body is first seated, it does what that body must do for the others to begin, keeping to this Charter's rules as closely as the number of members allows. It holds no other power, and ends when the first bodies are seated. What it sets stands until terrans replace it, and they vote on it within [three years][founding-vote].
 
 *The stages draw on the Constitution for the Federation of Earth; dismantling on a timetable draws on the Treaty on the Prohibition of Nuclear Weapons; joining from anywhere draws on Estonia's e-Residency; authority that survives leaving draws on the International Criminal Court.*
 
 [← Article 8: The Long View](8-the-long-view.md) · [All Articles](README.md)
 
+[assembly-size]: ../schedules/2-settings.md#assembly-size
+[certificate-days]: ../schedules/1-safeguards.md#certificate-days
+[dismantle-years]: ../schedules/1-safeguards.md#dismantle-years
+[founding-countries]: ../schedules/1-safeguards.md#founding-countries
+[founding-members]: ../schedules/1-safeguards.md#founding-members
+[founding-vote]: ../schedules/1-safeguards.md#founding-vote
+[leave-notice]: ../schedules/1-safeguards.md#leave-notice
 [stage-three]: ../schedules/1-safeguards.md#stage-three
 [stage-three-wait]: ../schedules/1-safeguards.md#stage-three-wait
 [stage-two]: ../schedules/1-safeguards.md#stage-two
 [tripwire-council]: ../schedules/1-safeguards.md#tripwire-council
 [tripwire-days]: ../schedules/1-safeguards.md#tripwire-days
+[tripwire-window]: ../schedules/1-safeguards.md#tripwire-window
