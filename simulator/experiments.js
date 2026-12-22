@@ -143,6 +143,16 @@ export function foundingNeeds(numbers, { volunteers = ASSUME.volunteers, duty = 
   return { bodies, seats: sum(bodies, "seats"), asked: long + few, overlap: Math.max(long, few + (long * volunteers)), start: n["founding-members"] };
 }
 
+/**
+ * Who fills the founding assembly if nearly all the first members live in one country (9.11): the seats
+ * that country may fill, those it would fill with no limit, and the members elsewhere needed for the rest.
+ */
+export function foundingAssembly(numbers, { volunteers = ASSUME.volunteers } = {}) {
+  const seats = numbers["assembly-size"], cap = Math.floor(seats * numbers["founding-share"] + 1e-9), members = numbers["founding-members"];
+  const largest = (members - (numbers["founding-countries"] - 1)) / members;
+  return { seats, cap, unlimited: Math.round(seats * largest), elsewhere: (seats - cap) / volunteers, countries: Math.ceil(seats / cap) };
+}
+
 /** A made-up proposal. `hostility` sets how often someone acts in bad faith. */
 export function randomAct(w, hostility, i) {
   const support = Math.min(0.85, Math.max(0.3, 0.56 + 0.09 * w.normal())), bad = () => w.chance(hostility), one = (...list) => list[Math.floor(list.length * w.rand())];

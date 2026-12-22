@@ -273,6 +273,7 @@ const NUMBERS = {
   "tripwire-window": 1,
   "founding-members": 200000,
   "founding-countries": 10,
+  "founding-share": 0.2,
   "founding-vote": 3
 };
 const SHOWN = {
@@ -389,6 +390,7 @@ const SHOWN = {
   "tripwire-window": "a year",
   "founding-members": "200,000",
   "founding-countries": "ten",
+  "founding-share": "a fifth",
   "founding-vote": "three years"
 };
 
@@ -1762,6 +1764,16 @@ function foundingNeeds(numbers, { volunteers = ASSUME.volunteers, duty = ASSUME.
   const sum = (list, key) => list.reduce((s, b) => s + b[key], 0), long = sum(bodies.filter((b) => !b.duty), "asked"), few = sum(bodies.filter((b) => b.duty), "asked");
   // `asked` is the need if no one is asked twice; `overlap` if those who turn down a long post may be asked for a few days' duty.
   return { bodies, seats: sum(bodies, "seats"), asked: long + few, overlap: Math.max(long, few + (long * volunteers)), start: n["founding-members"] };
+}
+
+/**
+ * Who fills the founding assembly if nearly all the first members live in one country (9.11): the seats
+ * that country may fill, those it would fill with no limit, and the members elsewhere needed for the rest.
+ */
+function foundingAssembly(numbers, { volunteers = ASSUME.volunteers } = {}) {
+  const seats = numbers["assembly-size"], cap = Math.floor(seats * numbers["founding-share"] + 1e-9), members = numbers["founding-members"];
+  const largest = (members - (numbers["founding-countries"] - 1)) / members;
+  return { seats, cap, unlimited: Math.round(seats * largest), elsewhere: (seats - cap) / volunteers, countries: Math.ceil(seats / cap) };
 }
 
 /** A made-up proposal. `hostility` sets how often someone acts in bad faith. */

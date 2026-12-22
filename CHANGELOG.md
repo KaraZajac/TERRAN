@@ -10,14 +10,15 @@ The [simulator](simulator/README.md) showed that one captured body could still s
 
 - **3.10 (new), No one can bury a petition.** A petition that its assembly rejects goes to a deciding panel as it was signed.
 - **7.12 (new), Reviewing the Court.** After the Court has ruled twice against the same act, judges drawn by lot from the community courts decide.
-- **9.11.** The founding waits for 200,000 terrans, not 100,000.
+- **Ten of fifteen judges to overturn the Court (7.12),** not a simple majority, because a majority could also turn the review on an honest Court. The [simulator](simulator/RESULTS.md#can-the-second-opinion-be-abused) shows what each bar would risk.
+- **Principle VII.** The Court's power to set a law aside is subject to the review in 7.12. A captured Court could otherwise claim that an Article can't touch such a ruling.
+- **9.11.** The founding waits for 200,000 terrans, not 100,000. Most of them could live in one country, so none may fill more than a fifth of the founding assembly's seats.
 
 **What the wording adds to what Kara approved**
 
 - **Sponsors (3.1, 3.10).** An assembly could have rewritten a petition so badly that a panel would vote it down, which bars it for two years. So a petition names its sponsors before anyone signs, and goes on as signed unless they accept the assembly's draft within 30 days. If they don't, the voters decide on both texts.
 - **Every way of holding a petition back (3.1, 3.3, 3.10).** The rule also covers an Agenda Council that never assigns one, and an assembly that never returns an act sent back to it. The fifth draft's deadlines covered only a first draft. The Identity and Voting Office counts signatures, which no one was named to do, and they stand if it takes over 30 days.
 - **What follows a no (3.4, 3.10).** An act the Court rules against returns to whoever wrote it. A petition as signed gets one panel, not two. One that would change the Foundations or the Articles still needs the votes in Part V. Its sponsors make its case, and the Identity and Voting Office, not the assembly, words the question.
-- **Two-thirds to overturn the Court (7.12).** Ten of fifteen judges must agree, because a majority could also turn the review on an honest Court. The [simulator](simulator/RESULTS.md#can-the-second-opinion-be-abused) shows what a lower bar would risk.
 - **What counts as a ruling (7.12).** Suspending an act, striking down a rule it depends on, or undoing its vote counts as much as striking it down. Shielding a terran for reasons particular to them doesn't count, so the Court can always do that.
 - **After a review (7.12).** An overturned Court can't stop the act for a new reason unless most of another fifteen judges agree. A failed review can't be repeated for two years, so no one can redraw until they win.
 - **4.2.** An audit that takes over 30 days gives way to a hand count. A new vote ordered by the Court comes no later than the next voting day.
@@ -26,14 +27,12 @@ The [simulator](simulator/README.md) showed that one captured body could still s
 
 **The Schedules**
 
-- **Five new safeguards:** the time for a petition's own steps, the time to audit a vote, and the size, majority and deadline of the review in 7.12.
+- **Six new safeguards:** the time for a petition's own steps, the time to audit a vote, the size, majority and deadline of the review in 7.12, and the most seats one country may fill in the founding assembly.
 
 **Still open**
 
-- **Principle VII** lets only the Planetary Court set a law aside under Principle II. A captured Court could claim that an Article can't touch such a ruling. A phrase in the Principle would settle it, but the Principles are Kara's to change.
 - **A captured Court can still block a change to the Articles or the Foundations.** The review covers acts only.
 - **Rules made under a petition's law** can be called in by the assembly that opposed it, and never approved (5.3).
-- **The founding's spread.** 200,000 terrans in ten countries could be 199,991 in one (9.11).
 - **Stages two and three** start when one office announces them, with no deadline (9.3, 9.4).
 
 **Tools**

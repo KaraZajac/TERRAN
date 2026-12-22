@@ -16,7 +16,7 @@ import { fileURLToPath } from "node:url";
 import { NUMBERS } from "./numbers.js";
 import { DRAFTS, ASSUMPTIONS, YEAR, pct } from "./engine.js";
 import { SCENARIOS, PURPOSES, play } from "./scenarios.js";
-import { captured, courtCapture, emergencyRule, foundingNeeds, manyHistories, movementSeats, panelOdds, reviewOdds, timeToLaw } from "./experiments.js";
+import { captured, courtCapture, emergencyRule, foundingAssembly, foundingNeeds, manyHistories, movementSeats, panelOdds, reviewOdds, timeToLaw } from "./experiments.js";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const PARTS = {
@@ -71,7 +71,7 @@ async function runParts(limit = 4) {
 function report(r) {
   const at = (rows, key, x) => rows.find((row) => Math.abs(row[key] - x) < 1e-6);
   const odds = panelOdds({ share: NUMBERS["panel-majority"] }), bare = panelOdds({ share: 0.5 });
-  const seats = movementSeats({ movement: 0.02, accepts: 0.9 }), found = foundingNeeds(NUMBERS), years = (d) => `${(d / YEAR).toFixed(1)} years`;
+  const seats = movementSeats({ movement: 0.02, accepts: 0.9 }), found = foundingNeeds(NUMBERS), first = foundingAssembly(NUMBERS), years = (d) => `${(d / YEAR).toFixed(1)} years`;
   const cell = (row) => (row.passes ? `${pct(row.passes)}, in ${years(row.median)}` : "never");
   const line = (cells) => `| ${cells.join(" | ")} |`;
   const words = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"], fatal = (rows) => rows.filter((row) => !row.passes).length;
@@ -155,6 +155,8 @@ In the sixth draft, half of all proposals that become law do so within ${years(r
 ## Can the first bodies be filled?
 
 At full size they need ${found.seats.toLocaleString("en-US")} seats. If 3% of those asked volunteer and 35% accept a duty, about ${thousand(found.asked)} terrans must be asked, or ${thousand(found.overlap)} if those who turn down a long post may be asked for a few days' duty instead. The founding waits for ${found.start.toLocaleString("en-US")} (9.11). ${found.overlap > found.start ? "So the first bodies would have to start small, as 9.11 allows." : "The fifth draft's 100,000 was too few either way."}
+
+Nearly all the first members could live in one country. With no limit on seats, they could fill ${first.unlimited} of the founding assembly's ${first.seats}. 9.11 lets no country fill more than ${first.cap}, so the founding takes at least ${words[first.countries]} countries, and about ${thousand(first.elsewhere)} members outside the largest.
 
 ## What it assumes
 

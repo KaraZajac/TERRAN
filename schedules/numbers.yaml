@@ -1370,8 +1370,21 @@ numbers:
     show: ten
     range: —
     why: >-
-      Keeps one country from founding the Commonwealth in its own image. No precedent in
-      the research.
+      Makes the founding more than one country's project. One member is enough for a
+      country to count, so it is the limit on seats that keeps any one from dominating. No
+      precedent in the research.
+
+  - id: founding-share
+    schedule: safeguards
+    name: Most of the founding assembly's seats that one country may fill
+    value: 0.2
+    show: a fifth
+    range: a tenth to a third (a judgment)
+    why: >-
+      Keeps one country from founding the Commonwealth in its own image, however many
+      members it has. The IETF draws its nominating committee of ten by lot, with at most
+      two from any one employer [ietf/2020_rfc-8713]. Filling the other seats takes about
+      12,000 members outside the largest country, if 3% of those asked accept (estimate).
 
   - id: founding-vote
     schedule: safeguards

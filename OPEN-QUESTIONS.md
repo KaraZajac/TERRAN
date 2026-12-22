@@ -285,11 +285,13 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] How can a captured majority of the Planetary Court be removed? Only two-thirds of the other judges can remove one (7.2). *In part: since the sixth draft it can't block a law for good, because community judges drawn by lot may overturn it after two rulings against the same act (7.12). It can still block a change to the Articles or the Foundations, by ruling that V.7 or the Foundations forbid it, and it still decides every other case.*
 - [x] What if a captured assembly rejects a petition that most terrans want? *Settled in the sixth draft: the petition goes on without it (3.10).*
 - [x] How many terrans must join before the founding? *Set at 200,000 in the sixth draft (9.11).*
-- [ ] Is two-thirds of the community judges the right bar for overturning the Court (7.12)? The [simulator](simulator/RESULTS.md#can-the-second-opinion-be-abused) shows the trade: a lower bar frees more laws from a captured Court, and lets more bad ones past an honest one.
-- [ ] Should Principle VII name the review in 7.12? It lets only the Planetary Court set a law aside under Principle II, so a captured Court could claim that an Article can't touch such a ruling. One phrase would settle it: "Only the Planetary Court, subject to Article 7.12, may apply this rule".
+- [x] Is two-thirds of the community judges the right bar for overturning the Court (7.12)? The [simulator](simulator/RESULTS.md#can-the-second-opinion-be-abused) shows the trade: a lower bar frees more laws from a captured Court, and lets more bad ones past an honest one. *Settled by Kara in the sixth draft: ten of fifteen.*
+- [x] Should Principle VII name the review in 7.12? It lets only the Planetary Court set a law aside under Principle II, so a captured Court could claim that an Article can't touch such a ruling. *Settled in the sixth draft: yes, the Court's power there is "subject to Article 7.12".*
 - [ ] What if the Statistics Office never announces that half, or nine in ten, have joined? Stages two and three wait on it, with no deadline and no default (9.3, 9.4).
 - [ ] Can an assembly starve a law that began as a petition it opposed? It can call in every rule made under the act, and none takes effect unless the assembly approves it (5.3).
-- [ ] Should the founding's members be spread out? 200,000 terrans in ten countries could be 199,991 in one and one in each of the others (9.11).
+- [x] Should one country be kept from dominating the founding (9.11)? 200,000 terrans in ten countries could be 199,991 in one. *Settled in the sixth draft: no country may fill more than a fifth of the founding assembly's seats.*
+    - Requiring 10,000 members in each country isn't enough. One could still have 55% of them, and a majority of the founding assembly 98% of the time (estimate).
+    - Letting no country fill more than a fifth of the assembly's 450 seats would do it. It needs at least five countries, and about 12,000 members outside the largest if 3% of those asked accept (estimate).
 
 ### From the research of 9 October: dropped or unanswered
 

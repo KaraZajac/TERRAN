@@ -56,7 +56,7 @@ These seven principles guide every terran, and bind every institution in the Com
 
 **VI. Repair.** Every terran makes mistakes, and so does every institution, this Charter included. The duty that follows a mistake is to own it, repair the harm, and learn.
 
-**VII. Spirit over Letter.** These principles are a compass, not a cage. Wherever the wording of this Charter conflicts with compassion, wisdom, and justice, those prevail. Only the Planetary Court may apply this rule, or set a law aside under Principle II, and only to protect a terran, never to loosen a limit on power.
+**VII. Spirit over Letter.** These principles are a compass, not a cage. Wherever the wording of this Charter conflicts with compassion, wisdom, and justice, those prevail. Only the Planetary Court, subject to Article 7.12, may apply this rule, or set a law aside under Principle II, and only to protect a terran, never to loosen a limit on power.
 
 *The Seven Principles adapt The Satanic Temple's Seven Fundamental Tenets.*
 

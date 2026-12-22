@@ -113,6 +113,7 @@ export const NUMBERS = {
   "tripwire-window": 1,
   "founding-members": 200000,
   "founding-countries": 10,
+  "founding-share": 0.2,
   "founding-vote": 3
 };
 export const SHOWN = {
@@ -229,5 +230,6 @@ export const SHOWN = {
   "tripwire-window": "a year",
   "founding-members": "200,000",
   "founding-countries": "ten",
+  "founding-share": "a fifth",
   "founding-vote": "three years"
 };

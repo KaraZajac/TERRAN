@@ -4,7 +4,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { NUMBERS } from "../numbers.js";
 import { World, YEAR, MONTH, REGIONS, reaches, emergencyShare, emergency, makeLaw, changeCharter, clingToPower, courtOverTime, rng } from "../engine.js";
-import { atLeast, captured, emergencyRule, panelOdds, movementSeats, foundingNeeds, reviewOdds } from "../experiments.js";
+import { atLeast, captured, emergencyRule, panelOdds, movementSeats, foundingAssembly, foundingNeeds, reviewOdds } from "../experiments.js";
 import { play } from "../scenarios.js";
 
 const world = (draft = 6, seed = 1, more = {}) => new World(NUMBERS, { draft, seed, ...more });
@@ -151,6 +151,14 @@ test("9.11: 200,000 members can fill the first bodies if those who decline a lon
   const f = foundingNeeds(NUMBERS);
   assert.ok(f.overlap < f.start, `${f.overlap} is more than ${f.start}`);
   assert.ok(f.overlap > 100000, "the fifth draft's 100,000 was too few either way");
+});
+
+test("9.11: no country fills more than a fifth of the founding assembly, and a minimum in each country wouldn't be enough", () => {
+  const f = foundingAssembly(NUMBERS);
+  assert.deepEqual([f.seats, f.cap, f.unlimited, f.countries], [450, 90, 450, 5]);
+  near(f.elsewhere, 12000, 1);
+  // With at least 10,000 members in each of ten countries, one could still have 110,000 of 200,000.
+  near(atLeast(226, 450, 0.55), 0.981, 0.002);
 });
 
 /** One petition with 65% support, played out. */

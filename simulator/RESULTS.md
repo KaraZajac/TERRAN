@@ -115,6 +115,8 @@ In the sixth draft, half of all proposals that become law do so within 1.5 years
 
 At full size they need 30,060 seats. If 3% of those asked volunteer and 35% accept a duty, about 210,000 terrans must be asked, or 135,000 if those who turn down a long post may be asked for a few days' duty instead. The founding waits for 200,000 (9.11). The fifth draft's 100,000 was too few either way.
 
+Nearly all the first members could live in one country. With no limit on seats, they could fill 450 of the founding assembly's 450. 9.11 lets no country fill more than 90, so the founding takes at least five countries, and about 12,000 members outside the largest.
+
 ## What it assumes
 
 Where the Charter is silent, the simulator fills in:
