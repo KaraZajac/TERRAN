@@ -26,6 +26,10 @@ Kara adopted [proposals/seventh-draft.md](proposals/seventh-draft.md), which clo
 
 - **Four new safeguards:** the size of the larger review, the time before an empty seat on the Court is filled by lot, the time to challenge the choice of a judge or a count for stage three, and the time an assembly has to approve a rule it called in.
 
+**Plainer wording**
+
+- Nineteen long clauses in Articles 3 to 7 and 9 now open with their main rule and list the rest as labelled steps. They are meant to require exactly what they did before. An independent reader compared the versions rule by rule, and the ten places where an early rewrite had shifted the meaning were corrected.
+
 **Still open**
 
 - **Three counts from one source.** The offices that count who has joined may all draw on the same identity register (4.3, 9.3).
