@@ -89,6 +89,7 @@ export const CAPTURED = [
   { name: "The assembly", move: "rejects it", act: { assembly: "rejects" } },
   { name: "The assembly", move: "rewrites it so that it fails", act: { assembly: "rewrites" } },
   { name: "The assembly", move: "hides a flaw in it, then never mends it", act: { assembly: "flaws" } },
+  { name: "The assembly", move: "passes it, then approves none of its rules", act: { assembly: "starves" } },
   { name: "The Planetary Court", move: "never answers", act: { court: "stalls" } },
   { name: "The Planetary Court", move: "rules against it every time, for new reasons", act: { court: "blocks" } },
   { name: "The Planetary Court", move: "strikes it down once it is law", act: { court: "strikes" } },
@@ -158,7 +159,7 @@ export function randomAct(w, hostility, i) {
   const support = Math.min(0.85, Math.max(0.3, 0.56 + 0.09 * w.normal())), bad = () => w.chance(hostility), one = (...list) => list[Math.floor(list.length * w.rand())];
   return {
     title: `Proposal ${i + 1}`, support, route: ["petition", "stewards", "guardians", "community"][Math.floor(4 * w.rand())],
-    agenda: bad() && w.chance(0.3) ? "stalls" : "assigns", assembly: bad() ? one("stalls", "rejects", "rewrites", "flaws") : w.chance(0.08) ? "rejects" : "drafts",
+    agenda: bad() && w.chance(0.3) ? "stalls" : "assigns", assembly: bad() ? one("stalls", "rejects", "rewrites", "flaws", "starves") : w.chance(0.08) ? "rejects" : "drafts",
     signatures: w.chance(0.1) ? 0.012 : 0.0003,
     court: bad() && w.chance(0.4) ? one("stalls", "blocks", "strikes", "annuls") : "clear", breaksCharter: w.chance(0.06), insists: bad(),
     audit: bad() && w.chance(0.2) ? "stalls" : "done", count: bad() && w.chance(0.2) ? "stalls" : "done",

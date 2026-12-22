@@ -7,7 +7,7 @@ import { World, YEAR, MONTH, REGIONS, reaches, emergencyShare, emergency, makeLa
 import { atLeast, captured, emergencyRule, panelOdds, movementSeats, foundingAssembly, foundingNeeds, reviewOdds } from "../experiments.js";
 import { play } from "../scenarios.js";
 
-const world = (draft = 6, seed = 1, more = {}) => new World(NUMBERS, { draft, seed, ...more });
+const world = (draft = 7, seed = 1, more = {}) => new World(NUMBERS, { draft, seed, ...more });
 const near = (a, b, by) => assert.ok(Math.abs(a - b) <= by, `${a} is not within ${by} of ${b}`);
 
 test("every number the engine reads is set in the Schedules", () => {
@@ -163,7 +163,7 @@ test("9.11: no country fills more than a fifth of the founding assembly, and a m
 
 /** One petition with 65% support, played out. */
 const petition = (spec, options = {}) => {
-  const w = world(options.draft ?? 6, options.seed ?? 3, options.more);
+  const w = world(options.draft ?? 7, options.seed ?? 3, options.more);
   w.spawn(makeLaw(w, { title: "A popular law", route: "petition", support: 0.65, ...spec }));
   w.run();
   return { act: w.acts[0], w, text: w.log.map((e) => `${e.clause} ${e.who} ${e.what}`).join("\n") };
@@ -263,15 +263,45 @@ test("3.3: the deadline covers an act sent back to its assembly, which could oth
   assert.match(text, /3\.10 The petition goes on as it was signed/);
 });
 
-test("no legal move by one body stops a law that 65% of terrans want, and the fifth draft allowed seven", () => {
+test("no legal move by one body stops a law that 65% of terrans want, and the sixth draft allowed one", () => {
   const fatal = (draft) => captured(NUMBERS, { draft, runs: 60 }).filter((r) => r.passes === 0).map((r) => r.move);
-  assert.deepEqual(fatal(6), []);
-  assert.deepEqual(fatal(5), ["rejects it", "rewrites it so that it fails", "hides a flaw in it, then never mends it", "rules against it every time, for new reasons", "strikes it down once it is law", "undoes every public vote on it", "never finishes"]);
+  assert.deepEqual(fatal(7), []);
+  assert.deepEqual(fatal(6), ["passes it, then approves none of its rules"]);
+  assert.deepEqual(fatal(5), ["rejects it", "rewrites it so that it fails", "hides a flaw in it, then never mends it", "passes it, then approves none of its rules", "rules against it every time, for new reasons", "strikes it down once it is law", "undoes every public vote on it", "never finishes"]);
 });
 
-test("the sixth draft changes nothing about emergencies", () => {
+test("the sixth and seventh drafts change nothing about emergencies", () => {
   const rule = (draft) => JSON.stringify(emergencyRule(NUMBERS, { draft, runs: 2, newEventEachTime: true }));
   assert.equal(rule(6), rule(5));
+  assert.equal(rule(7), rule(5));
+});
+
+test("5.3: a rule an assembly won't approve goes to a panel, and used to die", () => {
+  assert.equal(petition({ assembly: "starves" }, { draft: 6 }).act.status, "starved");
+  const { act, text } = petition({ assembly: "starves" });
+  assert.equal(act.status, "in force");
+  assert.match(text, /5\.3 A fresh panel of 200 decides after 90 days/);
+});
+
+test("7.12: an overturned Court may ask other judges about the same act only once in two years", () => {
+  for (let seed = 1; seed <= 25; seed++) {
+    const asks = petition({ court: "blocks" }, { seed }).w.log.filter((e) => /for a new reason/.test(e.what)).map((e) => e.day);
+    for (let k = 1; k < asks.length; k++) assert.ok(asks[k] - asks[k - 1] >= 2 * YEAR);
+  }
+});
+
+test("7.2, 7.13: in the seventh draft the Court never undoes a choice or removes a judge alone, and in the sixth it did", () => {
+  const breaches = (draft) => { let n = 0; for (let seed = 1; seed <= 20; seed++) n += play(NUMBERS, "bench", { start: 12, grip: 0.1, hostile: 0.3 }, { draft, seed }).world.breaches.length; return n; };
+  assert.equal(breaches(7), 0);
+  assert.ok(breaches(6) > 20);
+});
+
+test("9.3: one office can't hide a stage or fake one, and used to do both", () => {
+  const two = (office, draft) => play(NUMBERS, "stages", { peak: 0.93, leavers: 0, office }, { draft }).world.stageTwo;
+  assert.equal(two("silent", 6), null);
+  assert.ok(two("early", 6) < two("honest", 6));
+  assert.equal(two("silent", 7), two("honest", 7));
+  assert.equal(two("early", 7), two("honest", 7));
 });
 
 test("the same seed plays the same history", () => {

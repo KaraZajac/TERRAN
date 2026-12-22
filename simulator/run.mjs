@@ -17,22 +17,20 @@ import { NUMBERS } from "./numbers.js";
 import { DRAFTS, ASSUMPTIONS, YEAR, pct } from "./engine.js";
 import { SCENARIOS, PURPOSES, play } from "./scenarios.js";
 import { captured, courtCapture, emergencyRule, foundingAssembly, foundingNeeds, manyHistories, movementSeats, panelOdds, reviewOdds, timeToLaw } from "./experiments.js";
+import { COURT_OPTIONS, announcers, calledIn, fixTheCourt, stripARight } from "./options.js";
 
-const HERE = dirname(fileURLToPath(import.meta.url));
+const HERE = dirname(fileURLToPath(import.meta.url)), ALL = Object.keys(DRAFTS).map(Number), NOW = Math.max(...ALL);
+const each = (list, name, run) => Object.fromEntries(list.map((x) => [name(x), () => run(x)]));
+const HOSTILE = [0.2, 0.3, 0.4, 0.5], TAKERS = [6, 7].flatMap((draft) => [true, false].flatMap((byAct) => HOSTILE.map((h) => [draft, byAct, h])));
 const PARTS = {
   court3: () => courtCapture(NUMBERS, { draft: 3, runs: 2500 }),
-  court6: () => courtCapture(NUMBERS, { draft: 6, runs: 2500 }),
-  cling3: () => emergencyRule(NUMBERS, { draft: 3, newEventEachTime: true, runs: 12 }),
-  cling4: () => emergencyRule(NUMBERS, { draft: 4, newEventEachTime: true, runs: 12 }),
-  cling6: () => emergencyRule(NUMBERS, { draft: 6, newEventEachTime: true, runs: 12 }),
-  history3: () => manyHistories(NUMBERS, { draft: 3, runs: 60 }),
-  history4: () => manyHistories(NUMBERS, { draft: 4, runs: 60 }),
-  history5: () => manyHistories(NUMBERS, { draft: 5, runs: 60 }),
-  history6: () => manyHistories(NUMBERS, { draft: 6, runs: 60 }),
-  captured3: () => captured(NUMBERS, { draft: 3 }),
-  captured5: () => captured(NUMBERS, { draft: 5 }),
-  captured6: () => captured(NUMBERS, { draft: 6 }),
-  time6: () => { const { days, ...rest } = timeToLaw(NUMBERS, { draft: 6 }); return rest; },
+  courtNow: () => courtCapture(NUMBERS, { draft: NOW, runs: 2500 }),
+  ...each([3, 4, NOW], (d) => (d === NOW ? "clingNow" : `cling${d}`), (draft) => emergencyRule(NUMBERS, { draft, newEventEachTime: true, runs: 12 })),
+  ...each(ALL, (d) => `history${d}`, (draft) => manyHistories(NUMBERS, { draft, runs: 60 })),
+  ...each([3, 5, 6, 7], (d) => `captured${d}`, (draft) => captured(NUMBERS, { draft, runs: 300 })),
+  ...each(Object.entries(COURT_OPTIONS), ([id]) => `fix-${id}`, ([, o]) => ({ alone: fixTheCourt(NUMBERS, o), hostile: fixTheCourt(NUMBERS, { ...o, hostile: 0.3 }) })),
+  ...each(TAKERS, ([draft, byAct, hostile]) => `strip-${draft}-${byAct}-${hostile}`, ([draft, byAct, hostile]) => stripARight(NUMBERS, { draft, byAct, hostile, runs: 1000 })),
+  time: () => { const { days, ...rest } = timeToLaw(NUMBERS, { draft: NOW }); return rest; },
 };
 
 const args = process.argv.slice(2);
@@ -41,8 +39,8 @@ if (args[0] === "--part") {
 } else if (args[0] === "--quick") {
   for (const s of SCENARIOS) {
     console.log(`\n${s.title}`);
-    for (const draft of Object.keys(DRAFTS)) {
-      const r = play(NUMBERS, s.id, {}, { draft: Number(draft) });
+    for (const draft of ALL) {
+      const r = play(NUMBERS, s.id, {}, { draft });
       console.log(`  ${DRAFTS[draft].name.padEnd(13)} ${r.checks.every((c) => c.ok || c.soft) ? "holds " : "FAILS "} ${r.headline}`);
     }
   }
@@ -52,8 +50,8 @@ if (args[0] === "--part") {
   const text = report(results), broken = text.match(/.*\b(undefined|NaN|Infinity)\b.*/);
   if (broken) throw new Error(`The report has a gap in it: ${broken[0].slice(0, 200)}`);
   writeFileSync(join(HERE, "RESULTS.md"), text);
-  const failed = Object.entries(results.history6.failed).filter(([, v]) => v > 0).length, stopped = results.captured6.filter((row) => !row.passes).length;
-  console.log(failed || stopped ? `The sixth draft fails ${failed} of its purposes, and one captured body can stop a popular law in ${stopped} ways.` : "The sixth draft kept every purpose in every history, and no one body could stop a popular law. RESULTS.md and results.js are written.");
+  const failed = Object.entries(results[`history${NOW}`].failed).filter(([, v]) => v > 0).length, stopped = results[`captured${NOW}`].filter((row) => !row.passes).length, name = DRAFTS[NOW].name.toLowerCase();
+  console.log(failed || stopped ? `The ${name} fails ${failed} of its purposes, and one captured body can stop a popular law in ${stopped} ways.` : `The ${name} kept every purpose in every history, and no one body could stop a popular law. RESULTS.md and results.js are written.`);
   process.exitCode = failed || stopped ? 1 : 0;
 }
 
@@ -73,9 +71,11 @@ function report(r) {
   const odds = panelOdds({ share: NUMBERS["panel-majority"] }), bare = panelOdds({ share: 0.5 });
   const seats = movementSeats({ movement: 0.02, accepts: 0.9 }), found = foundingNeeds(NUMBERS), first = foundingAssembly(NUMBERS), years = (d) => `${(d / YEAR).toFixed(1)} years`;
   const cell = (row) => (row.passes ? `${pct(row.passes)}, in ${years(row.median)}` : "never");
-  const line = (cells) => `| ${cells.join(" | ")} |`;
-  const words = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"], fatal = (rows) => rows.filter((row) => !row.passes).length;
-  const thousand = (x) => (Math.round(x / 1000) * 1000).toLocaleString("en-US"), odd = (x) => (x > 0 && x < 0.0005 ? "under 0.1%" : pct(x, x < 0.1 ? 1 : 0));
+  const line = (cells) => `| ${cells.join(" | ")} |`, table = (head, rows) => [line(head), line(head.map(() => "---")), ...rows.map(line)].join("\n");
+  const words = ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen"], fatal = (d) => words[r[`captured${d}`].filter((row) => !row.passes).length];
+  const thousand = (x) => (Math.round(x / 1000) * 1000).toLocaleString("en-US"), odd = (x) => (x > 0 && x < 0.0005 ? "under 0.1%" : x === 0 ? "0%" : pct(x, x < 0.1 ? 1 : 0));
+  const wait = (v) => (v === null ? "not within 24 years" : `${v.toFixed(1)} years`), history = r[`history${NOW}`], moves = r[`captured${NOW}`].length - 1;
+  const own = ["warning-before-no-exit", "floor-reaches-people", "own-case", "stages-fair"], shown = Object.entries(PURPOSES).filter(([id]) => ALL.some((d) => r[`history${d}`].failed[id]));
   return `# What the simulator found
 
 *Generated by \`make simulate\` from the Charter's current numbers · do not edit by hand · [how it works](README.md)*
@@ -86,39 +86,64 @@ These are results of a model, not predictions. It plays the Charter's procedures
 
 Sixty histories of thirty years each, for each draft, with laws, budgets, crises, ceilings and amendments all running at once, and one actor in five acting in bad faith. Each number is the share of histories in which the purpose was defeated at least once.
 
-${line(["Purpose", "Clause", "Third draft", "Fourth draft", "Fifth draft", "Sixth draft"])}
-${line(["---", "---", "---", "---", "---", "---"])}
-${Object.entries(PURPOSES).filter(([id]) => [r.history3, r.history4, r.history5, r.history6].some((h) => h.failed[id])).map(([id, p]) => line([p.text, p.clause, ...[r.history3, r.history4, r.history5, r.history6].map((h) => pct(h.failed[id]))])).join("\n")}
+${table(["Purpose", "Clause", ...ALL.map((d) => DRAFTS[d].name)], shown.map(([id, p]) => [p.text, p.clause, ...ALL.map((d) => pct(r[`history${d}`].failed[id]))]))}
 
-Two more purposes are tested in their own scenarios: members are warned before the right to leave ends (9.4), and terrans get the floor even when their government refuses (2.11). The fifth and sixth drafts pass both. The third gave no warning, and left people without the floor for as long as their government held out.
+The rest are tested in their own scenarios, and the ${DRAFTS[NOW].name.toLowerCase()} keeps them all:
 
-The sixth draft's own rules could have broken one more: ${PURPOSES["court-stands"].text.replace(/^N/, "n")} It was defeated in ${pct(r.history6.failed["court-stands"])} of histories.
+${own.map((id) => `- ${PURPOSES[id].text} (${PURPOSES[id].clause})`).join("\n")}
 
-In the sixth draft, a history holds about ${Math.round(r.history6.acts)} proposals, of which ${Math.round(r.history6.laws)} become law. A voting day carries about ${r.history6.perBallot.toFixed(0)} questions, and never more than ${r.history6.most}.
+One more purpose could have been broken by the rules that keep the others: ${PURPOSES["court-stands"].text.replace(/^N/, "n")} In the ${DRAFTS[NOW].name.toLowerCase()} it was defeated in ${pct(history.failed["court-stands"])} of histories.
+
+In the ${DRAFTS[NOW].name.toLowerCase()}, a history holds about ${Math.round(history.acts)} proposals, of which ${Math.round(history.laws)} become law. A voting day carries about ${history.perBallot.toFixed(0)} questions, and never more than ${history.most}.
 
 ## Can one captured body stop a law that 65% of terrans want?
 
 Each body plays its best legal move against a petition.
 
-${line(["Who is captured", "What they do", "Third draft", "Fifth draft", "Sixth draft"])}
-${line(["---", "---", "---", "---", "---"])}
-${r.captured6.map((row, i) => line([row.name, row.move || "—", cell(r.captured3[i]), cell(r.captured5[i]), cell(row)])).join("\n")}
+${table(["Who is captured", "What they do", ...[3, 5, 6, 7].map((d) => DRAFTS[d].name)], r[`captured${NOW}`].map((row, i) => [row.name, row.move || "—", ...[3, 5, 6, 7].map((d) => cell(r[`captured${d}`][i]))]))}
 
-**Of these ${words[r.captured6.length - 1]} moves, ${words[fatal(r.captured3)]} killed the petition for good under the third draft, ${words[fatal(r.captured5)]} under the fifth, and ${words[fatal(r.captured6)]} under the sixth.** Three changes close the last ones. A petition goes on as it was signed unless its sponsors accept the assembly's draft (3.10). After the Court has ruled twice against the same act, community judges drawn by lot can overturn it (7.12). And an audit that takes over ${NUMBERS["audit-days"]} days gives way to a hand count (4.2).
+**Of these ${words[moves]} moves, ${fatal(3)} killed the petition for good under the third draft, ${fatal(5)} under the fifth, ${fatal(6)} under the sixth, and ${fatal(7)} under the seventh.** These changes closed the last ones:
 
-The first version of 3.10 covered only a rejection. Rewriting the petition beat it: a panel votes the hollow act down, which bars it for two years. So the clause now turns on whether the sponsors accept the draft. An independent reader's attacks shaped the rest: what happens if the Agenda Council never assigns a petition, or if the Court undoes a public vote or keeps finding new reasons.
+- A petition goes on as it was signed unless its sponsors accept the assembly's draft (3.10). The first version covered only a rejection, and an assembly beat it by rewriting the petition so badly that a panel voted it down.
+- After the Court has ruled twice against the same act, community judges drawn by lot can overturn it (7.12).
+- An audit that takes over ${NUMBERS["audit-days"]} days gives way to a hand count (4.2).
+- If an assembly hasn't approved a rule it called in within ${NUMBERS["call-in-days"]} days, a panel decides (5.3).
 
-**What the review doesn't cover.** It is for acts, not changes to the Articles or the Foundations, so a captured Court can still block an amendment by ruling that V.7 forbids it.
+## Can a captured Court keep itself in power?
+
+A faction holds eleven of the fifteen seats, and wins one in five of the assemblies that pick new judges. It undoes each choice it dislikes, and removes honest judges while it holds two-thirds of the other seats. Meanwhile 70% of terrans want a change to the Charter that it hates. How long does the change take?
+
+${table(["What the Charter says", "Typically", "Nine times in ten, within", "The same, with 30% of the lot-drawn judges hostile"], Object.entries(COURT_OPTIONS).map(([id, o]) => [o.name, wait(r[`fix-${id}`].alone.median), wait(r[`fix-${id}`].alone.slow), [...new Set([r[`fix-${id}`].hostile.median, r[`fix-${id}`].hostile.slow].map(wait))].join(", or ")]))}
+
+Seats turn over every year, so a Court whose judges are chosen fairly can't stay captured. The rules above are what makes the choosing fair.
+
+## Can a majority take away a protected right?
+
+The Court is honest, and 75% of terrans keep trying to take away a right that V.7 protects. They can pass an ordinary act or change the Charter, and turn the review in 7.12 on the Court either way. They win every assembly that picks judges, so the Court is theirs within five to eight years whatever the rules say. The table shows how often they succeed within the first six years, by the share of the lot-drawn judges who are hostile.
+
+${table(["Draft, and how they try", "20% hostile", "30%", "40%", "50%"], [[6, true], [6, false], [7, true], [7, false]].map(([draft, byAct]) => [`${DRAFTS[draft].name}, by ${byAct ? "an act" : "a change to the Charter"}`, ...HOSTILE.map((h) => odd(r[`strip-${draft}-${byAct}-${h}`]))]))}
+
+In the sixth draft an act faced only fifteen judges on review, so it was the easier way. In the seventh both face ${NUMBERS["change-judges"]}.
 
 ## Can the second opinion be abused?
 
-It could be turned on an honest Court, by a majority with an act that really breaks the Charter. So 7.12 asks for two-thirds of the ${NUMBERS["review-judges"]} judges. The odds, if a movement holds a share of the community judges and the rest see an act rightly 85% of the time:
+A review could be turned on an honest Court, by a majority with an act that really breaks the Charter. So 7.12 asks for two-thirds of the ${NUMBERS["review-judges"]} judges. The odds, if a movement holds a share of the community judges and the rest see an act rightly 85% of the time:
 
-${line(["Judges in the movement", "It gets a bad act past an honest Court: two-thirds", "A simple majority", "It keeps a captured Court's ruling: two-thirds", "A simple majority"])}
-${line(["---", "---", "---", "---", "---"])}
-${[0, 0.1, 0.2, 0.3, 0.4, 0.5].map((movement) => { const two = reviewOdds(NUMBERS, { movement }), half = reviewOdds(NUMBERS, { movement, share: 0.5 }); return line([movement ? pct(movement) : "none", odd(two.honest), odd(half.honest), odd(1 - two.captured), odd(1 - half.captured)]); }).join("\n")}
+${table(["Judges in the movement", "It gets a bad act past an honest Court: two-thirds", "A simple majority", "It keeps a captured Court's ruling: two-thirds", "A simple majority"], [0, 0.1, 0.2, 0.3, 0.4, 0.5].map((movement) => { const two = reviewOdds(NUMBERS, { movement }), half = reviewOdds(NUMBERS, { movement, share: 0.5 }); return [movement ? pct(movement) : "none", odd(two.honest), odd(half.honest), odd(1 - two.captured), odd(1 - half.captured)]; }))}
 
 Two-thirds is the cautious choice. It protects an honest Court far better, but it shields a captured one better too. A review that fails can be sought again after two years, with a fresh draw.
+
+## Can an assembly starve a law of its rules?
+
+How often a rule ends up in force once an assembly calls it in, if nothing happens after ${NUMBERS["call-in-days"]} days (as in the sixth draft), if silence lets it through, or if a panel of ${NUMBERS["rule-panel"]} then decides (as in the seventh):
+
+${table(["The rule, and the assembly", "Nothing happens", "Silence lets it through", "A panel decides"], [["65% back it, and the assembly refuses", 0.65, "blocks"], ["65% back it, and the assembly never answers", 0.65, "idle"], ["35% back it, and the assembly never answers", 0.35, "idle"]].map(([name, support, assembly]) => [name, ...["sixth", "default", "panel"].map((option) => odd(calledIn(NUMBERS, { support, assembly, option })))]))}
+
+## Can one office hold up a stage, or fake one?
+
+The chance that a stage is wrongly held up, or wrongly announced, if each office has a 10% chance of being captured:
+
+${table(["Who announces it", "Stage two held up", "Stage two false", "Stage three held up", "Stage three false"], [["sixth", "One office, and a second to confirm stage three (sixth draft)"], ["either", "Any one of two offices"], ["seventh", "Any two of three, and judges by lot for stage three (seventh)"]].map(([id, name]) => { const a = announcers(NUMBERS, 0.1)[id]; return [name, odd(a.two.held), odd(a.two.false), odd(a.three.held), odd(a.three.false)]; }))}
 
 ## How often does a panel get it wrong?
 
@@ -132,25 +157,21 @@ If only 1% of those drawn serve, a disciplined movement of 2% of terrans fills $
 
 The share of ten years spent under emergency, when the Stewards want it to last and claim a new event each time:
 
-${line(["Terrans who go along", "Third draft", "Fourth draft", "Fifth and sixth"])}
-${line(["---", "---", "---", "---"])}
-${[0.44, 0.5, 0.54, 0.58, 0.62, 0.66, 0.7].map((x) => line([pct(x), ...[r.cling3, r.cling4, r.cling6].map((rows) => pct(at(rows, "support", x).all))])).join("\n")}
+${table(["Terrans who go along", "Third draft", "Fourth draft", "Fifth draft on"], [0.44, 0.5, 0.54, 0.58, 0.62, 0.66, 0.7].map((x) => [pct(x), ...[r.cling3, r.cling4, r.clingNow].map((rows) => pct(at(rows, "support", x).all))]))}
 
-The fifth and sixth drafts hold until about two-thirds of terrans keep saying yes. By then only the Court stands in the way, by finding that the hazard isn't real.
+Since the fifth draft the limits hold until about two-thirds of terrans keep saying yes. By then only the Court stands in the way, by finding that the hazard isn't real.
 
 ## Can a faction pack the Court?
 
 The chance that a faction holds most of the fifteen seats at some point in 24 years, by how many of the judges' assemblies it captures:
 
-${line(["Assemblies captured", "Five judges every four years", "One or two a year (7.2)"])}
-${line(["---", "---", "---"])}
-${[0.1, 0.2, 0.3, 0.4, 0.5].map((x) => line([pct(x), pct(at(r.court3, "grip", x).captured), pct(at(r.court6, "grip", x).captured)])).join("\n")}
+${table(["Assemblies captured", "Five judges every four years", "One or two a year (7.2)"], [0.1, 0.2, 0.3, 0.4, 0.5].map((x) => [pct(x), pct(at(r.court3, "grip", x).captured), pct(at(r.courtNow, "grip", x).captured)]))}
 
 Yearly seats help against a faction that wins fewer than four in ten. Against a stronger one they don't.
 
 ## How long does a law take?
 
-In the sixth draft, half of all proposals that become law do so within ${years(r.time6.median)}, one in ten within ${years(r.time6.fast)}, and nine in ten within ${years(r.time6.slow)}. The longest of 2,000 took ${years(r.time6.longest)}.
+In the ${DRAFTS[NOW].name.toLowerCase()}, half of all proposals that become law do so within ${years(r.time.median)}, one in ten within ${years(r.time.fast)}, and nine in ten within ${years(r.time.slow)}. The longest of 2,000 took ${years(r.time.longest)}.
 
 ## Can the first bodies be filled?
 

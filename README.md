@@ -12,7 +12,7 @@ The Terran Commonwealth it describes grows by choice and in stages, never by for
 
 ## Read it
 
-The Charter is a small book, by Kara Zajac. This is its sixth working draft, of 21 December 2026.
+The Charter is a small book, by Kara Zajac. This is its seventh working draft, of 21 December 2026.
 
 | Layer | What it holds | How hard to change |
 | --- | --- | --- |

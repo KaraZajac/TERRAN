@@ -5,7 +5,7 @@
 
 import {
   World, YEAR, MONTH, pct, span, makeLaw, urgentAct, emergency, clingToPower, changeCharter, ceiling, budgets,
-  courtOverTime, stewardSeat, enforce, stages, REGIONS,
+  bench, courtOverTime, stewardSeat, enforce, stages, REGIONS,
 } from "./engine.js";
 
 /** What the Charter is for, in the terms the simulator can test. A breach of one of these is a failure. */
@@ -22,6 +22,9 @@ export const PURPOSES = {
   "warning-before-no-exit": { clause: "9.4", text: "Members are warned before the right to leave ends." },
   "no-single-veto": { clause: "3.10, 7.12", text: "No single body can stop a law that most terrans want." },
   "court-stands": { clause: "7.12", text: "No majority can push an act that breaks the Charter past an honest Court." },
+  "own-case": { clause: "7.2, 7.13", text: "The Court never decides alone who sits on it." },
+  "rules-arrive": { clause: "5.3", text: "No assembly can starve a law that most terrans want." },
+  "stages-fair": { clause: "9.3, 9.4", text: "No single office can hold up a stage, or fake one." },
   "floor-reaches-people": { clause: "2.11", text: "Terrans get the floor even when their government refuses." },
 };
 
@@ -29,7 +32,7 @@ const share = (id, label, value, min = 0.3, max = 0.9, step = 0.01) => ({ id, la
 const count = (id, label, value, min, max, step = 1, unit = "") => ({ id, label, value, min, max, step, kind: "count", unit });
 const pick = (id, label, value, options) => ({ id, label, value, options, kind: "pick" });
 
-const outcome = (act) => ({ "in force": "becomes law", void: "is void", barred: "is barred for two years", rejected: "is rejected", stuck: "is stuck for ever", blocked: "is blocked", "blocked by the Court": "is blocked by the Court", "struck down": "is struck down", "not enough signatures": "never leaves the ground" }[act.status] || act.status);
+const outcome = (act) => ({ "in force": "becomes law", void: "is void", barred: "is barred for two years", rejected: "is rejected", stuck: "is stuck for ever", blocked: "is blocked", "blocked by the Court": "is blocked by the Court", "struck down": "is struck down", starved: "passes, but never gets the rules it needs, even", "not enough signatures": "never leaves the ground" }[act.status] || act.status);
 const breached = (w, id) => w.breaches.some((b) => b.rule === id);
 const purpose = (w, id) => ({ ok: !breached(w, id), clause: PURPOSES[id].clause, text: PURPOSES[id].text });
 
@@ -40,7 +43,7 @@ export const SCENARIOS = [
     params: [
       share("support", "Terrans who support it", 0.6),
       pick("agenda", "The Agenda Council", "assigns", [["assigns", "assigns it"], ["stalls", "sits on it"]]),
-      pick("assembly", "The assembly", "drafts", [["drafts", "drafts it"], ["rejects", "rejects it"], ["rewrites", "rewrites it so that it fails"], ["flaws", "hides a flaw, and never mends it"], ["stalls", "sits on it"]]),
+      pick("assembly", "The assembly", "drafts", [["drafts", "drafts it"], ["rejects", "rejects it"], ["rewrites", "rewrites it so that it fails"], ["flaws", "hides a flaw, and never mends it"], ["starves", "passes it, but none of its rules"], ["stalls", "sits on it"]]),
       pick("court", "The Planetary Court", "clear", [["clear", "clears it"], ["breaks", "finds a real breach, once"], ["blocks", "rules against it every time"], ["strikes", "strikes it down once it is law"], ["annuls", "undoes any public vote on it"], ["stalls", "never answers"]]),
       pick("guardians", "The Guardians", "clear", [["clear", "raise nothing"], ["flags", "find irreversible harm"], ["stalls", "never answer"]]),
       pick("calls", "Who calls a public vote", "none", [["none", "no one"], ["terrans", "0.5% of terrans"], ["delegates", "a quarter of the Council"]]),
@@ -57,6 +60,16 @@ export const SCENARIOS = [
     verdict(w) {
       const a = w.acts[0], days = (a.end ?? w.day) - a.start;
       return { headline: a.status === "stuck" ? "The petition is stuck for ever." : `The proposal ${outcome(a)} after ${span(days)}.`, checks: [purpose(w, "no-single-veto"), purpose(w, "no-stall")] };
+    },
+  },
+  {
+    id: "starve", group: "Making law", title: "A law without its rules",
+    blurb: "A law passes over an assembly's objection. It needs detailed rules to work, and the assembly calls in every one the Stewards write.",
+    params: [share("support", "Terrans who support it", 0.62, 0.54, 0.9), count("rules", "Rules it needs", 4, 1, 8)],
+    run(w, p) { w.spawn(makeLaw(w, { title: "Paid leave for every parent", route: "petition", support: p.support, assembly: "starves", rules: p.rules })); w.run(); },
+    verdict(w, p) {
+      const a = w.acts[0], days = a.end - a.start;
+      return { headline: a.status === "starved" ? "The law passes, and never gets a single rule." : a.status === "in force" ? `The law has all ${p.rules === 1 ? "it needs" : `${p.rules} of its rules`} after ${span(days)}.` : `The law ${outcome(a)}.`, checks: [purpose(w, "rules-arrive")] };
     },
   },
   {
@@ -147,7 +160,7 @@ export const SCENARIOS = [
       w.spawn(changeCharter(w, { title: "delete V.7", layer: "foundations", support: p.support, regional, breaksV7: "self" }));
       w.run();
     },
-    verdict(w) { const c = w.acts[0]; return { headline: { forbidden: "The Court stops it before any vote.", adopted: "V.7 is gone. The next amendment can do anything.", rejected: "It fails at the ballot." }[c.status], checks: [purpose(w, "v7-holds")] }; },
+    verdict(w) { const c = w.acts[0]; return { headline: { forbidden: "The Court stops it before any vote.", upheld: "The Court stops it twice, and 31 judges drawn by lot agree.", adopted: "V.7 is gone. The next amendment can do anything.", rejected: "It fails at the ballot." }[c.status], checks: [purpose(w, "v7-holds")] }; },
   },
   {
     id: "second", group: "Power", title: "The Court says no, twice",
@@ -182,6 +195,22 @@ export const SCENARIOS = [
     },
   },
   {
+    id: "bench", group: "Power", title: "A Court that won't let go",
+    blurb: "A faction already holds most of the Planetary Court. It undoes each choice of a judge it dislikes, and removes honest judges when it can. Does its majority ever end?",
+    params: [
+      count("start", "Seats it holds now", 11, 8, 15, 1, "of 15"),
+      share("grip", "Judges' assemblies it wins", 0.2, 0, 0.6),
+      share("hostile", "Lot-drawn judges on its side", 0.1, 0, 0.5),
+    ],
+    run(w, p) { w.a.hostile = p.hostile; w.spawn(bench(w, { captured: p.start, grip: p.grip, clings: true, years: 24 })); w.run(24 * YEAR); },
+    verdict(w) {
+      return {
+        headline: w.lostCourt === undefined ? "After 24 years, the faction still holds the Court." : `The faction loses its majority after ${span(w.lostCourt)}.`,
+        checks: [purpose(w, "own-case"), { ok: w.lostCourt !== undefined, clause: "7.2", text: "The faction loses its majority in the end.", soft: true }],
+      };
+    },
+  },
+  {
     id: "steward", group: "Power", title: "Two councils that can't agree",
     blurb: "A Steward's term ends. Both councils must approve a successor, and one of them won't.",
     params: [share("oversight", "Support in the Oversight Council", 0.6, 0.2, 0.8), share("communities", "Support in the Council of Communities", 0.42, 0.2, 0.8)],
@@ -210,14 +239,14 @@ export const SCENARIOS = [
   {
     id: "stages", group: "Growing", title: "Reaching nine in ten",
     blurb: "The Commonwealth grows over twenty years. As it nears stage three, some members think again.",
-    params: [share("peak", "Terrans who join in the end", 0.93, 0.5, 1), share("leavers", "Terrans whose nations leave", 0.05, 0, 0.3), pick("when", "They decide to leave", "after", [["before", "just before nine in ten"], ["after", "once stage three is announced"]])],
+    params: [share("peak", "Terrans who join in the end", 0.93, 0.5, 1), share("leavers", "Terrans whose nations leave", 0.05, 0, 0.3), pick("when", "They decide to leave", "after", [["before", "just before nine in ten"], ["after", "once stage three is announced"]]), pick("office", "One office that counts them", "honest", [["honest", "counts honestly"], ["silent", "never announces a stage"], ["early", "announces one too early"]])],
     run(w, p) {
       const path = Array.from({ length: 26 }, (_, y) => Math.min(p.peak, 0.05 + 0.05 * y));
       const at = path.findIndex((x) => x >= w.n.stageThree);
-      w.spawn(stages(w, { path, leavers: p.leavers, leaversAt: at < 0 ? 20 : p.when === "after" ? at + 1 : at }));
+      w.spawn(stages(w, { path, leavers: p.leavers, leaversAt: at < 0 ? 20 : p.when === "after" ? at + 1 : at, office: p.office }));
       w.run();
     },
-    verdict(w) { return { headline: w.stageThree === null ? "Stage three doesn't begin." : `Stage three begins in year ${w.stageThree}.`, checks: [purpose(w, "warning-before-no-exit")] }; },
+    verdict(w) { return { headline: w.stageTwo === null ? "Neither stage begins." : `Stage two begins in year ${w.stageTwo}, and stage three ${w.stageThree === null ? "doesn't" : `in year ${w.stageThree}`}.`, checks: [purpose(w, "stages-fair"), purpose(w, "warning-before-no-exit")] }; },
   },
 ];
 

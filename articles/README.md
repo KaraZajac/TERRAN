@@ -1,6 +1,6 @@
 # The Articles of Terra
 
-*The second layer of [The Terran Charter](../CHARTER.md) · sixth working draft, 21 December 2026*
+*The second layer of [The Terran Charter](../CHARTER.md) · seventh working draft, 21 December 2026*
 
 The Articles set out how the Commonwealth's institutions work. The Foundations prevail over them, and they prevail over the Schedules, which hold the numbers they use (Part V.3).
 

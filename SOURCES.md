@@ -333,7 +333,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`un/1969_vienna-convention-law-of-treaties` · primary · treaty · verified 2026-10-10 by claude · cited in [living-charter](research/living-charter.md)</sub>
 - [**Why did the SC strike down the NJAC Act in 2015?**](https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/) — Advay Vora · Supreme Court Observer · 2025-04-04  
   In October 2015 the Supreme Court struck down the 99th Amendment (NJAC) 4:1, testing whether judicial primacy in appointments was preserved; the Law Minister sat on the commission.  
-  <sub>`vora/2025_why-sc-struck-down-njac` · secondary · web · verified 2026-10-10 by claude · cited in [living-charter](research/living-charter.md)</sub>
+  <sub>`vora/2025_why-sc-struck-down-njac` · secondary · web · verified 2026-10-10 by claude · cited in [articles](commentary/articles.md), [seventh-draft](proposals/seventh-draft.md), [living-charter](research/living-charter.md)</sub>
 
 ## Part III — The Floor and the Ceiling
 
@@ -5337,7 +5337,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`notes-from-poland/2026_krs-veto` · secondary · news · verified 2026-10-11 by claude · cited in [failure-modes](research/failure-modes.md)</sub>
 - [**Polish constitutional court endorses president's right not to swear in new judges**](https://notesfrompoland.com/2026/05/13/polish-constitutional-court-endorses-presidents-right-not-to-swear-in-new-judges/) — Notes from Poland · 2026-05-13  
   The Sejm elected six judges; Nawrocki invited only two to be sworn in; the tribunal rejected a European Court of Human Rights interim measure to accept the other four.  
-  <sub>`notes-from-poland/2026_tk-oath-ruling` · secondary · news · verified 2026-10-11 by claude · cited in [failure-modes](research/failure-modes.md)</sub>
+  <sub>`notes-from-poland/2026_tk-oath-ruling` · secondary · news · verified 2026-10-11 by claude · cited in [articles](commentary/articles.md), [seventh-draft](proposals/seventh-draft.md), [failure-modes](research/failure-modes.md)</sub>
 - [**Regjeringen åpner for generell bevæpning av politiet**](https://www.nrk.no/norge/regjeringen-apner-for-generell-bevaepning-av-politiet-1.17411233) — Isabel Müller Eidhamar, Olav Døvik · NRK · 2025-05-09  
   Government proposed general arming in May 2025 at police request; SV, Rødt, Venstre and MDG opposed.  
   <sub>`nrk/2025_general-arming-proposal` · secondary · news · verified 2026-10-10 by claude · cited in [accountability](research/accountability.md)</sub>
@@ -6270,7 +6270,7 @@ Every check names who made it and when. *Verified* means the cited claim was fou
   <sub>`venice-commission/2022_code-of-good-practice-referendums` · primary · report · verified 2026-10-10 by claude · cited in [deliberation](research/deliberation.md), [living-charter](research/living-charter.md)</sub>
 - [**Why did the SC strike down the NJAC Act in 2015?**](https://www.scobserver.in/journal/why-did-the-sc-strike-down-the-njac-act-in-2015/) — Advay Vora · Supreme Court Observer · 2025-04-04  
   In October 2015 the Supreme Court struck down the 99th Amendment (NJAC) 4:1, testing whether judicial primacy in appointments was preserved; the Law Minister sat on the commission.  
-  <sub>`vora/2025_why-sc-struck-down-njac` · secondary · web · verified 2026-10-10 by claude · cited in [living-charter](research/living-charter.md)</sub>
+  <sub>`vora/2025_why-sc-struck-down-njac` · secondary · web · verified 2026-10-10 by claude · cited in [articles](commentary/articles.md), [seventh-draft](proposals/seventh-draft.md), [living-charter](research/living-charter.md)</sub>
 - [**Effectiveness of sunset legislation and review clauses**](https://bertelsmann-stiftung.de/fileadmin/files/BSt/Presse/imported/downloads/xcms_bst_dms_16216_16217_2.pdf) — Kai Wegrich et al. · Bertelsmann Stiftung (study by RAND Europe) · 2005-10  
   A substantial lack of empirical evidence on termination and review clauses; only limited effects on regulatory burdens; a sunset clause 'will primarily activate the capacities of anti-termination coalitions to mobilize resistance'.; A substantial lack of empirical evidence on termination and review clauses; limited effects on regulatory burdens; sunsets primarily activate anti-termination coalitions; comprehensive sunset regimes only in US states.  
   <sub>`wegrich/2005_sunset-review-clauses` · secondary · report · verified 2026-10-14 by claude · cited in [agencies](research/agencies.md), [modern-governance](research/modern-governance.md)</sub>

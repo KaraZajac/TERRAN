@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Charter simulator</title>
-<meta name="claude:search" content="An interactive simulator of the Terran Charter, a draft planetary constitution. Pick a scenario, such as a petition, a pandemic or a power grab, set who supports it and who acts in bad faith, and watch it cross the Charter's bodies on a route map with the clause behind each step. Compare four drafts, then see charts of panel odds, captured courts and emergency rule. Also called a governance simulator or constitution sandbox.">
+<meta name="claude:search" content="An interactive simulator of the Terran Charter, a draft planetary constitution. Pick a scenario, such as a petition, a pandemic or a power grab, set who supports it and who acts in bad faith, and watch it cross the Charter's bodies on a route map with the clause behind each step. Compare five drafts, then see charts of panel odds, captured courts and emergency rule. Also called a governance simulator or constitution sandbox.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
 <style>
@@ -74,7 +74,7 @@ details{font-size:15px;margin-top:6px}summary{cursor:pointer;min-height:32px;fon
 .big ul{margin:0;padding-left:20px}.big li{margin-bottom:8px}
 #more{margin-top:14px}
 @media(max-width:860px){.charts,.big{grid-template-columns:minmax(0,1fr)}.play{display:flex;flex-direction:column;gap:20px;padding:18px 16px}.left,.right{display:contents}.map{order:1}.knobs{order:2}.steps{order:3;margin:0}}
-@media(max-width:600px){body{font-size:16px}fieldset span{padding:0 13px;font-size:15px}fieldset i{display:none}fieldset::before{content:"Draft";align-self:center;margin-right:14px;font-weight:600}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--soft)}.stack td:first-child{padding-inline-start:0;font-weight:800}.stack td:first-child::before{content:none}#log li{grid-template-columns:24px minmax(0,1fr)}#log time{grid-column:2;grid-row:1}#log .m{grid-row:1/3}#log li>span:last-child{grid-column:2}}
+@media(max-width:600px){body{font-size:16px}fieldset span{padding:0 13px;font-size:15px}fieldset i{display:none}fieldset{flex-wrap:wrap}fieldset::before{content:"Draft";flex:0 0 100%;margin-bottom:4px;font-weight:600}table{font-size:14.5px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:9.5em;white-space:normal}.stack td::before{content:attr(data-l);float:inline-start;width:9em;margin-inline-start:-9.5em;color:var(--soft)}.stack td:first-child{padding-inline-start:0;font-weight:800}.stack td:first-child::before{content:none}#log li{grid-template-columns:24px minmax(0,1fr)}#log time{grid-column:2;grid-row:1}#log .m{grid-row:1/3}#log li>span:last-child{grid-column:2}}
 @media(prefers-reduced-motion:no-preference){#path{transition:stroke-dashoffset 1.1s ease-out}}
 </style>
 </head>
@@ -115,9 +115,9 @@ details{font-size:15px;margin-top:6px}summary{cursor:pointer;min-height:32px;fon
 <section class="band land"><div class="in">
   <h2>Can one captured body stop a popular law?</h2>
   <p id="capturedtext"></p>
-  <div class="scroll"><table class="stack" id="captured"><thead><tr><th>Who is captured</th><th>Third draft</th><th>Fifth draft</th><th>Sixth draft</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="captured"><thead><tr><th>Who is captured</th><th>Third draft</th><th>Fifth draft</th><th>Sixth draft</th><th>Seventh draft</th></tr></thead><tbody></tbody></table></div>
   <div class="charts">
-    <div><h3>The price of a second opinion</h3><p>After two rulings against the same act, fifteen community judges drawn by lot can overturn the Court (7.12). That frees a law from a captured Court. But a movement could also use it to push an act that breaks the Charter past an honest one.</p><p>The more votes it takes to overturn the Court, the safer an honest Court is, and the harder a captured one is to beat. The Charter asks for ten of fifteen. Move the slider to see what another number would do.</p><p>The review is for acts, not changes to the Articles or the Foundations, so a captured Court can still block an amendment.</p></div>
+    <div><h3>The price of a second opinion</h3><p>After two rulings against the same act, fifteen community judges drawn by lot can overturn the Court (7.12). That frees a law from a captured Court. But a movement could also use it to push an act that breaks the Charter past an honest one.</p><p>The more votes it takes to overturn the Court, the safer an honest Court is, and the harder a captured one is to beat. The Charter asks for ten of fifteen. Move the slider to see what another number would do.</p><p>Changes to the Charter get the same review, but by 31 judges, because the Court's check there guards the rights no majority may take away.</p></div>
     <div class="chart"><label class="f" for="c5need" style="margin-top:0">Votes needed to overturn the Court <output id="c5out"></output></label><input id="c5need" type="range" min="8" max="13" step="1" value="10">
       <div class="keys" id="k5"></div><svg id="c5"></svg><details><summary>Show the numbers</summary><div class="scroll" id="t5"></div></details></div>
   </div>
@@ -126,7 +126,7 @@ details{font-size:15px;margin-top:6px}summary{cursor:pointer;min-height:32px;fon
 <section class="band"><div class="in">
   <h2>Thirty years at once</h2>
   <p>Laws, budgets, crises, ceilings and amendments all run together, and one actor in five acts in bad faith. The table shows how often each purpose of the Charter was defeated at least once in sixty such histories.</p>
-  <div class="scroll"><table class="stack" id="purposes"><thead><tr><th>What the Charter is for</th><th>Third draft</th><th>Fourth draft</th><th>Fifth draft</th><th>Sixth draft</th></tr></thead><tbody></tbody></table></div>
+  <div class="scroll"><table class="stack" id="purposes"><thead><tr><th>What the Charter is for</th><th>Third draft</th><th>Fourth draft</th><th>Fifth draft</th><th>Sixth draft</th><th>Seventh draft</th></tr></thead><tbody></tbody></table></div>
   <p style="margin:18px 0 0"><button id="histories" type="button">Play twenty new histories</button></p>
   <p id="histout" aria-live="polite" style="margin-top:12px"></p>
 </div></section>

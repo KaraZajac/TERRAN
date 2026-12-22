@@ -917,6 +917,16 @@ numbers:
       [uk-parliament/2026_petitions-help]. A call-in only sends a rule back to its
       assembly, so the bar is low.
 
+  - id: call-in-days
+    schedule: safeguards
+    name: Time for an assembly to approve a rule it called in
+    value: 90
+    show: 90 days
+    range: —
+    why: >-
+      The same as the checks before a vote. Past it a panel decides, so an assembly can't
+      starve a law it opposed. No precedent in the research for the length.
+
   - id: call-in-council
     schedule: safeguards
     name: Delegates who can force a call-in
@@ -1156,7 +1166,18 @@ numbers:
     range: two-thirds
     why: >-
       European human rights judges can be dismissed only by two-thirds of their peers
-      [coe/1950_echr].
+      [coe/1950_echr]. Here judges drawn by lot must agree too, or a faction with enough
+      seats could remove honest judges.
+
+  - id: judge-fallback
+    schedule: safeguards
+    name: Time before an empty seat on the Court is filled by lot
+    value: 6
+    show: six months
+    range: —
+    why: >-
+      The same as for a Steward's seat (5.1), so stalling can't keep a judge out. No
+      precedent in the research.
 
   - id: review-judges
     schedule: safeguards
@@ -1169,6 +1190,29 @@ numbers:
       elected substitutes [costa-rica/1949_constitution], and two US scholars would draw
       the Supreme Court's panels of nine by lot from the appeals courts
       [epps-sitaraman/2019_how-to-save-the-supreme-court].
+
+  - id: change-judges
+    schedule: safeguards
+    name: Judges who review a change to the Charter, or an act against what V.7 protects, that the Court stopped
+    value: 31
+    show: "31"
+    range: 31 to 45 (estimate)
+    why: >-
+      More than for other acts, because V.7 guards rights that no majority may take away.
+      If 40% of the judges sided with a lasting majority against such a right, it would
+      fall within six years about 22% of the time with fifteen judges, and 5% with 31
+      (estimates by the
+      [simulator](../simulator/RESULTS.md#can-a-majority-take-away-a-protected-right)).
+
+  - id: claim-days
+    schedule: safeguards
+    name: Time to challenge the choice of a judge, a review of the Court, or a count for stage three
+    value: 30
+    show: 30 days
+    range: —
+    why: >-
+      The same as for the result of a vote (4.2), so nothing stays in doubt for long. No
+      precedent in the research.
 
   - id: review-share
     schedule: safeguards

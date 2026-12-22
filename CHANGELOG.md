@@ -2,6 +2,40 @@
 
 The Charter's draft history, newest first. Each entry says what changed and why. The git history holds the exact wording of every version.
 
+## Seventh working draft — 21 December 2026
+
+Kara adopted [proposals/seventh-draft.md](proposals/seventh-draft.md), which closes three gaps the sixth draft left open. The proposal gives the options, how each was tested, and the reasons. An independent reader attacked the wording before she saw it, and again before it was adopted. The fixes from that last reading haven't been attacked in turn.
+
+**Kara's decisions**
+
+- **7.13 (new), The Court never judges its own case.** Judges drawn by lot, not the Court, decide cases about who may sit on it, how its judges are chosen, and reviews of its rulings.
+- **5.3.** If an assembly hasn't approved a rule it called in within 90 days, a fresh panel of 200 decides.
+- **9.3 and 9.4.** Stages two and three begin when any two of three offices find that enough terrans have joined. Judges drawn by lot can void a count for stage three.
+- **7.12, V.4 and V.5.** 31 judges drawn by lot may review the Court's rulings against a change to the Charter. The proposal had advised waiting, because the Court's check guards the rights in V.7. The [simulator](simulator/RESULTS.md#can-a-captured-court-keep-itself-in-power) shows the gain: a change that a captured Court hates now typically takes three years, not eight.
+
+**What goes with them**
+
+- **7.2.** Removing a judge also takes two-thirds of fifteen judges drawn by lot, because a faction with enough seats could otherwise remove honest ones. A seat still empty after six months is filled by lot.
+- **7.12, a hole in the sixth draft.** An act that would weaken a right V.7 protects faced only fifteen judges on review, so it was an easier way to take a right than changing the Charter. It now faces 31 too. If 40% of the lot-drawn judges sided with a lasting majority, a right would fall within six years [about 5% of the time](simulator/RESULTS.md#can-a-majority-take-away-a-protected-right), against 22% before.
+- **V.7** now protects the review as well as the check, so no one can loosen it by changing an Article or a Schedule.
+- **7.12.** An overturned Court may ask other judges about the same act only once in two years.
+- **4.4.** A candidate for judge who is refused appeals to judges drawn by lot, not to the Court.
+- **7.1** points to 7.13.
+
+**The Schedules**
+
+- **Four new safeguards:** the size of the larger review, the time before an empty seat on the Court is filled by lot, the time to challenge the choice of a judge or a count for stage three, and the time an assembly has to approve a rule it called in.
+
+**Still open**
+
+- **Three counts from one source.** The offices that count who has joined may all draw on the same identity register (4.3, 9.3).
+- **A majority that lasts.** One that wins every assembly that picks judges fills most of the Court in five to eight years, whatever the rules say.
+- The rest are in [OPEN-QUESTIONS.md](OPEN-QUESTIONS.md).
+
+**Tools**
+
+- The [simulator](simulator/README.md) plays the seventh draft, with two new situations: a Court that won't let go, and a law without its rules.
+
 ## Sixth working draft — 21 December 2026
 
 The [simulator](simulator/README.md) showed that one captured body could still stop a law most terrans want. Kara approved two rules against that, and a larger founding. An independent reader then attacked the wording twice, and much of it changed.

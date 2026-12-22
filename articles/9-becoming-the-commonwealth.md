@@ -6,8 +6,8 @@ The Commonwealth grows by choice and in stages, never by force, until nations ar
 
 1. **Joining.** Any terran may take up digital citizenship in the Commonwealth from anywhere, before their nation joins. Communities, cities, and nations join by adopting this Charter in a free vote of their people, and organizations by adopting it.
 2. **Stage one: shared limits.** Joining nations dismantle their weapons of mass destruction under the Commonwealth's verification, on a published timetable of at most [ten years][dismantle-years], set by planetary act. They commit to the ecological ceiling, and accept the Planetary Court's authority over breaches of this Charter.
-3. **Stage two: the floor and the commons.** When the Statistics Office announces that [half][stage-two] of humanity has joined, the Commonwealth takes on the social floor, the wealth limit, and planetary revenue, and keeps them if the share later falls.
-4. **Stage three: one Commonwealth.** When [nine in ten][stage-three] terrans have joined, the Statistics Office announces it. Stage three begins [a year][stage-three-wait] later if the Audit Office confirms that [nine in ten][stage-three] still have, not counting the people of members that have given notice to leave. Then the armies of the member nations that remain are dismantled, and those nations become self-governing communities within the Commonwealth.
+3. **Stage two: the floor and the commons.** Every year the Statistics Office, the Audit Office, and the Identity and Voting Office each publish, from its own count, what share of humanity has joined. When any two of them put it at [half][stage-two] or more, the Commonwealth takes on the social floor, the wealth limit, and planetary revenue, and keeps them if the share later falls.
+4. **Stage three: one Commonwealth.** When any two of those offices put it at [nine in ten][stage-three] or more, they announce it. Stage three begins [a year][stage-three-wait] later if any two of them confirm that [nine in ten][stage-three] still have joined, not counting the people of members that have given notice to leave. Any terran may challenge either count within [30 days][claim-days]. [Fifteen][review-judges] judges drawn as in 7.12 hear every challenge together before stage three begins, and [two-thirds][review-share] of them can void the count. When stage three begins, the armies of the member nations that remain are dismantled, and those nations become self-governing communities within the Commonwealth.
 5. **Leaving.** Until stage three, any member may leave: people and organizations at any time, and a community, city, or nation by a free vote of its people and [a year][leave-notice]'s notice, which holds even if stage three begins meanwhile. A member that leaves stays bound by its ceiling duties, as they stood when it left, and by the ban on weapons of mass destruction (Part IV.6). The Planetary Court keeps its authority over both, and over acts committed while it was a member.
 6. **Never by force.** The Commonwealth grows by what it offers, such as the floor, open knowledge, and a voice for every terran, never by conquest.
 7. **Proven before binding.** Each assembly and its panels begin in advisory form, except those for the budget, the ceiling, the ban on weapons of mass destruction, minimum defenses against pandemics and other threats (2.4), and the standards for identity and voting. An assembly gains binding power only when the Audit Office finds that it meets criteria published in advance. Until then, its acts also need approval in a vote of all terrans.
@@ -22,12 +22,15 @@ The Commonwealth grows by choice and in stages, never by force, until nations ar
 
 [assembly-size]: ../schedules/2-settings.md#assembly-size
 [certificate-days]: ../schedules/1-safeguards.md#certificate-days
+[claim-days]: ../schedules/1-safeguards.md#claim-days
 [dismantle-years]: ../schedules/1-safeguards.md#dismantle-years
 [founding-countries]: ../schedules/1-safeguards.md#founding-countries
 [founding-members]: ../schedules/1-safeguards.md#founding-members
 [founding-share]: ../schedules/1-safeguards.md#founding-share
 [founding-vote]: ../schedules/1-safeguards.md#founding-vote
 [leave-notice]: ../schedules/1-safeguards.md#leave-notice
+[review-judges]: ../schedules/1-safeguards.md#review-judges
+[review-share]: ../schedules/1-safeguards.md#review-share
 [stage-three]: ../schedules/1-safeguards.md#stage-three
 [stage-three-wait]: ../schedules/1-safeguards.md#stage-three-wait
 [stage-two]: ../schedules/1-safeguards.md#stage-two

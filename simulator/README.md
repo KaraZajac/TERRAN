@@ -2,7 +2,7 @@
 
 *Plays [The Terran Charter](../CHARTER.md) day by day · by Claude, 21 December 2026 · not binding, and not a forecast*
 
-The simulator runs the Charter's procedures as rules a computer can follow. A petition, a pandemic or a power grab goes in, and out comes what each body does, on which day, and under which clause. It can play the third to sixth drafts, so you can see what each fix changed.
+The simulator runs the Charter's procedures as rules a computer can follow. A petition, a pandemic or a power grab goes in, and out comes what each body does, on which day, and under which clause. It can play the third to seventh drafts, so you can see what each fix changed.
 
 **What it found is in [RESULTS.md](RESULTS.md).**
 
@@ -17,8 +17,9 @@ The simulator runs the Charter's procedures as rules a computer can follow. A pe
 | File | What it holds |
 | --- | --- |
 | [engine.js](engine.js) | The calendar, the votes, and the Charter's procedures: making law, the review of the Court, urgent acts, emergencies, changes to the Charter, the ceiling, budgets, judges, Stewards, enforcement and the stages |
-| [scenarios.js](scenarios.js) | Fourteen situations with settings to change, and the purposes each one tests |
+| [scenarios.js](scenarios.js) | Sixteen situations with settings to change, and the purposes each one tests |
 | [experiments.js](experiments.js) | Many runs at once: panel odds, captured bodies, reviews of the Court, packed courts, clinging Stewards, and thirty-year histories |
+| [options.js](options.js) | Options compared before a rule was chosen, such as who decides cases about the Court's own seats |
 | [test/](test/rules.test.mjs) | Tests of the rules at their edges, and random attacks on every scenario |
 | [run.mjs](run.mjs) | Runs it all and writes RESULTS.md |
 | [page.html](page.html), [page.js](page.js) | The page, before it is joined into one file |
@@ -28,9 +29,9 @@ The simulator runs the Charter's procedures as rules a computer can follow. A pe
 
 **The numbers are the Charter's own.** [tools/build_simulator.py](../tools/build_simulator.py) copies them from [schedules/numbers.yaml](../schedules/numbers.yaml).
 
-**Each draft is a set of rules** in `DRAFTS`, near the top of the engine. To test an idea before proposing it, add a switch to `IDEAS`, use it where the rule would apply, and compare the results with it on and off. Clauses 3.10 and 7.12 began that way.
+**Each draft is a set of rules** in `DRAFTS`, near the top of the engine. To test an idea before proposing it, add a switch to `IDEAS`, use it where the rule would apply, and compare the results with it on and off. Clauses 3.10, 7.12 and 7.13 began that way.
 
-**A purpose is something the Charter is for,** such as "there is always a budget". When a run defeats one, the engine records a breach. The tests fail if any run of the sixth draft does.
+**A purpose is something the Charter is for,** such as "there is always a budget". When a run defeats one, the engine records a breach. The tests fail if any run of the seventh draft does.
 
 **Chance is repeatable.** The same seed plays the same history.
 

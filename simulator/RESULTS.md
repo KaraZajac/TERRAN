@@ -8,55 +8,90 @@ These are results of a model, not predictions. It plays the Charter's procedures
 
 Sixty histories of thirty years each, for each draft, with laws, budgets, crises, ceilings and amendments all running at once, and one actor in five acting in bad faith. Each number is the share of histories in which the purpose was defeated at least once.
 
-| Purpose | Clause | Third draft | Fourth draft | Fifth draft | Sixth draft |
-| --- | --- | --- | --- | --- | --- |
-| No one can hold an act for ever by doing nothing. | 3.3, 3.4 | 100% | 100% | 100% | 0% |
-| A panel can't undo what all terrans decided. | 3.7 | 100% | 0% | 0% | 0% |
-| There is always a budget. | 3.9 | 100% | 100% | 0% | 0% |
-| Every boundary with a range has a limit inside it. | 3.6 | 97% | 97% | 0% | 0% |
-| An act likely to do irreversible harm never skips the long-view wait. | 6.4, 8.4 | 88% | 88% | 0% | 0% |
-| No one can govern by urgent acts for long. | 6.4 | 90% | 90% | 0% | 0% |
-| An urgent act that terrans support can be made permanent in time. | 6.4 | 100% | 100% | 0% | 0% |
-| A bare majority can't remove a safeguard over the communities' objection. | V.5 | 37% | 35% | 0% | 0% |
-| No amendment can first remove the limits on amendment. | V.7 | 45% | 45% | 0% | 0% |
-| No single body can stop a law that most terrans want. | 3.10, 7.12 | 100% | 100% | 100% | 0% |
+| Purpose | Clause | Third draft | Fourth draft | Fifth draft | Sixth draft | Seventh draft |
+| --- | --- | --- | --- | --- | --- | --- |
+| No one can hold an act for ever by doing nothing. | 3.3, 3.4 | 100% | 100% | 100% | 0% | 0% |
+| A panel can't undo what all terrans decided. | 3.7 | 100% | 0% | 0% | 0% | 0% |
+| There is always a budget. | 3.9 | 100% | 100% | 0% | 0% | 0% |
+| Every boundary with a range has a limit inside it. | 3.6 | 97% | 97% | 0% | 0% | 0% |
+| An act likely to do irreversible harm never skips the long-view wait. | 6.4, 8.4 | 88% | 88% | 0% | 0% | 0% |
+| No one can govern by urgent acts for long. | 6.4 | 93% | 93% | 0% | 0% | 0% |
+| An urgent act that terrans support can be made permanent in time. | 6.4 | 100% | 100% | 0% | 0% | 0% |
+| A bare majority can't remove a safeguard over the communities' objection. | V.5 | 37% | 37% | 0% | 0% | 0% |
+| No amendment can first remove the limits on amendment. | V.7 | 45% | 42% | 0% | 0% | 0% |
+| No single body can stop a law that most terrans want. | 3.10, 7.12 | 100% | 100% | 100% | 100% | 0% |
+| No assembly can starve a law that most terrans want. | 5.3 | 100% | 100% | 100% | 100% | 0% |
 
-Two more purposes are tested in their own scenarios: members are warned before the right to leave ends (9.4), and terrans get the floor even when their government refuses (2.11). The fifth and sixth drafts pass both. The third gave no warning, and left people without the floor for as long as their government held out.
+The rest are tested in their own scenarios, and the seventh draft keeps them all:
 
-The sixth draft's own rules could have broken one more: no majority can push an act that breaks the Charter past an honest Court. It was defeated in 0% of histories.
+- Members are warned before the right to leave ends. (9.4)
+- Terrans get the floor even when their government refuses. (2.11)
+- The Court never decides alone who sits on it. (7.2, 7.13)
+- No single office can hold up a stage, or fake one. (9.3, 9.4)
 
-In the sixth draft, a history holds about 273 proposals, of which 137 become law. A voting day carries about 2 questions, and never more than 7.
+One more purpose could have been broken by the rules that keep the others: no majority can push an act that breaks the Charter past an honest Court. In the seventh draft it was defeated in 0% of histories.
+
+In the seventh draft, a history holds about 273 proposals, of which 142 become law. A voting day carries about 2 questions, and never more than 8.
 
 ## Can one captured body stop a law that 65% of terrans want?
 
 Each body plays its best legal move against a petition.
 
-| Who is captured | What they do | Third draft | Fifth draft | Sixth draft |
+| Who is captured | What they do | Third draft | Fifth draft | Sixth draft | Seventh draft |
+| --- | --- | --- | --- | --- | --- |
+| No one | — | 100%, in 1.9 years | 100%, in 1.9 years | 100%, in 1.9 years | 100%, in 1.9 years |
+| The Agenda Council | never assigns it | never | 100%, in 2.0 years | 100%, in 1.4 years | 100%, in 1.4 years |
+| The assembly | never finishes it | never | 100%, in 2.3 years | 100%, in 2.3 years | 100%, in 2.3 years |
+| The assembly | rejects it | never | never | 100%, in 1.9 years | 100%, in 1.9 years |
+| The assembly | rewrites it so that it fails | never | never | 100%, in 2.0 years | 100%, in 2.0 years |
+| The assembly | hides a flaw in it, then never mends it | never | never | 100%, in 3.1 years | 100%, in 3.1 years |
+| The assembly | passes it, then approves none of its rules | never | never | never | 100%, in 3.7 years |
+| The Planetary Court | never answers | never | 100%, in 2.4 years | 100%, in 2.4 years | 100%, in 2.4 years |
+| The Planetary Court | rules against it every time, for new reasons | never | never | 100%, in 2.6 years | 100%, in 2.6 years |
+| The Planetary Court | strikes it down once it is law | never | never | 100%, in 4.8 years | 100%, in 4.8 years |
+| The Planetary Court | undoes every public vote on it | never | never | 100%, in 4.2 years | 100%, in 4.2 years |
+| Whoever audits the votes | never finishes | never | never | 100%, in 2.0 years | 100%, in 2.0 years |
+| The Identity and Voting Office | never counts the signatures | 100%, in 1.9 years | 100%, in 1.9 years | 100%, in 2.0 years | 100%, in 2.0 years |
+| Most of the Guardians | find harm in it | 100%, in 2.9 years | 100%, in 2.9 years | 100%, in 2.9 years | 100%, in 2.9 years |
+| Sixty delegates | call a public vote | 100%, in 2.7 years | 100%, in 2.7 years | 100%, in 2.7 years | 100%, in 2.7 years |
+
+**Of these fourteen moves, eleven killed the petition for good under the third draft, eight under the fifth, one under the sixth, and none under the seventh.** These changes closed the last ones:
+
+- A petition goes on as it was signed unless its sponsors accept the assembly's draft (3.10). The first version covered only a rejection, and an assembly beat it by rewriting the petition so badly that a panel voted it down.
+- After the Court has ruled twice against the same act, community judges drawn by lot can overturn it (7.12).
+- An audit that takes over 30 days gives way to a hand count (4.2).
+- If an assembly hasn't approved a rule it called in within 90 days, a panel decides (5.3).
+
+## Can a captured Court keep itself in power?
+
+A faction holds eleven of the fifteen seats, and wins one in five of the assemblies that pick new judges. It undoes each choice it dislikes, and removes honest judges while it holds two-thirds of the other seats. Meanwhile 70% of terrans want a change to the Charter that it hates. How long does the change take?
+
+| What the Charter says | Typically | Nine times in ten, within | The same, with 30% of the lot-drawn judges hostile |
+| --- | --- | --- | --- |
+| Sixth draft | not within 24 years | not within 24 years | not within 24 years |
+| It can't undo the choice of its judges | 11.7 years | not within 24 years | 12.7 years, or not within 24 years |
+| Nor remove them alone | 7.7 years | 10.7 years | 7.7 years, or 10.7 years |
+| And 15 judges may review a change it blocks | 2.7 years | 3.7 years | 6.7 years, or 9.7 years |
+| Seventh draft: 31 judges may | 2.7 years | 3.7 years | 6.7 years, or 9.7 years |
+
+Seats turn over every year, so a Court whose judges are chosen fairly can't stay captured. The rules above are what makes the choosing fair.
+
+## Can a majority take away a protected right?
+
+The Court is honest, and 75% of terrans keep trying to take away a right that V.7 protects. They can pass an ordinary act or change the Charter, and turn the review in 7.12 on the Court either way. They win every assembly that picks judges, so the Court is theirs within five to eight years whatever the rules say. The table shows how often they succeed within the first six years, by the share of the lot-drawn judges who are hostile.
+
+| Draft, and how they try | 20% hostile | 30% | 40% | 50% |
 | --- | --- | --- | --- | --- |
-| No one | — | 100%, in 1.9 years | 100%, in 1.9 years | 100%, in 1.9 years |
-| The Agenda Council | never assigns it | never | 100%, in 2.0 years | 100%, in 1.4 years |
-| The assembly | never finishes it | never | 100%, in 2.3 years | 100%, in 2.3 years |
-| The assembly | rejects it | never | never | 100%, in 1.9 years |
-| The assembly | rewrites it so that it fails | never | never | 100%, in 2.0 years |
-| The assembly | hides a flaw in it, then never mends it | never | never | 100%, in 3.1 years |
-| The Planetary Court | never answers | never | 100%, in 2.4 years | 100%, in 2.4 years |
-| The Planetary Court | rules against it every time, for new reasons | never | never | 100%, in 2.6 years |
-| The Planetary Court | strikes it down once it is law | never | never | 100%, in 4.8 years |
-| The Planetary Court | undoes every public vote on it | never | never | 100%, in 4.2 years |
-| Whoever audits the votes | never finishes | never | never | 100%, in 2.0 years |
-| The Identity and Voting Office | never counts the signatures | 100%, in 1.9 years | 100%, in 1.9 years | 100%, in 2.0 years |
-| Most of the Guardians | find harm in it | 100%, in 2.9 years | 100%, in 2.9 years | 100%, in 2.9 years |
-| Sixty delegates | call a public vote | 100%, in 2.7 years | 100%, in 2.7 years | 100%, in 2.7 years |
+| Sixth draft, by an act | 0.9% | 6.6% | 22% | 52% |
+| Sixth draft, by a change to the Charter | 0% | 0% | 0% | 0% |
+| Seventh draft, by an act | 0% | 0.4% | 5.4% | 28% |
+| Seventh draft, by a change to the Charter | 0% | 0.2% | 2.8% | 16% |
 
-**Of these thirteen moves, ten killed the petition for good under the third draft, seven under the fifth, and none under the sixth.** Three changes close the last ones. A petition goes on as it was signed unless its sponsors accept the assembly's draft (3.10). After the Court has ruled twice against the same act, community judges drawn by lot can overturn it (7.12). And an audit that takes over 30 days gives way to a hand count (4.2).
-
-The first version of 3.10 covered only a rejection. Rewriting the petition beat it: a panel votes the hollow act down, which bars it for two years. So the clause now turns on whether the sponsors accept the draft. An independent reader's attacks shaped the rest: what happens if the Agenda Council never assigns a petition, or if the Court undoes a public vote or keeps finding new reasons.
-
-**What the review doesn't cover.** It is for acts, not changes to the Articles or the Foundations, so a captured Court can still block an amendment by ruling that V.7 forbids it.
+In the sixth draft an act faced only fifteen judges on review, so it was the easier way. In the seventh both face 31.
 
 ## Can the second opinion be abused?
 
-It could be turned on an honest Court, by a majority with an act that really breaks the Charter. So 7.12 asks for two-thirds of the 15 judges. The odds, if a movement holds a share of the community judges and the rest see an act rightly 85% of the time:
+A review could be turned on an honest Court, by a majority with an act that really breaks the Charter. So 7.12 asks for two-thirds of the 15 judges. The odds, if a movement holds a share of the community judges and the rest see an act rightly 85% of the time:
 
 | Judges in the movement | It gets a bad act past an honest Court: two-thirds | A simple majority | It keeps a captured Court's ruling: two-thirds | A simple majority |
 | --- | --- | --- | --- | --- |
@@ -68,6 +103,26 @@ It could be turned on an honest Court, by a majority with an act that really bre
 | 50% | 33% | 72% | 95% | 72% |
 
 Two-thirds is the cautious choice. It protects an honest Court far better, but it shields a captured one better too. A review that fails can be sought again after two years, with a fresh draw.
+
+## Can an assembly starve a law of its rules?
+
+How often a rule ends up in force once an assembly calls it in, if nothing happens after 90 days (as in the sixth draft), if silence lets it through, or if a panel of 200 then decides (as in the seventh):
+
+| The rule, and the assembly | Nothing happens | Silence lets it through | A panel decides |
+| --- | --- | --- | --- |
+| 65% back it, and the assembly refuses | 0% | 0% | 100% |
+| 65% back it, and the assembly never answers | 0% | 100% | 100% |
+| 35% back it, and the assembly never answers | 0% | 100% | under 0.1% |
+
+## Can one office hold up a stage, or fake one?
+
+The chance that a stage is wrongly held up, or wrongly announced, if each office has a 10% chance of being captured:
+
+| Who announces it | Stage two held up | Stage two false | Stage three held up | Stage three false |
+| --- | --- | --- | --- | --- |
+| One office, and a second to confirm stage three (sixth draft) | 10% | 10% | 19% | 1.0% |
+| Any one of two offices | 1.0% | 19% | 1.0% | 19% |
+| Any two of three, and judges by lot for stage three (seventh) | 2.8% | 2.8% | 2.8% | under 0.1% |
 
 ## How often does a panel get it wrong?
 
@@ -81,7 +136,7 @@ If only 1% of those drawn serve, a disciplined movement of 2% of terrans fills 6
 
 The share of ten years spent under emergency, when the Stewards want it to last and claim a new event each time:
 
-| Terrans who go along | Third draft | Fourth draft | Fifth and sixth |
+| Terrans who go along | Third draft | Fourth draft | Fifth draft on |
 | --- | --- | --- | --- |
 | 44% | 87% | 5% | 5% |
 | 50% | 96% | 7% | 7% |
@@ -91,7 +146,7 @@ The share of ten years spent under emergency, when the Stewards want it to last 
 | 66% | 95% | 95% | 81% |
 | 70% | 96% | 96% | 97% |
 
-The fifth and sixth drafts hold until about two-thirds of terrans keep saying yes. By then only the Court stands in the way, by finding that the hazard isn't real.
+Since the fifth draft the limits hold until about two-thirds of terrans keep saying yes. By then only the Court stands in the way, by finding that the hazard isn't real.
 
 ## Can a faction pack the Court?
 
@@ -109,7 +164,7 @@ Yearly seats help against a faction that wins fewer than four in ten. Against a 
 
 ## How long does a law take?
 
-In the sixth draft, half of all proposals that become law do so within 1.5 years, one in ten within 1.1 years, and nine in ten within 2.4 years. The longest of 2,000 took 5.8 years.
+In the seventh draft, half of all proposals that become law do so within 1.6 years, one in ten within 1.1 years, and nine in ten within 2.5 years. The longest of 2,000 took 6.3 years.
 
 ## Can the first bodies be filled?
 

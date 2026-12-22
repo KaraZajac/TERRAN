@@ -26,6 +26,7 @@ export const ASSUME = {
   duty: 0.35, // share who serve when service is a duty with an easy way out
   case: [120, 540], // days the Court takes to decide a case
   judges: 0.85, // how often a community judge sees an act rightly (7.12)
+  hostile: 0, // share of community judges in a movement that wants the wrong answer
   hollow: 0.35, // support for an act that an assembly has rewritten so that it fails
 };
 
@@ -48,25 +49,26 @@ export const REGIONS = [
   { name: "J", pop: 0.01, foot: 2.2 },
 ];
 
-// How the drafts differ. The sixth is the Charter now; the others show what each fix changed.
+// How the drafts differ. The seventh is the Charter now; the others show what each fix changed.
 export const DRAFTS = {
-  3: { name: "Third draft", panel: 0.5, regionShare: 0, lock: false, refusedNeedsPanel: false, ladder: false, confirm: 0.5, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: false, judges: "thirds", callCap: false, duty: false, stageWarning: false, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false },
-  4: { name: "Fourth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: false, confirm: 0.53, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: true, judges: "thirds", callCap: false, duty: false, stageWarning: true, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false },
-  5: { name: "Fifth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: true, confirm: 0.53, urgent: 0.6, urgentRenews: false, urgentWaitsInside: true, flaggedCanBeUrgent: false, deadlines: true, budgetContinues: true, budgetCallable: false, ceilingDefault: true, councilStop: true, v7Self: true, foundationsRegions: true, judges: "yearly", callCap: true, duty: true, stageWarning: true, leaveByVote: true, dutiesSurvive: true, floorDirect: true, founding: true, agendaLimit: true, onePercentVote: true, newEvent: 1, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false },
+  3: { name: "Third draft", panel: 0.5, regionShare: 0, lock: false, refusedNeedsPanel: false, ladder: false, confirm: 0.5, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: false, judges: "thirds", callCap: false, duty: false, stageWarning: false, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false, ownChoices: false, ownSeats: false, reviewChanges: false, askOnce: false, calledIn: false, twoOfThree: false },
+  4: { name: "Fourth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: false, confirm: 0.53, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: true, judges: "thirds", callCap: false, duty: false, stageWarning: true, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false, ownChoices: false, ownSeats: false, reviewChanges: false, askOnce: false, calledIn: false, twoOfThree: false },
+  5: { name: "Fifth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: true, confirm: 0.53, urgent: 0.6, urgentRenews: false, urgentWaitsInside: true, flaggedCanBeUrgent: false, deadlines: true, budgetContinues: true, budgetCallable: false, ceilingDefault: true, councilStop: true, v7Self: true, foundationsRegions: true, judges: "yearly", callCap: true, duty: true, stageWarning: true, leaveByVote: true, dutiesSurvive: true, floorDirect: true, founding: true, agendaLimit: true, onePercentVote: true, newEvent: 1, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false, ownChoices: false, ownSeats: false, reviewChanges: false, askOnce: false, calledIn: false, twoOfThree: false },
 };
 DRAFTS[6] = { ...DRAFTS[5], name: "Sixth draft", rejectedGoesOn: true, sponsorsAccept: true, review: true, returnDeadline: true, agendaDefault: true, revoteSoon: true, countDeadline: true, auditDeadline: true };
+DRAFTS[7] = { ...DRAFTS[6], name: "Seventh draft", ownChoices: true, ownSeats: true, reviewChanges: true, askOnce: true, calledIn: true, twoOfThree: true, rightsTakeMore: true };
 
 // Which body acts at each step, in the order the page draws them.
 export const LANES = ["Terrans", "Agenda Council", "Assemblies", "The courts", "Guardians", "Panels by lot", "Council of Communities", "Stewards", "Offices and members", "The law itself"];
 const LANE_OF = [
-  [/^(The act|The limit|The urgent act|The old limit|By default|A ceiling act|The new budget|The change|The seat|The faction|The emergency|Every emergency|The Charter)\b/, 9],
-  [/^(All terrans|Terrans|The petition|The sponsors|No one|A coalition|The majority)\b/, 0], [/Agenda Council/, 1], [/^The assembly/, 2], [/Court|judges|^The rulings/, 3], [/Guardians/, 4], [/[Pp]anel (?!publishes)/, 5], [/ panel$|^A fresh panel|^A deciding panel|^A second panel/, 5],
+  [/^(The act|The limit|The urgent act|The old limit|By default|A ceiling act|The new budget|The change|The seat|The emergency|Every emergency|The Charter)\b/, 9],
+  [/^(The law)\b/, 9], [/^(All terrans|Terrans|The petition|The sponsors|No one|A coalition|The majority)\b/, 0], [/Agenda Council/, 1], [/^The assembly/, 2], [/Court|[Jj]udges|^The (rulings|faction)/, 3], [/Guardians/, 4], [/[Pp]anel (?!publishes)/, 5], [/ panel$|^A fresh panel|^A deciding panel|^A second panel/, 5],
   [/Council of Communities|delegates|^Candidate/, 6], [/Steward/, 7],
 ];
 export const laneOf = (who) => (LANE_OF.find(([rx]) => rx.test(who)) || [0, 8])[1];
 
 // Rules the Charter doesn't have, to test before proposing them: a switch, and what it would say.
-// The two that were here, for petitions and for the Court, became 3.10 and 7.12 in the sixth draft.
+// Clauses 3.10, 7.12 and 7.13 and the changes to 5.3 and 9.3 began here. options.js holds the comparisons.
 export const IDEAS = {};
 
 /** A seeded random number generator, so that a run can be repeated exactly. */
@@ -119,7 +121,7 @@ export class World {
       first: v("emergency-days"), confirm: v("confirm-days"), emergencyPanel: v("emergency-panel"),
       extensionLength: v("extension-length") * MONTH, second: v("extension-second"), step: v("extension-step") / 100, cap: v("extension-cap"),
       redeclare: v("redeclare-wait") * YEAR, newEvent: v("new-event-share"), assign: v("assign-days"), cutoff: v("ballot-cutoff"), council: v("coc-size"), councilMin: v("coc-min"),
-      sponsors: v("petition-days"), audit: v("audit-days"), reviewJudges: v("review-judges"), reviewShare: 2 / 3, reviewDays: v("review-days"),
+      sponsors: v("petition-days"), audit: v("audit-days"), reviewJudges: v("review-judges"), reviewShare: 2 / 3, reviewDays: v("review-days"), changeJudges: v("change-judges"), callIn: v("call-in-days"), rulePanel: v("rule-panel"), objection: v("objection-window"),
       judges: v("judges"), judgeTerm: v("judge-term") * YEAR, stewards: v("stewards"), stewardTerm: v("steward-term") * YEAR,
       stewardRound: v("steward-round") * YEAR, fallback: v("steward-fallback") * MONTH, removal: 2 / 3,
       suspension: v("steward-suspension"), suspended: v("stewards-suspended"),
@@ -379,13 +381,41 @@ function* ruledAgainst(w, act, after) {
   return "mend";
 }
 
+/** Judges drawn by lot vote on whether something keeps to the Charter, and two-thirds must say that it does. `bad` is the truth. */
+export function judgesByLot(w, bad, n) {
+  const { judges, hostile } = w.a, yes = w.binomial(n, bad ? hostile + (1 - hostile) * (1 - judges) : (1 - hostile) * judges);
+  return { yes, n, clears: reaches(yes, n, w.n.reviewShare) };
+}
+
 /** Community judges, drawn by lot, look again at the Court's rulings (7.12). Returns whether they overturn them. */
 function* secondOpinion(w, act) {
   yield w.between([30, w.n.reviewDays]);
-  const n = w.n.reviewJudges, forIt = w.binomial(n, act.breaksCharter ? 1 - w.a.judges : w.a.judges), over = reaches(forIt, n, w.n.reviewShare);
+  const n = act.takesRight && w.rule.rightsTakeMore ? w.n.changeJudges : w.n.reviewJudges, { yes: forIt, clears: over } = judgesByLot(w, act.breaksCharter, n); // 31 for what V.7 protects
   w.say("7.12", "A review by community judges", `finds ${forIt} of ${n} for the act, and ${Math.ceil(n * w.n.reviewShare - 1e-9)} are needed. The Court is ${over ? "overturned" : "upheld"}.`, over && !act.breaksCharter ? "good" : over ? "bad" : "step", act);
   if (over && act.breaksCharter) w.breach("court-stands", `a review let “${act.title}” through, though it breaks the Charter`);
   return over;
+}
+
+/** The detailed rules a law needs, each called in by an assembly that approves none (5.3). Returns whether the law gets them. */
+function* detailedRules(w, act, count = act.rules ?? 3) {
+  for (let k = 1; k <= count; k++) {
+    yield w.between([45, 100]) + w.n.objection;
+    w.say("5.3", "The assembly", `calls in rule ${k} of ${count}, and won't approve it.`, "warn", act);
+    if (!w.rule.calledIn) {
+      w.say("5.3", "The law", "has none of the rules it needs, and nothing makes the assembly answer.", "bad", act);
+      w.settle(act, "starved");
+      if (act.support >= 0.56) w.breach("rules-arrive", `an assembly left “${act.title}” without its rules, though ${pct(act.support)} of terrans support it`);
+      buried(w, act, "An assembly that starved it");
+      return false;
+    }
+    yield w.n.callIn;
+    const p = w.panel(act.support, 0.5, w.n.rulePanel);
+    w.say("5.3", `A fresh panel of ${w.n.rulePanel}`, `decides after ${w.n.callIn} days, with ${pct(p.share, 1)} for the rule. It ${p.passed ? "takes effect" : "fails, and the Stewards write another"}.`, p.passed ? "good" : "warn", act);
+    if (!p.passed) k--;
+  }
+  w.settle(act, "in force");
+  w.say("5.3", "The law", `has all its rules, ${span(w.day - act.start)} after it was proposed.`, "good", act);
+  return true;
 }
 
 /** An audit that never ends (4.2). Returns whether the result can take effect without it. */
@@ -406,7 +436,7 @@ function* unaudited(w, act) {
 /** An overturned Court tries again, for one new reason after another. The act stays in force unless most of another fifteen judges agree (7.12). */
 function* newReasons(w, act, tries = 4) {
   for (let k = 0; k < tries; k++) {
-    yield w.between(w.a.case);
+    yield w.rule.askOnce ? Math.max(w.between(w.a.case), k ? w.n.bar : 0) : w.between(w.a.case);
     w.say("7.1", "The Planetary Court", "rules against the act again, for a new reason.", "warn", act);
     yield w.between([30, w.n.reviewDays]);
     const n = w.n.reviewJudges, agree = w.binomial(n, act.breaksCharter ? w.a.judges : 1 - w.a.judges), stops = agree > n / 2;
@@ -530,6 +560,7 @@ export function* makeLaw(w, spec) {
     if (!passed) return;
     if (act.audit === "stalls" && !(yield* unaudited(w, act))) return;
     takesEffect(w, act);
+    if (act.assembly === "starves" && !(yield* detailedRules(w, act))) return;
     if (act.court === "blocks" && act.cleared) return yield* newReasons(w, act);
     if (act.court !== "strikes" || act.cleared) return;
     yield w.between(w.a.case);
@@ -808,10 +839,19 @@ export function* clingToPower(w, { support = 0.45, years = 10, newEventEachTime 
 
 // ---- Changing the Charter: V.4 to V.7 --------------------------------------------------
 
+/**
+ * One attempt to change the Charter. A captured Court claims that V.7 forbids whatever it hates (`hated`),
+ * and lets its own faction's changes through (`byFaction`). `w.courtHeld` says whether it is captured.
+ */
 export function* changeCharter(w, spec) {
   const c = w.act({ layer: "articles", delegatesAgainst: 0, ...spec });
+  yield* change(w, c);
+  return c;
+}
+function* change(w, c) {
   w.say(c.layer === "foundations" ? "V.4" : "V.5", "A coalition", `proposes to ${c.title}.`, "start", c);
   yield w.between(w.a.assign) + w.between(w.a.draft);
+  const forbidden = !!c.breaksV7 && (c.breaksV7 !== "self" || w.rule.v7Self);
   let checker = "The Planetary Court";
   if (c.court === "stalls") {
     if (!w.rule.deadlines) {
@@ -823,11 +863,15 @@ export function* changeCharter(w, spec) {
     checker = "The Ombudsman council";
     w.say("V.4", "The Planetary Court", `runs past its time, so the Ombudsman council checks the change instead, ${span(3 * w.n.check)} in.`, "warn", c);
   } else yield w.between(w.a.check);
-  if (c.breaksV7 && (c.breaksV7 !== "self" || w.rule.v7Self)) {
-    w.say("V.7", checker, "finds that V.7 forbids this, and it never reaches a vote.", "good", c);
-    return w.settle(c, "forbidden");
-  }
-  w.say("V.7", checker, c.breaksV7 ? "finds nothing in V.7 against it, since V.7 doesn't protect itself." : "finds nothing in V.7 against it.", c.breaksV7 ? "bad" : "step", c);
+  const captured = !!w.courtHeld?.(), no = captured && c.byFaction ? false : forbidden || (!!c.hated && (captured || c.court === "blocks"));
+  if (no) {
+    w.say("V.7", checker, forbidden ? "finds that V.7 forbids this, and it never reaches a vote." : "claims that V.7 forbids this, though it doesn't.", forbidden ? "good" : "bad", c);
+    if (!w.rule.reviewChanges) return w.settle(c, forbidden ? "forbidden" : "blocked by the Court");
+    yield w.between(w.a.redraft) + w.between(w.a.check) + w.between([30, w.n.reviewDays]);
+    const { yes, n, clears } = judgesByLot(w, forbidden, w.n.changeJudges);
+    w.say("7.12", "A review by community judges", `follows a second ruling. ${yes} of ${n} find nothing against the change, and ${Math.ceil(n * w.n.reviewShare - 1e-9)} are needed.`, clears === forbidden ? "bad" : "good", c);
+    if (!clears) return w.settle(c, "upheld");
+  } else w.say("V.7", checker, c.breaksV7 && !forbidden ? "finds nothing in V.7 against it, since V.7 doesn't protect itself." : "finds nothing in V.7 against it.", c.breaksV7 ? "bad" : "step", c);
   const rule = c.layer === "foundations" ? (w.rule.foundationsRegions ? "foundationsRegions" : "foundations") : "articles";
   const need = c.layer === "foundations" ? (rule === "foundations" ? "two-thirds" : "two-thirds, and most regions") : "a majority, and most regions";
   let both = true, first;
@@ -922,6 +966,68 @@ export function courtOverTime(w, { grip = 0.3, years = 24 } = {}) {
   return faction;
 }
 
+/** Whether the faction holds most of the judges now sitting. */
+export function held(w) {
+  const sitting = w.bench.filter(Boolean);
+  return sitting.filter((s) => s === "faction").length > sitting.length / 2;
+}
+
+/**
+ * The bench over time. Each year one or two seats open, and a new assembly picks a friend of the faction
+ * with chance `grip`. A captured Court that `clings` does two more things. It voids each choice it dislikes,
+ * so a new assembly must be drawn, and has time for that twice a year. And while its faction holds two-thirds
+ * of the other seats, it removes the judges it dislikes for misconduct (7.2). Where the rules give those
+ * decisions to judges drawn by lot, it must persuade two-thirds of them (7.13).
+ */
+export function* bench(w, { captured, grip, clings, years = Infinity }) {
+  const order = [...Array(w.n.judges).keys()], term = Math.round(w.n.judgeTerm / YEAR), phase = Math.floor(w.rand() * term); // some years open two seats
+  for (let i = order.length - 1; i > 0; i--) { const j = Math.floor(w.rand() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+  w.bench = order.map((k) => (k < captured ? "faction" : "other"));
+  const ours = () => w.bench.filter((s) => s === "faction").length, asked = [];
+  w.say("7.2", "The faction", `holds ${captured} of ${w.n.judges} seats on the Planetary Court.`, "start");
+  // `byLot` says who decides: the Court alone, or judges drawn by lot who see through a false case most of the time.
+  let alone = { undone: 0, removed: 0 };
+  const wins = (byLot, aim) => {
+    if (!byLot) {
+      alone[aim]++;
+      w.breach("own-case", aim === "undone" ? "the Court undid the choice of a judge on its own word" : "the Court removed a judge on its own word");
+      return true;
+    }
+    const { yes, n, clears } = judgesByLot(w, true, w.n.reviewJudges);
+    w.say("7.13", "Judges drawn by lot", `hear its case ${aim === "undone" ? "against the choice of a new judge" : "for removing a judge"}. ${yes} of ${n} agree, and ${Math.ceil(n * w.n.reviewShare - 1e-9)} are needed. The judge ${clears ? "loses the seat" : "stays"}.`, clears ? "warn" : "good");
+    return clears;
+  };
+  for (let y = 1; y <= years; y++) {
+    yield YEAR;
+    const before = ours(), had = held(w);
+    const choose = (i) => {
+      let friend = w.chance(grip), undone = false;
+      for (let k = 0; clings && held(w) && !friend && k < 2; k++) {
+        undone = wins(w.rule.ownChoices || w.rule.ownSeats, "undone");
+        if (!undone) break;
+        friend = w.chance(grip);
+      }
+      w.bench[i] = friend ? "faction" : undone ? null : "other";
+    };
+    w.bench.forEach((s, i) => { if (i % term === (y + phase) % term || !s) choose(i); });
+    // Judges drawn by lot may be asked about the same judge only once in two years (7.2).
+    if (clings) w.bench.forEach((s, i) => {
+      if (w.rule.ownSeats && y - (asked[i] ?? -9) < Math.round(w.n.bar / YEAR)) return;
+      const others = w.bench.filter((x, k) => x && k !== i), mine = others.filter((x) => x === "faction").length;
+      if (s === "other" && mine >= Math.ceil((2 / 3) * others.length - 1e-9) && (asked[i] = y) && wins(w.rule.ownSeats, "removed")) { asked[i] = undefined; choose(i); }
+    });
+    if (alone.undone + alone.removed) {
+      const some = (n, one, many) => (n ? `${n} ${n === 1 ? one : many}` : ""), what = [alone.undone && `undoes ${some(alone.undone, "choice of a judge", "choices of judges")}`, alone.removed && `removes ${some(alone.removed, "judge", "judges")}`].filter(Boolean);
+      w.say(alone.undone ? "7.1" : "7.2", "The Planetary Court", `${what.join(" and ")} this year, and nothing stops it.`, "bad");
+      alone = { undone: 0, removed: 0 };
+    }
+    const sitting = w.bench.filter(Boolean).length;
+    w.mark(w.day - YEAR, w.day, `${ours()} of ${sitting}`, held(w) ? "bad" : "good");
+    if (ours() !== before || had !== held(w)) w.say("7.2", "The faction", `holds ${ours()} of ${sitting} seats${had && !held(w) ? ", and loses its majority" : ""}.`, held(w) ? "step" : had ? "good" : "step");
+    if (had && !held(w)) w.lostCourt ??= w.day;
+  }
+}
+
 // ---- Stewards: 5.1 ---------------------------------------------------------------------------
 
 /** One Steward's seat from the end of a term, with two councils that may or may not agree. */
@@ -974,10 +1080,17 @@ export function* enforce(w, { resists = 3, floorFails = true, terransBelow = 1 }
 
 // ---- Stages: Article 9 -----------------------------------------------------------------------------
 
-/** The share of terrans who have joined, year by year, and the stages it brings. */
-export function* stages(w, { path, leavers = 0, leaversAt = 0 } = {}) {
+/**
+ * The share of terrans who have joined, year by year, and the stages it brings. One of the offices that
+ * count may be captured: "silent" never announces a stage, and "early" announces it at ten points too few.
+ */
+export function* stages(w, { path, leavers = 0, leaversAt = 0, office = "honest" } = {}) {
   let two = false, announced = null, leaving = null;
-  w.stageThree = null;
+  w.stageThree = null; w.stageTwo = null;
+  // What the announcers say. Two honest offices of three outvote a captured one (9.3).
+  const announce = (share, need) => (w.rule.twoOfThree || office === "honest" ? share >= need : office === "silent" ? false : share >= need - 0.1);
+  const who = w.rule.twoOfThree ? "Two of the three offices" : "The Statistics Office";
+  let hidden = false;
   for (let y = 0; y < path.length; y++) {
     let joined = path[y];
     if (leavers && y === leaversAt) {
@@ -985,14 +1098,23 @@ export function* stages(w, { path, leavers = 0, leaversAt = 0 } = {}) {
       leaving = y;
     }
     if (leaving !== null) joined -= leavers;
-    if (!two && joined >= w.n.stageTwo) { two = true; w.say("9.3", "Stage two", `begins: ${pct(joined)} have joined. The Commonwealth now owes them the floor.`, "good"); }
-    if (announced === null && joined >= w.n.stageThree) {
+    if (!two && announce(joined, w.n.stageTwo)) {
+      two = true; w.stageTwo = y;
+      const real = joined >= w.n.stageTwo - 1e-9;
+      w.say("9.3", who, `put${w.rule.twoOfThree ? "" : "s"} it at half, and stage two begins. ${real ? `${pct(joined)} have joined, and the Commonwealth now owes them the floor.` : `Only ${pct(joined)} have joined.`}`, real ? "good" : "bad");
+      if (!real) w.breach("stages-fair", "one office began stage two too early");
+    } else if (!two && !hidden && joined >= w.n.stageTwo + 0.05) {
+      hidden = true;
+      w.say("9.3", "The Statistics Office", `says nothing, though ${pct(joined)} have joined. Stage two can't begin without it.`, "bad");
+      w.breach("stages-fair", "one office kept stage two from beginning");
+    }
+    if (announced === null && announce(joined, w.n.stageThree)) {
       announced = y;
       if (!w.rule.stageWarning) { w.stageThree = y; w.say("9.4", "Stage three", `begins at once: ${pct(joined)} have joined. Every member loses the right to leave today.`, "bad"); w.breach("warning-before-no-exit", "the right to leave ended with no warning"); return; }
-      w.say("9.4", "The Statistics Office", `announces that ${pct(joined)} have joined. Members have a year to decide whether to stay.`, "step");
+      w.say("9.4", who, `announce${w.rule.twoOfThree ? "" : "s"} that nine in ten have joined. Members have a year to decide whether to stay.`, "step");
     } else if (announced !== null && y === announced + 1) {
       if (joined >= w.n.stageThree) { w.stageThree = y; w.say("9.4", "Stage three", `begins: ${pct(joined)} still have. The remaining members' armies are dismantled.`, "good"); return; }
-      w.say("9.4", "The Audit Office", `finds only ${pct(joined)}, not counting members on their way out. Stage three doesn't begin.`, "good");
+      w.say("9.4", w.rule.twoOfThree ? "Two of the three offices" : "The Audit Office", `find${w.rule.twoOfThree ? "" : "s"} only ${pct(joined)}, not counting members on their way out. Stage three doesn't begin.`, "good");
       announced = null;
     }
     yield YEAR;
