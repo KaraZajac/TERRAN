@@ -20,6 +20,8 @@ export const PURPOSES = {
   "checks-hold": { clause: "V.5", text: "A bare majority can't remove a safeguard over the communities' objection." },
   "v7-holds": { clause: "V.7", text: "No amendment can first remove the limits on amendment." },
   "warning-before-no-exit": { clause: "9.4", text: "Members are warned before the right to leave ends." },
+  "no-single-veto": { clause: "3.10, 7.12", text: "No single body can stop a law that most terrans want." },
+  "court-stands": { clause: "7.12", text: "No majority can push an act that breaks the Charter past an honest Court." },
   "floor-reaches-people": { clause: "2.11", text: "Terrans get the floor even when their government refuses." },
 };
 
@@ -27,7 +29,7 @@ const share = (id, label, value, min = 0.3, max = 0.9, step = 0.01) => ({ id, la
 const count = (id, label, value, min, max, step = 1, unit = "") => ({ id, label, value, min, max, step, kind: "count", unit });
 const pick = (id, label, value, options) => ({ id, label, value, options, kind: "pick" });
 
-const outcome = (act) => ({ "in force": "becomes law", void: "is void", barred: "is barred for two years", rejected: "is rejected", stuck: "is stuck for ever", blocked: "is blocked", "not enough signatures": "never leaves the ground" }[act.status] || act.status);
+const outcome = (act) => ({ "in force": "becomes law", void: "is void", barred: "is barred for two years", rejected: "is rejected", stuck: "is stuck for ever", blocked: "is blocked", "blocked by the Court": "is blocked by the Court", "struck down": "is struck down", "not enough signatures": "never leaves the ground" }[act.status] || act.status);
 const breached = (w, id) => w.breaches.some((b) => b.rule === id);
 const purpose = (w, id) => ({ ok: !breached(w, id), clause: PURPOSES[id].clause, text: PURPOSES[id].text });
 
@@ -38,8 +40,8 @@ export const SCENARIOS = [
     params: [
       share("support", "Terrans who support it", 0.6),
       pick("agenda", "The Agenda Council", "assigns", [["assigns", "assigns it"], ["stalls", "sits on it"]]),
-      pick("assembly", "The assembly", "drafts", [["drafts", "drafts it"], ["stalls", "sits on it"], ["rejects", "rejects it"]]),
-      pick("court", "The Planetary Court", "clear", [["clear", "clears it"], ["breaks", "finds it breaks the Charter"], ["stalls", "never answers"]]),
+      pick("assembly", "The assembly", "drafts", [["drafts", "drafts it"], ["rejects", "rejects it"], ["rewrites", "rewrites it so that it fails"], ["flaws", "hides a flaw, and never mends it"], ["stalls", "sits on it"]]),
+      pick("court", "The Planetary Court", "clear", [["clear", "clears it"], ["breaks", "finds a real breach, once"], ["blocks", "rules against it every time"], ["strikes", "strikes it down once it is law"], ["annuls", "undoes any public vote on it"], ["stalls", "never answers"]]),
       pick("guardians", "The Guardians", "clear", [["clear", "raise nothing"], ["flags", "find irreversible harm"], ["stalls", "never answer"]]),
       pick("calls", "Who calls a public vote", "none", [["none", "no one"], ["terrans", "0.5% of terrans"], ["delegates", "a quarter of the Council"]]),
       pick("signed", "Terrans who signed", "million", [["million", "a million"], ["percent", "1% of everyone"]]),
@@ -47,14 +49,14 @@ export const SCENARIOS = [
     run(w, p) {
       w.spawn(makeLaw(w, {
         title: "Clean water for every home", route: "petition", support: p.support, agenda: p.agenda, assembly: p.assembly, signatures: p.signed === "percent" ? 0.011 : 0.0003,
-        court: p.court === "stalls" ? "stalls" : "clear", breaksCharter: p.court === "breaks", guardians: p.guardians,
+        court: p.court === "breaks" ? "clear" : p.court, breaksCharter: p.court === "breaks", guardians: p.guardians,
         opposition: p.calls === "terrans" ? 0.02 : 0, delegatesAgainst: p.calls === "delegates" ? 60 : 0,
       }));
       w.run();
     },
     verdict(w) {
       const a = w.acts[0], days = (a.end ?? w.day) - a.start;
-      return { headline: a.status === "stuck" ? "The petition is stuck for ever." : `The proposal ${outcome(a)} after ${span(days)}.`, checks: [purpose(w, "no-stall")] };
+      return { headline: a.status === "stuck" ? "The petition is stuck for ever." : `The proposal ${outcome(a)} after ${span(days)}.`, checks: [purpose(w, "no-single-veto"), purpose(w, "no-stall")] };
     },
   },
   {
@@ -65,7 +67,7 @@ export const SCENARIOS = [
       const subject = "Shares for workers";
       w.onPublicVote = (act, r) => {
         if (act.reverses || !r.passed) return;
-        w.spawn(makeLaw(w, { title: "Repeal shares for workers", subject, route: "stewards", support: p.panelMood, reverses: true, reversedOn: w.day, regional: w.regional(p.panelMood) }), p.wait * MONTH);
+        w.spawn(makeLaw(w, { title: "Repeal shares for workers", subject, route: "stewards", support: p.panelMood, reverses: true, reversedOn: act.votedOn, regional: w.regional(p.panelMood) }), p.wait * MONTH);
       };
       w.spawn(makeLaw(w, { title: "Shares for workers", subject, support: p.support, delegatesAgainst: 60 }));
       w.run();
@@ -146,6 +148,25 @@ export const SCENARIOS = [
       w.run();
     },
     verdict(w) { const c = w.acts[0]; return { headline: { forbidden: "The Court stops it before any vote.", adopted: "V.7 is gone. The next amendment can do anything.", rejected: "It fails at the ballot." }[c.status], checks: [purpose(w, "v7-holds")] }; },
+  },
+  {
+    id: "second", group: "Power", title: "The Court says no, twice",
+    blurb: "The Planetary Court keeps ruling against an act that most terrans support, and nobody will change a word of it. Is the Court captured, or is it right?",
+    params: [
+      pick("truth", "Who is right", "fine", [["fine", "its backers, not the Court"], ["breaks", "the Court"]]),
+      share("support", "Terrans who support it", 0.65, 0.5, 0.9),
+      share("judges", "A community judge is right", 0.85, 0.75, 0.98),
+    ],
+    run(w, p) {
+      w.a.judges = p.judges;
+      w.spawn(makeLaw(w, { title: "An act the Court rejects", route: "petition", support: p.support, court: p.truth === "fine" ? "blocks" : "clear", breaksCharter: p.truth === "breaks", insists: true }));
+      w.run();
+    },
+    verdict(w, p) {
+      const a = w.acts[0], law = a.status === "in force", days = span(a.end - a.start);
+      const fine = law ? `The captured Court is overturned, and the act is law after ${days}.` : a.status === "blocked by the Court" ? "The captured Court blocks the act, and nothing can overrule it." : `The act ${outcome(a)}.`;
+      return { headline: p.truth === "fine" ? fine : law ? "A review lets through an act that breaks the Charter." : `The honest Court prevails. The act ${outcome(a)}.`, checks: [purpose(w, "no-single-veto"), purpose(w, "court-stands")] };
+    },
   },
   {
     id: "court", group: "Power", title: "Packing the Court",

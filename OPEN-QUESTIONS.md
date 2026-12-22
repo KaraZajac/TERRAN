@@ -1,6 +1,6 @@
 # Open questions for the next draft
 
-*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 21 December 2026 for the fourth and fifth · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
+*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 21 December 2026 for the fourth, fifth and sixth · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
 
 The draft's five open questions now have evidence and options behind them. The research also turned up a short list of fixes and credits, where the text contradicts itself, its sources, or the precedents it credits. And it raised about seventy narrower questions, listed by Part.
 
@@ -231,7 +231,7 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 ### Part VIII
 
 - [x] What share of terrans, over what period and across how many regions, sends a proposal to an assembly? ([deliberation](research/deliberation.md)) *Settled: VIII.1, with twelve months to gather signatures.*
-- [ ] Keep the original proposal on the ballot beside the assembly's version, with a tie-break question, as Switzerland does? ([deliberation](research/deliberation.md))
+- [x] Keep the original proposal on the ballot beside the assembly's version, with a tie-break question, as Switzerland does? ([deliberation](research/deliberation.md)) *Settled in the sixth draft: yes, unless a petition's sponsors accept the assembly's draft (3.10).*
 - [x] Who checks proposals against the Seven Principles before a vote, and can the Court void a result? ([deliberation](research/deliberation.md)) *Settled: the Court checks each act before its vote (VIII.4), and in the fourth draft it may strike down any act that breaks the Charter (7.1).*
 - [x] Set the assembly's size, the traits it matches, a published selection algorithm and audits. Should regional assemblies feed a global one? ([deliberation](research/deliberation.md)) *Settled: VIII.3 and VIII.15. The draft doesn't nest regional assemblies.*
 - [x] Stewards: how long is the term, is re-election allowed, how is a Steward removed, and why a direct election? ([deliberation](research/deliberation.md)) *Settled: VIII.7.*
@@ -282,9 +282,14 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [x] Should leaving take a vote of the people, as joining now does (9.1 and 9.5)? *Settled in the fifth draft: a community, city or nation leaves by a free vote of its people and a year's notice.*
 - [ ] May a community that leaves after stage three raise an army? 9.8 holds it only to the ban on weapons of mass destruction.
 - [x] After stage three, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count? *Settled in the fifth draft: only terrans who have joined ever count (9.9).*
-- [ ] How can a captured majority of the Planetary Court be removed? Only two-thirds of the other judges can remove one (7.2). Meanwhile it can block any law by ruling against it every time. The [simulator](simulator/RESULTS.md#can-one-captured-body-stop-a-law-that-65-of-terrans-want) tests one answer: after two rulings against the same act, judges drawn by lot from the community courts decide.
-- [ ] What if a captured assembly rejects a petition that most terrans want? Short of 1% of signatures, that is the end of it (3.1), so the deadlines in 3.3 stop only an assembly that stalls. The [simulator](simulator/RESULTS.md#can-one-captured-body-stop-a-law-that-65-of-terrans-want) tests one answer: a rejected petition goes to a deciding panel as its backers wrote it.
-- [ ] How many terrans must join before the founding? At 100,000 the first bodies can't be filled at full size; a simulation puts the need near 200,000 (9.11).
+- [ ] How can a captured majority of the Planetary Court be removed? Only two-thirds of the other judges can remove one (7.2). *In part: since the sixth draft it can't block a law for good, because community judges drawn by lot may overturn it after two rulings against the same act (7.12). It can still block a change to the Articles or the Foundations, by ruling that V.7 or the Foundations forbid it, and it still decides every other case.*
+- [x] What if a captured assembly rejects a petition that most terrans want? *Settled in the sixth draft: the petition goes on without it (3.10).*
+- [x] How many terrans must join before the founding? *Set at 200,000 in the sixth draft (9.11).*
+- [ ] Is two-thirds of the community judges the right bar for overturning the Court (7.12)? The [simulator](simulator/RESULTS.md#can-the-second-opinion-be-abused) shows the trade: a lower bar frees more laws from a captured Court, and lets more bad ones past an honest one.
+- [ ] Should Principle VII name the review in 7.12? It lets only the Planetary Court set a law aside under Principle II, so a captured Court could claim that an Article can't touch such a ruling. One phrase would settle it: "Only the Planetary Court, subject to Article 7.12, may apply this rule".
+- [ ] What if the Statistics Office never announces that half, or nine in ten, have joined? Stages two and three wait on it, with no deadline and no default (9.3, 9.4).
+- [ ] Can an assembly starve a law that began as a petition it opposed? It can call in every rule made under the act, and none takes effect unless the assembly approves it (5.3).
+- [ ] Should the founding's members be spread out? 200,000 terrans in ten countries could be 199,991 in one and one in each of the others (9.11).
 
 ### From the research of 9 October: dropped or unanswered
 

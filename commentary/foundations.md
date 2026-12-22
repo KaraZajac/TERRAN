@@ -1,6 +1,6 @@
 # Commentary on the Foundations
 
-*Not binding. Why the Foundations say what they say, with the evidence behind them · drafted by Claude from the research notes, 12 October 2026, and updated 21 December 2026 for the fourth and fifth drafts · where this reading and Kara's intent differ, hers governs*
+*Not binding. Why the Foundations say what they say, with the evidence behind them · drafted by Claude from the research notes, 12 October 2026, and updated 21 December 2026 for the fourth, fifth and sixth drafts · where this reading and Kara's intent differ, hers governs*
 
 The research notes and thoughts cite the second working draft's numbering, in which Part IV here was Part VI and Part V was Part XI; the [changelog](../CHANGELOG.md#third-working-draft--12-october-2026) maps the rest.
 

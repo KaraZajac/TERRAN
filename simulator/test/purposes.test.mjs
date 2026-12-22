@@ -13,19 +13,19 @@ function anySettings(s, rand) {
 }
 
 for (const s of SCENARIOS) {
-  test(`the fifth draft keeps its purposes in “${s.title}”, whatever the settings`, () => {
+  test(`the sixth draft keeps its purposes in “${s.title}”, whatever the settings`, () => {
     const rand = rng(s.title.length * 7919);
     for (let i = 0; i < 150; i++) {
       const settings = anySettings(s, rand), seed = 1 + Math.floor(rand() * 1e6);
-      const { world } = play(NUMBERS, s.id, settings, { draft: 5, seed });
+      const { world } = play(NUMBERS, s.id, settings, { draft: 6, seed });
       assert.deepEqual(world.breaches, [], `with ${JSON.stringify(settings)} and seed ${seed}`);
       for (let k = 1; k < world.log.length; k++) assert.ok(world.log[k].day >= world.log[k - 1].day, "the log runs forward in time");
     }
   });
 }
 
-test("thirty-year histories full of bad faith never defeat a purpose in the fifth draft", () => {
-  const { failed } = manyHistories(NUMBERS, { draft: 5, runs: 25, hostility: 0.5 });
+test("thirty-year histories full of bad faith never defeat a purpose in the sixth draft", () => {
+  const { failed } = manyHistories(NUMBERS, { draft: 6, runs: 25, hostility: 0.5 });
   assert.deepEqual(Object.entries(failed).filter(([, v]) => v > 0), []);
 });
 

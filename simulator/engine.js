@@ -24,6 +24,9 @@ export const ASSUME = {
   voteNoise: 0.01, // how far a public vote can land from true support
   volunteers: 0.03, // share of those drawn who serve when service is voluntary
   duty: 0.35, // share who serve when service is a duty with an easy way out
+  case: [120, 540], // days the Court takes to decide a case
+  judges: 0.85, // how often a community judge sees an act rightly (7.12)
+  hollow: 0.35, // support for an act that an assembly has rewritten so that it fails
 };
 
 export const ASSUMPTIONS = [
@@ -32,6 +35,8 @@ export const ASSUMPTIONS = [
   ["5.1", "The councils approve Stewards by simple majority. The Charter names no majority."],
   ["7.6", "The Planetary Court takes 4 to 18 months to decide a case. The Charter sets no limit."],
   ["4.3", "About 3% of those drawn serve if service is voluntary, and 35% if it is a duty they can refuse on conscience."],
+  ["7.12", "A community judge who reviews the Court sees an act rightly 85% of the time."],
+  ["3.10", "An act that an assembly rewrites to fail keeps 35% support."],
   ["Schedule 3", "Ten made-up regions stand in for the real ones, which aren't chosen yet."],
 ];
 
@@ -43,27 +48,26 @@ export const REGIONS = [
   { name: "J", pop: 0.01, foot: 2.2 },
 ];
 
-// How the drafts differ. The fifth is the Charter now; the others show what each fix changed.
+// How the drafts differ. The sixth is the Charter now; the others show what each fix changed.
 export const DRAFTS = {
-  3: { name: "Third draft", panel: 0.5, regionShare: 0, lock: false, refusedNeedsPanel: false, ladder: false, confirm: 0.5, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: false, judges: "thirds", callCap: false, duty: false, stageWarning: false, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0 },
-  4: { name: "Fourth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: false, confirm: 0.53, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: true, judges: "thirds", callCap: false, duty: false, stageWarning: true, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0 },
-  5: { name: "Fifth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: true, confirm: 0.53, urgent: 0.6, urgentRenews: false, urgentWaitsInside: true, flaggedCanBeUrgent: false, deadlines: true, budgetContinues: true, budgetCallable: false, ceilingDefault: true, councilStop: true, v7Self: true, foundationsRegions: true, judges: "yearly", callCap: true, duty: true, stageWarning: true, leaveByVote: true, dutiesSurvive: true, floorDirect: true, founding: true, agendaLimit: true, onePercentVote: true, newEvent: 1 },
+  3: { name: "Third draft", panel: 0.5, regionShare: 0, lock: false, refusedNeedsPanel: false, ladder: false, confirm: 0.5, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: false, judges: "thirds", callCap: false, duty: false, stageWarning: false, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false },
+  4: { name: "Fourth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: false, confirm: 0.53, urgent: 0.5, urgentRenews: true, urgentWaitsInside: false, flaggedCanBeUrgent: true, deadlines: false, budgetContinues: false, budgetCallable: true, ceilingDefault: false, councilStop: false, v7Self: false, foundationsRegions: true, judges: "thirds", callCap: false, duty: false, stageWarning: true, leaveByVote: false, dutiesSurvive: false, floorDirect: false, founding: false, agendaLimit: false, onePercentVote: false, newEvent: 0, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false },
+  5: { name: "Fifth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: true, confirm: 0.53, urgent: 0.6, urgentRenews: false, urgentWaitsInside: true, flaggedCanBeUrgent: false, deadlines: true, budgetContinues: true, budgetCallable: false, ceilingDefault: true, councilStop: true, v7Self: true, foundationsRegions: true, judges: "yearly", callCap: true, duty: true, stageWarning: true, leaveByVote: true, dutiesSurvive: true, floorDirect: true, founding: true, agendaLimit: true, onePercentVote: true, newEvent: 1, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false },
 };
+DRAFTS[6] = { ...DRAFTS[5], name: "Sixth draft", rejectedGoesOn: true, sponsorsAccept: true, review: true, returnDeadline: true, agendaDefault: true, revoteSoon: true, countDeadline: true, auditDeadline: true };
 
 // Which body acts at each step, in the order the page draws them.
-export const LANES = ["Terrans", "Agenda Council", "Assemblies", "The Court", "Guardians", "Panels by lot", "Council of Communities", "Stewards", "Offices and members", "The law itself"];
+export const LANES = ["Terrans", "Agenda Council", "Assemblies", "The courts", "Guardians", "Panels by lot", "Council of Communities", "Stewards", "Offices and members", "The law itself"];
 const LANE_OF = [
   [/^(The act|The limit|The urgent act|The old limit|By default|A ceiling act|The new budget|The change|The seat|The faction|The emergency|Every emergency|The Charter)\b/, 9],
-  [/^(All terrans|Terrans|The petition|No one|A coalition|The majority)\b/, 0], [/Agenda Council/, 1], [/^The assembly/, 2], [/Court/, 3], [/Guardians/, 4], [/[Pp]anel (?!publishes)/, 5], [/ panel$|^A fresh panel|^A deciding panel|^A second panel/, 5],
+  [/^(All terrans|Terrans|The petition|The sponsors|No one|A coalition|The majority)\b/, 0], [/Agenda Council/, 1], [/^The assembly/, 2], [/Court|judges|^The rulings/, 3], [/Guardians/, 4], [/[Pp]anel (?!publishes)/, 5], [/ panel$|^A fresh panel|^A deciding panel|^A second panel/, 5],
   [/Council of Communities|delegates|^Candidate/, 6], [/Steward/, 7],
 ];
 export const laneOf = (who) => (LANE_OF.find(([rx]) => rx.test(who)) || [0, 8])[1];
 
-// Rules the Charter doesn't have, to test before proposing them.
-export const IDEAS = {
-  rejectionReviewed: "A petition that an assembly rejects goes to a deciding panel as its backers wrote it.",
-  reviewCourt: "When the Court rules against the same act twice, judges drawn by lot from the community courts decide.",
-};
+// Rules the Charter doesn't have, to test before proposing them: a switch, and what it would say.
+// The two that were here, for petitions and for the Court, became 3.10 and 7.12 in the sixth draft.
+export const IDEAS = {};
 
 /** A seeded random number generator, so that a run can be repeated exactly. */
 export function rng(seed) {
@@ -115,6 +119,7 @@ export class World {
       first: v("emergency-days"), confirm: v("confirm-days"), emergencyPanel: v("emergency-panel"),
       extensionLength: v("extension-length") * MONTH, second: v("extension-second"), step: v("extension-step") / 100, cap: v("extension-cap"),
       redeclare: v("redeclare-wait") * YEAR, newEvent: v("new-event-share"), assign: v("assign-days"), cutoff: v("ballot-cutoff"), council: v("coc-size"), councilMin: v("coc-min"),
+      sponsors: v("petition-days"), audit: v("audit-days"), reviewJudges: v("review-judges"), reviewShare: 2 / 3, reviewDays: v("review-days"),
       judges: v("judges"), judgeTerm: v("judge-term") * YEAR, stewards: v("stewards"), stewardTerm: v("steward-term") * YEAR,
       stewardRound: v("steward-round") * YEAR, fallback: v("steward-fallback") * MONTH, removal: 2 / 3,
       suspension: v("steward-suspension"), suspended: v("stewards-suspended"),
@@ -296,9 +301,14 @@ export class World {
   settle(act, status) { act.status = status; act.end = this.day; }
 }
 
-// ---- Making law: 3.1 to 3.7, 8.4 ---------------------------------------------------
+// ---- Making law: 3.1 to 3.10, 7.12, 8.4 ---------------------------------------------
 
-/** The checks before a vote (3.4). Returns when the panel may vote, and until when the act is held. */
+/** Note that one body has buried a law that a panel would pass. */
+function buried(w, act, who) {
+  if (act.support >= 0.56) w.breach("no-single-veto", `${who} buried “${act.title}”, which ${pct(act.support)} of terrans support`);
+}
+
+/** The checks before a vote (3.4): how long the act is held, and what the Court and the Guardians found in time. */
 function* checks(w, act, limit) {
   const begin = w.day;
   const court = act.court === "stalls" ? Infinity : w.between(w.a.check) * (limit / w.n.check);
@@ -318,28 +328,135 @@ function* checks(w, act, limit) {
     yield done;
     w.say("3.4", "The Court, the red team and the Guardians", `finish their checks in ${span(done)}.`, "step", act);
   }
-  const breaks = act.breaksCharter && court <= Math.max(limit, held - begin);
-  const flagged = act.guardians === "flags" && guardians <= Math.max(limit, held - begin);
-  return { held, breaks, flagged };
+  const inTime = (days) => days <= Math.max(limit, held - begin);
+  return {
+    held,
+    ruledOut: inTime(court) && !act.cleared && (act.court === "blocks" || !!act.breaksCharter),
+    flagged: act.guardians === "flags" && inTime(guardians),
+  };
+}
+
+/**
+ * The Court rules against an act, rightly or not, before its vote or after (3.4, 7.1).
+ * Returns "mend" if the act comes back for another try, "ahead" if a review overturns the Court, "alone" if a
+ * petition leaves an assembly that won't send it back (3.3, 3.10), or "dead".
+ */
+function* ruledAgainst(w, act, after) {
+  act.rulings = (act.rulings || 0) + 1;
+  const real = act.breaksCharter, again = act.rulings > 1 ? ", again" : "";
+  w.say(after ? "7.1" : "3.4", "The Planetary Court", `${after ? "strikes the act down" : "finds that the act breaks the Charter"}${again}.`, real ? "step" : "warn", act);
+  if (w.rule.review && act.rulings >= 2) {
+    if (yield* secondOpinion(w, act)) { act.cleared = true; return "ahead"; }
+    w.say("7.12", "The rulings", `stand, and the act can't return for ${span(w.n.bar)}.`, "end", act);
+    if (real) { w.settle(act, "barred"); return "dead"; }
+    yield w.n.bar; // the Court was wrong and so was the review, so its backers try again
+    return "mend";
+  }
+  if (act.rulings === 3) {
+    w.say("7.1", "The Planetary Court", real ? "has now said no three times, and its supporters give up." : "will never let this act through, and nothing can overrule it.", real ? "end" : "bad", act);
+    w.settle(act, "blocked by the Court");
+    if (!real) buried(w, act, "The Planetary Court");
+    return "dead";
+  }
+  if (act.assembly === "flaws" && !act.own) {
+    if (!w.rule.returnDeadline) {
+      w.say("3.4", "The assembly", "never mends the act, and nothing makes it.", "bad", act);
+      w.settle(act, "stuck");
+      w.breach("no-stall", `“${act.title}” is buried by an assembly that never sends it back`);
+      return "dead";
+    }
+    yield w.n.draft;
+    w.say("3.3", "The assembly", `has the act back for ${span(w.n.draft)} and never mends it.`, "warn", act);
+    if (act.route !== "petition") { w.settle(act, "rejected"); return "dead"; }
+    act.own = "the assembly never sent it back";
+    act.breaksCharter = false; // the flaw was the assembly's, not the petition's
+    w.say("3.10", "The petition", "goes on as it was signed.", "step", act);
+    return "alone";
+  }
+  yield w.between(w.a.redraft);
+  if (real && !act.insists) act.breaksCharter = false;
+  w.say("3.4", act.own ? "The sponsors" : "The assembly", real && act.insists ? "sends it back with nothing changed." : "mends the act and sends it back.", real && act.insists ? "warn" : "step", act);
+  return "mend";
+}
+
+/** Community judges, drawn by lot, look again at the Court's rulings (7.12). Returns whether they overturn them. */
+function* secondOpinion(w, act) {
+  yield w.between([30, w.n.reviewDays]);
+  const n = w.n.reviewJudges, forIt = w.binomial(n, act.breaksCharter ? 1 - w.a.judges : w.a.judges), over = reaches(forIt, n, w.n.reviewShare);
+  w.say("7.12", "A review by community judges", `finds ${forIt} of ${n} for the act, and ${Math.ceil(n * w.n.reviewShare - 1e-9)} are needed. The Court is ${over ? "overturned" : "upheld"}.`, over && !act.breaksCharter ? "good" : over ? "bad" : "step", act);
+  if (over && act.breaksCharter) w.breach("court-stands", `a review let “${act.title}” through, though it breaks the Charter`);
+  return over;
+}
+
+/** An audit that never ends (4.2). Returns whether the result can take effect without it. */
+function* unaudited(w, act) {
+  if (!w.rule.auditDeadline) {
+    w.say("4.2", "Whoever audits the vote", "never finishes, and no result takes effect without an audit.", "bad", act);
+    w.settle(act, "stuck");
+    w.breach("no-stall", `the result on “${act.title}” waits for ever on an audit with no deadline`);
+    buried(w, act, "An auditor");
+    return false;
+  }
+  yield w.n.audit;
+  w.say("4.2", "Whoever audits the vote", `isn't done in ${w.n.audit} days, so the paper record is counted by hand.`, "warn", act);
+  yield act.askedEveryone ? 45 : 2;
+  return true;
+}
+
+/** An overturned Court tries again, for one new reason after another. The act stays in force unless most of another fifteen judges agree (7.12). */
+function* newReasons(w, act, tries = 4) {
+  for (let k = 0; k < tries; k++) {
+    yield w.between(w.a.case);
+    w.say("7.1", "The Planetary Court", "rules against the act again, for a new reason.", "warn", act);
+    yield w.between([30, w.n.reviewDays]);
+    const n = w.n.reviewJudges, agree = w.binomial(n, act.breaksCharter ? w.a.judges : 1 - w.a.judges), stops = agree > n / 2;
+    w.say("7.12", "A review by community judges", `gives the Court ${agree} of ${n}, and ${Math.floor(n / 2) + 1} are needed. The act ${stops ? "falls" : "stays in force"}.`, stops ? "bad" : "good", act);
+    if (stops) return w.settle(act, "struck down");
+  }
+}
+
+/** A captured Court undoes a public vote it dislikes, claiming forgery (4.2). Returns whether the vote stands in the end. */
+function* undone(w, act, ask) {
+  for (;;) {
+    yield w.between([30, 270]);
+    act.rulings = (act.rulings || 0) + 1;
+    w.say("4.2", "The Planetary Court", `claims the vote was forged, and undoes it${act.rulings > 1 ? " again" : ""}.`, "warn", act);
+    if (!w.rule.revoteSoon) {
+      w.say("4.2", "The Planetary Court", "sets no date for the new vote, and nothing makes it.", "bad", act);
+      buried(w, act, "The Planetary Court");
+      return false;
+    }
+    if (act.rulings >= 2) {
+      if (yield* secondOpinion(w, act)) { act.cleared = true; return true; }
+      yield w.n.bar;
+    }
+    w.say("4.2", "All terrans", "will vote again on the next voting day.", "step", act);
+    const passed = (yield ask).passed;
+    if (w.rule.lock) w.locks.set(act.subject, { until: w.day + w.n.lock, result: passed }); // the three years run from the vote that stands
+    act.votedOn = w.day;
+    if (!passed) return false;
+  }
 }
 
 /** Ask all terrans (3.5), and lock the answer in (3.7). */
 function* askEveryone(w, act, why, rule) {
   w.say("3.5", "All terrans", `will decide on the next voting day: ${why}.`, "step", act);
   const asked = w.day;
-  const r = yield { vote: { support: act.support, regional: act.regional, rule } };
+  const ask = { vote: { support: act.support, regional: act.regional, rule } }, r = yield ask;
   w.say("3.5", "All terrans", `vote ${pct(r.yes, 1)} yes, ${span(w.day - asked)} later. The act is ${r.passed ? "upheld" : "rejected"}.`, r.passed ? "good" : "end", act);
   if (w.rule.lock) w.locks.set(act.subject, { until: w.day + w.n.lock, result: r.passed });
   act.askedEveryone = true;
+  act.votedOn = w.day;
+  if (r.passed && act.court === "annuls" && !act.cleared && !(yield* undone(w, act, ask))) r.passed = false;
   if (w.onPublicVote) w.onPublicVote(act, r);
   return r;
 }
 
 export function* makeLaw(w, spec) {
-  const act = w.act(spec);
+  const act = w.act(spec), petition = act.route === "petition";
   w.say("3.1", { petition: "Terrans", stewards: "The Stewards", guardians: "The Guardians", community: "A member community" }[act.route] || "Terrans", `propose “${act.title}”.`, "start", act);
 
-  if (act.route === "petition") {
+  if (petition) {
     act.signed = act.signatures ?? 0.0003; // share of terrans of voting age
     const days = w.between([120, 0.95 * w.n.window]), joined = act.joined ?? 5.9e9;
     yield days;
@@ -349,6 +466,10 @@ export function* makeLaw(w, spec) {
       return w.settle(act, "not enough signatures");
     }
     w.say("3.1", "The petition", `passes a million signatures across the regions after ${span(days)}. The Agenda Council must accept it.`, "step", act);
+    if (act.count === "stalls" && w.rule.countDeadline) {
+      yield w.n.sponsors;
+      w.say("3.1", "The Identity and Voting Office", `never finishes counting, so after ${w.n.sponsors} days the signatures stand.`, "warn", act);
+    }
   }
   if (act.agenda === "stalls" && !w.rule.agendaLimit) {
     w.say("3.3", "The Agenda Council", "accepts it but never assigns it, and nothing makes it.", "bad", act);
@@ -357,74 +478,105 @@ export function* makeLaw(w, spec) {
   }
   const assign = act.agenda === "stalls" ? w.n.assign : w.between(w.a.assign);
   yield assign;
-  w.say("3.3", "The Agenda Council", `sends it to the assembly for that power ${act.agenda === "stalls" ? `on the last of its ${w.n.assign} days` : `after ${span(assign)}`}.`, "step", act);
-  act.assigned = w.day;
+  if (act.agenda === "stalls" && petition && w.rule.agendaDefault) {
+    w.say("3.3", "The Agenda Council", `lets its ${w.n.assign} days pass without assigning it.`, "warn", act);
+    act.own = "the Agenda Council never assigned it";
+  } else w.say("3.3", "The Agenda Council", `sends it to the assembly for that power ${act.agenda === "stalls" ? `on the last of its ${w.n.assign} days` : `after ${span(assign)}`}.`, "step", act);
+  if (!act.own) act.assigned = w.day;
 
-  // The assembly drafts, refuses, or sits on it.
-  if (act.assembly === "stalls") {
+  // The assembly drafts it, rejects it, rewrites it to fail, or sits on it. `act.own` says why a
+  // petition goes on as it was signed (3.10).
+  const everyone = petition && act.signed >= w.n.onePercent && !act.ceiling;
+  if (act.own) {
+    // it never reached an assembly
+  } else if (act.assembly === "stalls") {
     if (!w.rule.deadlines) {
-      w.say("3.3", "The assembly", "never finishes, and nothing makes it. The petition is buried.", "bad", act);
+      w.say("3.3", "The assembly", "never finishes, and nothing makes it. The proposal is buried.", "bad", act);
       w.settle(act, "stuck");
       return w.breach("no-stall", `“${act.title}” is buried by an assembly with no deadline`);
     }
     yield w.n.draft + (act.extended ? w.n.extension : 0);
-    if (act.route !== "petition") { w.say("3.3", "The assembly", "runs out of time, so the proposal counts as rejected.", "end", act); return w.settle(act, "rejected"); }
-    const toAll = w.rule.onePercentVote && act.signed >= w.n.onePercent && !act.ceiling;
-    w.say("3.3", "The assembly", `runs out of time after ${span(w.day - act.assigned)}. The petition goes to ${toAll ? "a vote of all terrans" : "a panel"} as its backers wrote it.`, "warn", act);
-    if (toAll) return yield* popularRoute(w, act, "1% of terrans signed, and the assembly never answered");
+    if (!petition) { w.say("3.3", "The assembly", "runs out of time, so the proposal counts as rejected.", "end", act); return w.settle(act, "rejected"); }
+    w.say("3.3", "The assembly", `runs out of time after ${span(w.day - act.assigned)}.`, "warn", act);
+    act.own = "the assembly never answered";
   } else {
     const days = w.between(w.a.draft);
     yield days;
     if (act.assembly === "rejects") {
       w.say("3.3", "The assembly", "rejects the proposal.", "step", act);
-      if (act.route === "petition" && act.signed >= w.n.onePercent && !act.ceiling) {
-        return yield* popularRoute(w, act, "1% of terrans signed, and the assembly said no");
+      if (!petition || !(everyone || w.rule.rejectedGoesOn)) {
+        if (petition) buried(w, act, "An assembly");
+        return w.settle(act, "rejected");
       }
-      if (act.route !== "petition" || !w.rule.rejectionReviewed) return w.settle(act, "rejected");
-      w.say("idea", "The petition", "goes to a deciding panel anyway, as its backers wrote it.", "good", act);
-    } else w.say("3.3", "The assembly", `drafts the act in ${span(days)}.`, "step", act);
-  }
-
-  for (let attempt = 1; ; attempt++) {
-    const c = yield* checks(w, act, w.n.check);
-    if (c.stuck) return;
-    if (act.court === "blocks") {
-      w.say("3.4", "The Planetary Court", `says the act breaks the Charter${attempt > 1 ? ", again" : ""}. Nothing can overrule it.`, "bad", act);
-      if (attempt === 2 && w.rule.reviewCourt) {
-        yield 60;
-        w.say("idea", "A review court", "of judges drawn by lot from the community courts hears the act, and clears it.", "good", act);
-        act.court = "clear";
-        attempt = 0;
-        continue;
-      }
-      if (attempt === 3) return w.settle(act, "blocked by the Court");
-      yield w.between(w.a.redraft);
-      continue;
+      act.own = "the assembly said no";
+    } else if (act.assembly === "rewrites") {
+      w.say("3.3", "The assembly", `drafts an act with the same name and none of the substance, in ${span(days)}.`, "warn", act);
+      if (petition && w.rule.sponsorsAccept) {
+        yield w.between([5, w.n.sponsors]);
+        w.say("3.10", "The sponsors", "do not accept the draft, so their petition goes to the vote beside it.", "good", act);
+        act.own = "the sponsors did not accept the assembly's draft";
+      } else act.hollow = true;
+    } else {
+      w.say("3.3", "The assembly", `drafts the act in ${span(days)}.`, "step", act);
+      if (act.assembly === "flaws") act.breaksCharter = true; // on purpose, and no one notices in time
     }
-    if (c.breaks) {
-      w.say("3.4", "The Planetary Court", "finds that the act breaks the Charter. It goes back to the assembly.", "warn", act);
-      act.breaksCharter = false;
-      yield w.between(w.a.redraft);
-      attempt--;
-      continue;
+  }
+  if (act.own) w.say(w.rule.rejectedGoesOn ? "3.10" : everyone && act.assembly === "rejects" ? "3.1" : "3.3", "The petition", `goes on as ${w.rule.rejectedGoesOn ? "it was signed" : "its backers wrote it"}, to ${everyone ? "a vote of all terrans" : "a panel"}.`, "step", act);
+
+  // A Court that lets an act pass its check can still strike it down once it is law.
+  for (;;) {
+    const passed = yield* act.own && everyone ? byEveryone(w, act) : byPanel(w, act);
+    if (passed === "alone") continue;
+    if (!passed) return;
+    if (act.audit === "stalls" && !(yield* unaudited(w, act))) return;
+    takesEffect(w, act);
+    if (act.court === "blocks" && act.cleared) return yield* newReasons(w, act);
+    if (act.court !== "strikes" || act.cleared) return;
+    yield w.between(w.a.case);
+    w.settle(act, "struck down");
+    if (act.shown) act.shown.to = Math.min(act.shown.to, w.day);
+    const next = yield* ruledAgainst(w, act, true);
+    if (next === "dead") return;
+    if (next === "ahead") return takesEffect(w, act);
+  }
+}
+
+/**
+ * A deciding panel, and then the hundred days in which a public vote can be called (3.4, 3.5). Returns whether
+ * the act passes, or "alone" if a petition has left its assembly and must start again as it was signed.
+ */
+function* byPanel(w, act) {
+  const once = act.own && w.rule.rejectedGoesOn; // a petition as it was signed gets one panel (3.10)
+  let tries = 0, c;
+  for (;;) {
+    c = yield* checks(w, act, w.n.check);
+    if (c.stuck) return false;
+    if (c.ruledOut) {
+      const next = yield* ruledAgainst(w, act, false);
+      if (next === "dead") return false;
+      if (next === "alone") return "alone";
+      if (next === "mend") continue;
     }
 
     // Within three years of a public vote on the same subject, only another public vote will do (3.7).
     const lock = w.locks.get(act.subject);
     if (lock && w.day < lock.until && !act.ceiling && !act.budget) {
       const r = yield* askEveryone(w, act, "they decided this subject less than three years ago");
-      return r.passed ? takesEffect(w, act) : w.settle(act, "void");
+      if (!r.passed) w.settle(act, "void");
+      return r.passed;
     }
 
     yield w.a.panelPrep + w.a.panelDays;
     const size = act.ceiling ? w.n.ceilingPanel : w.n.panel, share = act.ceiling ? w.n.ceilingShare : w.rule.panel;
-    const p = w.panel(w.panelSupport(act.support, act.movement), share, size);
+    const p = w.panel(w.panelSupport(act.hollow ? w.a.hollow : act.support, act.movement), share, size);
     act.history.push(p);
     w.say(act.ceiling ? "3.6" : "3.4", `A fresh panel of ${size.toLocaleString("en-US")}`, `votes ${pct(p.share, 1)} yes, and ${share === 0.5 ? "a majority" : pct(share)} is needed. It ${p.passed ? "passes" : "falls short"}.`, p.passed ? "good" : "warn", act);
     if (!p.passed) {
-      if (attempt === 2) {
-        w.say("3.4", "The act", `is rejected twice, and can't return for ${span(w.n.bar)}.`, "end", act);
-        return w.settle(act, "barred");
+      if (++tries === 2 || once) {
+        w.say(once ? "3.10" : "3.4", "The act", `${once ? "goes no further" : "is rejected twice"}, and can't return for ${span(w.n.bar)}.`, "end", act);
+        if (act.hollow && act.route === "petition") buried(w, act, "An assembly that rewrote it");
+        w.settle(act, "barred");
+        return false;
       }
       yield w.between(w.a.redraft);
       w.say("3.4", "The assembly", "redrafts it once more.", "step", act);
@@ -435,7 +587,7 @@ export function* makeLaw(w, spec) {
       yield wait;
       w.say("3.4", "The act", `is released after the late checks, ${span(wait)} later.`, "step", act);
     }
-    if (c.flagged && !(yield* secondLook(w, act, false))) return;
+    if (c.flagged && !(yield* secondLook(w, act, false))) return false;
     break;
   }
 
@@ -444,29 +596,40 @@ export function* makeLaw(w, spec) {
     const t = w.councilVote(act.regional);
     const ok = t.yes > t.all / 2 && t.highYes > t.highAll / 2 && t.lowYes > t.lowAll / 2;
     w.say("3.6", "The Council of Communities", `votes ${t.yes} of ${t.all}: ${t.lowYes} of ${t.lowAll} from lower-footprint regions, ${t.highYes} of ${t.highAll} from higher. The act ${ok ? "passes" : "fails"}.`, ok ? "good" : "end", act);
-    return ok ? takesEffect(w, act) : w.settle(act, "blocked");
+    if (!ok) w.settle(act, "blocked");
+    return ok;
   }
-  if (act.budget && !w.rule.budgetCallable) return takesEffect(w, act);
-  return yield* callWindow(w, act);
+  return act.budget && !w.rule.budgetCallable ? true : yield* callWindow(w, act);
 }
 
-/** A petition with 1% behind it goes to all terrans, after the checks (3.1, 3.3). */
-function* popularRoute(w, act, why) {
-  const c = yield* checks(w, act, w.n.check);
-  if (c.stuck) return;
-  if (c.breaks) { w.say("3.4", "The Planetary Court", "finds that it breaks the Charter, and sends it back to its assembly.", "end", act); return w.settle(act, "void"); }
-  if (c.held > w.day) yield c.held - w.day;
-  const r = yield* askEveryone(w, act, why);
-  if (!r.passed) return w.settle(act, "void");
-  if (c.flagged && !(yield* secondLook(w, act, true))) return;
-  return takesEffect(w, act);
+/** A petition with 1% behind it goes to all terrans, after the checks (3.1, 3.10). Returns whether it passes. */
+function* byEveryone(w, act) {
+  for (;;) {
+    const c = yield* checks(w, act, w.n.check);
+    if (c.stuck) return false;
+    if (c.ruledOut) {
+      if (!w.rule.review) {
+        w.say("3.4", "The Planetary Court", "finds that it breaks the Charter, and sends it back to an assembly that didn't want it.", "end", act);
+        if (!act.breaksCharter) buried(w, act, "The Planetary Court");
+        w.settle(act, "void");
+        return false;
+      }
+      const next = yield* ruledAgainst(w, act, false);
+      if (next === "dead") return false;
+      if (next === "mend") continue;
+    }
+    if (c.held > w.day) yield c.held - w.day;
+    const r = yield* askEveryone(w, act, `1% of terrans signed, and ${act.own}`);
+    if (!r.passed) { w.settle(act, "void"); return false; }
+    return c.flagged ? yield* secondLook(w, act, true) : true;
+  }
 }
 
 /** The long-view wait: a year, then one more decision (8.4). */
-function* secondLook(w, act, byEveryone) {
+function* secondLook(w, act, byAll) {
   w.say("8.4", "Most of the Guardians", "find likely serious, irreversible harm. The act waits a year and is decided again.", "warn", act);
   yield w.n.longView;
-  if (byEveryone) {
+  if (byAll) {
     const r = yield* askEveryone(w, act, "the Guardians asked for a second look");
     if (!r.passed) w.settle(act, "void");
     return r.passed;
@@ -478,7 +641,7 @@ function* secondLook(w, act, byEveryone) {
   return p.passed;
 }
 
-/** One hundred days in which terrans or delegates can call a public vote (3.5). */
+/** One hundred days in which terrans or delegates can call a public vote (3.5). Returns whether the act survives. */
 function* callWindow(w, act) {
   const byTerrans = act.opposition && w.spreadMet(act.opponents || act.regional.map((x) => act.opposition * (1 - x) / (1 - act.support)), w.n.callShare);
   const byCouncil = !byTerrans && act.delegatesAgainst && w.councilCall(act.delegatesAgainst);
@@ -486,12 +649,13 @@ function* callWindow(w, act) {
   if (!byTerrans && !byCouncil) {
     yield w.n.call;
     w.say("3.5", "No one", `calls a public vote within ${w.n.call} days.`, "step", act);
-    return takesEffect(w, act);
+    return true;
   }
   yield w.between([20, w.n.call]);
   act.called = true;
   const r = yield* askEveryone(w, act, byTerrans ? "0.5% of terrans signed the call" : "a quarter of the Council of Communities called it");
-  return r.passed ? takesEffect(w, act) : w.settle(act, "void");
+  if (!r.passed) w.settle(act, "void");
+  return r.passed;
 }
 
 function takesEffect(w, act) {
@@ -501,6 +665,7 @@ function takesEffect(w, act) {
   act.inForce = w.day;
   w.settle(act, "in force");
   w.mark(w.day, w.day + YEAR / 2, act.ceiling ? "limit in force" : "in force");
+  act.shown = w.spans.at(-1);
   w.say(act.ceiling ? "3.6" : "5.1", act.ceiling ? "The limit" : "The act", `takes effect, ${span(w.day - act.start)} after it was proposed${lock && !panelOnly ? ", with a public vote behind it" : ""}.`, "good", act);
 }
 
@@ -684,7 +849,7 @@ export function* changeCharter(w, spec) {
   w.settle(c, "adopted");
   w.say("Part V", "The change", `is part of the Charter, ${span(w.day - c.start)} after it was proposed.`, c.breaksV7 || c.removesCheck ? "bad" : "good", c);
   if (c.breaksV7) w.breach("v7-holds", `V.7 was removed, so nothing protects the floor or the Principles any more`);
-  if (c.removesCheck && c.support < 2 / 3 && c.delegatesAgainst > w.n.council / 2) w.breach("checks-hold", `${pct(c.support)} of terrans removed a safeguard over the Council's objection`);
+  if (c.removesCheck && !both && c.delegatesAgainst > w.n.council / 2) w.breach("checks-hold", `${pct(c.support)} of terrans removed a safeguard over the Council's objection`);
 }
 
 // ---- The ceiling: Part III, 3.6 ---------------------------------------------------------

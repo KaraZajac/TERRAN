@@ -1328,3 +1328,49 @@
     on: "2026-12-21"
     result: "verified"
     note: "Read Arts. 9(3), 14(2), 14(3)(d) and (g), 14(5) and 15(1) on the University of Minnesota copy; the OHCHR page was blocked."
+
+- id: "epps-sitaraman/2019_how-to-save-the-supreme-court"
+  title: "How to Save the Supreme Court"
+  authors: ["Daniel Epps", "Ganesh Sitaraman"]
+  publisher: "Yale Law Journal, vol. 129, pp. 148-206"
+  date: "2019"
+  url: "https://yalelawjournal.org/pdf/EppsSitaramanFeature_srycu3pa.pdf"
+  tier: "secondary"
+  kind: "article"
+  parts: ["IX"]
+  supports: "Proposes a 'Supreme Court Lottery': every federal appeals judge would also be an associate justice, and the Court would sit in panels of nine 'randomly selected from all the Justices' for two weeks at a time. Only a 6-3 supermajority could hold a federal statute unconstitutional; a footnote suggests 7-2, or eleven or twelve of fifteen, for more caution. A proposal, never adopted."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read section IV.A and footnotes 131 to 134 (pp. 181-183) in the journal's PDF."
+
+- id: "south-korea/1987_constitution"
+  title: "Constitution of the Republic of Korea (English translation)"
+  publisher: "Constitute Project"
+  date: "1987"
+  url: "https://www.constituteproject.org/constitution/Republic_of_Korea_1987"
+  tier: "primary"
+  kind: "law"
+  parts: ["IX"]
+  supports: "Art. 111: the Constitution Court has nine adjudicators. Art. 113: a decision that a law is unconstitutional needs 'the concurrence of six adjudicators or more'."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Arts. 111 and 113 in the Constitute Project translation."
+
+- id: "costa-rica/1949_constitution"
+  title: "Constitution of Costa Rica (English translation)"
+  publisher: "Republic of Costa Rica; translation published by Constitute Project"
+  date: "1949"
+  url: "https://www.constituteproject.org/constitution/Costa_Rica_2020"
+  tier: "primary"
+  kind: "law"
+  parts: ["IX"]
+  supports: "Art. 164: the legislature appoints at least 25 substitute magistrates from a list of fifty that the Supreme Court proposes, and magistrates' temporary absences are filled 'by lot' from among them."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Art. 164 in the Constitute Project translation (version as amended to 2020)."

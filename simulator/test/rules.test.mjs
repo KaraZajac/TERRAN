@@ -4,10 +4,10 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { NUMBERS } from "../numbers.js";
 import { World, YEAR, MONTH, REGIONS, reaches, emergencyShare, emergency, makeLaw, changeCharter, clingToPower, courtOverTime, rng } from "../engine.js";
-import { atLeast, panelOdds, movementSeats, foundingNeeds } from "../experiments.js";
+import { atLeast, captured, emergencyRule, panelOdds, movementSeats, foundingNeeds, reviewOdds } from "../experiments.js";
 import { play } from "../scenarios.js";
 
-const world = (draft = 5, seed = 1, more = {}) => new World(NUMBERS, { draft, seed, ...more });
+const world = (draft = 6, seed = 1, more = {}) => new World(NUMBERS, { draft, seed, ...more });
 const near = (a, b, by) => assert.ok(Math.abs(a - b) <= by, `${a} is not within ${by} of ${b}`);
 
 test("every number the engine reads is set in the Schedules", () => {
@@ -147,9 +147,123 @@ test("4.3: a movement of 2% fills most of a panel only when few others serve", (
   near(at(0.35), 0.05, 0.002);
 });
 
-test("9.11: at the founding, full-size bodies need more terrans than have joined", () => {
+test("9.11: 200,000 members can fill the first bodies if those who decline a long post may be asked for a short duty", () => {
   const f = foundingNeeds(NUMBERS);
-  assert.ok(f.asked > f.start);
+  assert.ok(f.overlap < f.start, `${f.overlap} is more than ${f.start}`);
+  assert.ok(f.overlap > 100000, "the fifth draft's 100,000 was too few either way");
+});
+
+/** One petition with 65% support, played out. */
+const petition = (spec, options = {}) => {
+  const w = world(options.draft ?? 6, options.seed ?? 3, options.more);
+  w.spawn(makeLaw(w, { title: "A popular law", route: "petition", support: 0.65, ...spec }));
+  w.run();
+  return { act: w.acts[0], w, text: w.log.map((e) => `${e.clause} ${e.who} ${e.what}`).join("\n") };
+};
+
+test("3.10: a rejected petition goes to a panel, or to all terrans if 1% signed, but never to all terrans on the ceiling", () => {
+  const panel = petition({ assembly: "rejects" }), all = petition({ assembly: "rejects", signatures: 0.012 }), ceiling = petition({ assembly: "rejects", signatures: 0.012, ceiling: true, support: 0.8, regional: REGIONS.map(() => 0.8) });
+  assert.equal(panel.act.status, "in force");
+  assert.ok(!panel.act.askedEveryone && panel.act.history.length === 1);
+  assert.equal(all.act.status, "in force");
+  assert.ok(all.act.askedEveryone && all.act.history.length === 0);
+  assert.ok(!ceiling.act.askedEveryone && ceiling.act.history[0].size === 3000);
+});
+
+test("3.10: a petition as it was signed gets one panel, and an assembly's draft two", () => {
+  assert.equal(petition({ assembly: "rejects", support: 0.3 }).act.history.length, 1);
+  assert.equal(petition({ support: 0.3 }).act.history.length, 2);
+});
+
+test("3.10: sponsors must be able to turn down a draft, or an assembly can rewrite a petition to kill it", () => {
+  const first = { rejectedGoesOn: true, review: true }; // the two rules as they were first proposed
+  assert.equal(petition({ assembly: "rejects" }, { draft: 5, more: { override: { rule: first } } }).act.status, "in force");
+  assert.equal(petition({ assembly: "rewrites" }, { draft: 5, more: { override: { rule: first } } }).act.status, "barred");
+  assert.equal(petition({ assembly: "rewrites" }).act.status, "in force");
+});
+
+test("7.12: ten of fifteen judges overturn the Court, and nine don't", () => {
+  const w = world();
+  assert.equal(reaches(10, w.n.reviewJudges, w.n.reviewShare), true);
+  assert.equal(reaches(9, w.n.reviewJudges, w.n.reviewShare), false);
+});
+
+test("7.12: a review follows the second ruling, whether it came before the vote or after", () => {
+  for (const court of ["blocks", "strikes"]) for (let seed = 1; seed <= 25; seed++) {
+    const { act, w } = petition({ court }, { seed }), rulings = w.log.filter((e) => e.who === "The Planetary Court" && /strikes|breaks the Charter/.test(e.what)), reviews = w.log.filter((e) => e.clause === "7.12" && /finds/.test(e.what));
+    assert.equal(act.status, "in force");
+    assert.ok(reviews.length >= 1 && reviews[0].day > rulings[1].day);
+    assert.ok(reviews[0].day - rulings[1].day <= 90);
+  }
+});
+
+test("3.10: a petition the Agenda Council never assigns goes on without it", () => {
+  const { act, text } = petition({ agenda: "stalls" });
+  assert.equal(act.status, "in force");
+  assert.match(text, /lets its 90 days pass/);
+  assert.equal(act.assigned, undefined);
+});
+
+test("4.2: an audit that takes too long gives way to a hand count, and used to hold a result for ever", () => {
+  assert.equal(petition({ audit: "stalls" }, { draft: 5 }).act.status, "stuck");
+  const { act, text } = petition({ audit: "stalls" });
+  assert.equal(act.status, "in force");
+  assert.match(text, /counted by hand/);
+});
+
+test("3.1: signatures that no one counts in time stand", () => {
+  const { act, text } = petition({ count: "stalls" });
+  assert.equal(act.status, "in force");
+  assert.match(text, /the signatures stand/);
+});
+
+test("7.12: once overturned, the Court can't stop the act for a new reason unless other judges agree", () => {
+  for (let seed = 1; seed <= 60; seed++) {
+    const { act, w } = petition({ court: "blocks" }, { seed });
+    assert.equal(act.status, "in force");
+    assert.equal(w.log.filter((e) => /for a new reason/.test(e.what)).length, 4);
+  }
+});
+
+test("4.2, 7.12: a Court that undoes public votes gets two, and the new vote comes on the next voting day", () => {
+  for (let seed = 1; seed <= 25; seed++) {
+    const { act, w } = petition({ court: "annuls", opposition: 0.02 }, { seed }), undone = w.log.filter((e) => /undoes it/.test(e.what));
+    assert.equal(act.status, "in force");
+    assert.ok(undone.length >= 2 && undone[1].day - undone[0].day < YEAR + 60 + 270);
+  }
+});
+
+test("7.12: an honest Court is upheld against a majority that won't change its act", () => {
+  for (let seed = 1; seed <= 400; seed++) {
+    const { act } = petition({ breaksCharter: true, insists: true }, { seed });
+    assert.notEqual(act.status, "in force", `with seed ${seed}`);
+  }
+});
+
+test("7.12: the odds of a review match hand-checked values", () => {
+  const two = reviewOdds(NUMBERS), half = reviewOdds(NUMBERS, { share: 0.5 });
+  near(two.captured, 0.983, 0.001);
+  assert.ok(two.honest < 1e-4 && half.honest < 1e-3);
+  near(reviewOdds(NUMBERS, { movement: 0.3 }).honest, 0.037, 0.001);
+  near(reviewOdds(NUMBERS, { movement: 0.3, share: 0.5 }).honest, 0.225, 0.001);
+});
+
+test("3.3: the deadline covers an act sent back to its assembly, which could otherwise sit on it for ever", () => {
+  assert.equal(petition({ assembly: "flaws" }, { draft: 5 }).act.status, "stuck");
+  const { act, text } = petition({ assembly: "flaws" });
+  assert.equal(act.status, "in force");
+  assert.match(text, /3\.10 The petition goes on as it was signed/);
+});
+
+test("no legal move by one body stops a law that 65% of terrans want, and the fifth draft allowed seven", () => {
+  const fatal = (draft) => captured(NUMBERS, { draft, runs: 60 }).filter((r) => r.passes === 0).map((r) => r.move);
+  assert.deepEqual(fatal(6), []);
+  assert.deepEqual(fatal(5), ["rejects it", "rewrites it so that it fails", "hides a flaw in it, then never mends it", "rules against it every time, for new reasons", "strikes it down once it is law", "undoes every public vote on it", "never finishes"]);
+});
+
+test("the sixth draft changes nothing about emergencies", () => {
+  const rule = (draft) => JSON.stringify(emergencyRule(NUMBERS, { draft, runs: 2, newEventEachTime: true }));
+  assert.equal(rule(6), rule(5));
 });
 
 test("the same seed plays the same history", () => {

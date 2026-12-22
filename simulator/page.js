@@ -4,30 +4,30 @@
 // tools/build_simulator.py joins it to the engine in charter-simulator.html.
 
 import { NUMBERS } from "./numbers.js";
-import { ASSUMPTIONS, DRAFTS, IDEAS, LANES, MONTH, YEAR, laneOf, pct } from "./engine.js";
+import { ASSUMPTIONS, DRAFTS, LANES, MONTH, YEAR, laneOf, pct } from "./engine.js";
 import { PURPOSES, SCENARIOS, defaults, play } from "./scenarios.js";
-import { history, movementSeats, panelOdds } from "./experiments.js";
+import { history, movementSeats, panelOdds, reviewOdds } from "./experiments.js";
 import { RESULTS } from "./results.js";
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
 const sv = (tag, attrs = {}, text) => { const e = document.createElementNS("http://www.w3.org/2000/svg", tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); if (text !== undefined) e.textContent = text; return e; };
 const MARK = { good: "✓", bad: "✕", warn: "!", step: "", start: "", end: "" };
-const COLOR = { 3: "var(--brown)", 4: "var(--blue)", 5: "var(--route)" };
+const COLOR = { 3: "var(--brown)", 4: "var(--blue)", 6: "var(--route)" };
 const REPO = "https://github.com/KaraZajac/TERRAN/blob/main/";
 const FILES = ["1-the-culture-of-enough", "2-working-together", "3-how-terrans-decide", "4-votes-draws-and-offices", "5-the-stewards", "6-emergencies", "7-accountability", "8-the-long-view", "9-becoming-the-commonwealth"];
 const clauseLink = (clause) => (/^\d/.test(clause) ? `${REPO}articles/${FILES[parseInt(clause, 10) - 1]}.md` : `${REPO}CHARTER.md`);
 const when = (day) => (day < 1 ? "Day 1" : day < YEAR ? `Day ${Math.round(day) + 1}` : `Year ${Math.floor(day / YEAR) + 1}, month ${Math.min(12, Math.floor((day % YEAR) / MONTH) + 1)}`);
 
-let state = { scenario: "petition", draft: 5, seed: 4, settings: {} };
+let state = { scenario: "petition", draft: 6, seed: 4, settings: {} };
 let run = null, showAll = false;
 
 function boot(saved) {
   if (saved && SCENARIOS.some((s) => s.id === saved.scenario)) state = { ...state, ...saved };
-  for (const d of [3, 4, 5]) {
-    const input = el("input", { type: "radio", name: "draft", id: `draft-${d}`, value: d, checked: d === state.draft });
+  for (const d of [3, 4, 5, 6]) {
+    const input = el("input", { type: "radio", name: "draft", id: `draft-${d}`, value: d, checked: d === state.draft, ariaLabel: DRAFTS[d].name });
     input.addEventListener("change", () => { state.draft = d; simulate(); });
-    $("draft").append(el("label", {}, input, el("span", { textContent: DRAFTS[d].name })));
+    $("draft").append(el("label", {}, input, el("span", {}, DRAFTS[d].name.replace(" draft", ""), el("i", { textContent: " draft" }))));
   }
   for (const group of [...new Set(SCENARIOS.map((s) => s.group))]) {
     $("scenario").append(el("optgroup", { label: group }, ...SCENARIOS.filter((s) => s.group === group).map((s) => el("option", { value: s.id, textContent: s.title }))));
@@ -154,10 +154,11 @@ function tables() {
   const labels = (t) => [...t.tHead.rows[0].cells].map((c) => c.textContent);
   const fill = (id, rows) => { const t = $(id), l = labels(t); t.tBodies[0].replaceChildren(...rows.map((cells) => el("tr", {}, ...cells.map((c, i) => { const td = el("td", { className: i ? "v" : "" }, ...[c].flat()); td.dataset.l = l[i]; return td; })))); };
   const cell = (r) => (r.passes ? [el("b", { textContent: "Passes" }), ` in ${(r.median / YEAR).toFixed(1)} years`] : el("span", { className: "never", textContent: "Never passes" }));
-  fill("captured", RESULTS.captured5.map((r, i) => [r.move ? `${r.name} ${r.move}` : "No one", cell(RESULTS.captured3[i]), cell(r), cell(RESULTS.capturedIdeas[i])]));
-  $("ideas").replaceChildren(...Object.values(IDEAS).map((t) => el("li", { textContent: t })));
+  fill("captured", RESULTS.captured6.map((r, i) => [r.move ? `${r.name} ${r.move}` : "No one", cell(RESULTS.captured3[i]), cell(RESULTS.captured5[i]), cell(r)]));
+  const word = (k) => ["none", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "thirteen", "fourteen", "fifteen"][k], fatal = (d) => word(RESULTS[`captured${d}`].filter((r) => !r.passes).length);
+  $("capturedtext").textContent = `Each row gives one body to people who hate a petition that 65% of terrans support, and lets them make their best legal move. Of these ${word(RESULTS.captured6.length - 1)} moves, ${fatal(3)} killed the petition for good under the third draft, ${fatal(5)} under the fifth, and ${fatal(6)} under the sixth. Now a petition goes on as it was signed unless its sponsors accept the assembly's draft (3.10), and judges drawn by lot can overturn the Court (7.12).`;
   const rate = (v) => { const bar = el("span", { className: "meter" }); bar.style.width = `${100 * v}%`; return [el("b", { textContent: pct(v) }), bar]; };
-  fill("purposes", Object.entries(PURPOSES).filter(([id]) => RESULTS.history3.failed[id] || RESULTS.history4.failed[id]).map(([id, p]) => [[`${p.text} `, el("a", { href: clauseLink(p.clause), textContent: p.clause })], ...[3, 4, 5].map((d) => rate(RESULTS[`history${d}`].failed[id]))]));
+  fill("purposes", Object.entries(PURPOSES).filter(([id]) => RESULTS.history3.failed[id] || RESULTS.history4.failed[id]).map(([id, p]) => [[`${p.text} `, el("a", { href: clauseLink(p.clause), textContent: p.clause })], ...[3, 4, 5, 6].map((d) => rate(RESULTS[`history${d}`].failed[id]))]));
   $("assume").replaceChildren(...ASSUMPTIONS.map(([c, t]) => el("li", {}, `${t} `, el("a", { href: /^Sched/.test(c) ? `${REPO}schedules/3-regions.md` : clauseLink(c.split(",")[0]), textContent: c }))));
 }
 
@@ -219,10 +220,15 @@ function charts() {
     $("c2out").textContent = pct(movement, 1);
     chart(2, { xs: rows.map((r) => r.others), xLabel: "Others who serve when drawn", stepRows: 5, refs: [{ at: 0.03, name: "volunteers" }, { at: 0.35, name: "a duty (4.3)" }], series: [{ name: "The movement's share of a panel", color: "var(--route)", values: rows.map((r) => r.seats) }] });
   };
-  const three = () => chart(3, { xs: RESULTS.cling5.map((r) => r.support), xLabel: "Terrans who go along with it", stepRows: 2, refs: [{ at: 2 / 3, name: "two-thirds", flip: true, low: true }], series: [3, 4, 5].map((d) => ({ name: DRAFTS[d].name, color: COLOR[d], values: RESULTS[`cling${d}`].map((r) => r.all) })) });
-  const four = () => chart(4, { xs: RESULTS.court5.map((r) => r.grip), xLabel: "Judges' assemblies the faction captures", refs: [], series: [{ name: "five seats every four years", color: "var(--brown)", values: RESULTS.court3.map((r) => r.captured) }, { name: "one or two seats a year (7.2)", color: "var(--route)", values: RESULTS.court5.map((r) => r.captured) }] });
-  $("c1need").addEventListener("input", one); $("c2size").addEventListener("input", two);
-  const draw = () => { one(); two(); three(); four(); route(); };
+  const three = () => chart(3, { xs: RESULTS.cling6.map((r) => r.support), xLabel: "Terrans who go along with it", stepRows: 2, refs: [{ at: 2 / 3, name: "two-thirds", flip: true, low: true }], series: [3, 4, 6].map((d) => ({ name: d === 6 ? "Fifth and sixth drafts" : DRAFTS[d].name, color: COLOR[d], values: RESULTS[`cling${d}`].map((r) => r.all) })) });
+  const four = () => chart(4, { xs: RESULTS.court6.map((r) => r.grip), xLabel: "Judges' assemblies the faction captures", refs: [], series: [{ name: "five seats every four years", color: "var(--brown)", values: RESULTS.court3.map((r) => r.captured) }, { name: "one or two seats a year (7.2)", color: "var(--route)", values: RESULTS.court6.map((r) => r.captured) }] });
+  const five = () => {
+    const votes = Number($("c5need").value), judges = NUMBERS["review-judges"], xs = Array.from({ length: 31 }, (_, i) => i / 50), rows = xs.map((movement) => reviewOdds(NUMBERS, { movement, share: votes / judges }));
+    $("c5out").textContent = `${votes} of ${judges}${votes === Math.ceil((2 * judges) / 3) ? ", as in 7.12" : ""}`;
+    chart(5, { xs, xLabel: "Community judges who belong to the movement", stepRows: 5, series: [{ name: "a bad act gets past an honest Court", color: "var(--route)", values: rows.map((r) => r.honest) }, { name: "a captured Court keeps its ruling", color: "var(--blue)", values: rows.map((r) => 1 - r.captured) }] });
+  };
+  $("c1need").addEventListener("input", one); $("c2size").addEventListener("input", two); $("c5need").addEventListener("input", five);
+  const draw = () => { one(); two(); three(); four(); five(); route(); };
   draw();
   let width = innerWidth;
   const resized = new ResizeObserver(() => { if (innerWidth !== width) { width = innerWidth; draw(); } });

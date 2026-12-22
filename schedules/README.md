@@ -1,6 +1,6 @@
 # The Schedules
 
-*The third layer of [The Terran Charter](../CHARTER.md) · fifth working draft, 21 December 2026*
+*The third layer of [The Terran Charter](../CHARTER.md) · sixth working draft, 21 December 2026*
 
 The Schedules hold the numbers and lists the other two layers use, so each can be checked, and changed, in one place. Every number carries its reason and a range.
 

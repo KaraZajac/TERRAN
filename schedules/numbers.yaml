@@ -568,6 +568,18 @@ numbers:
       Without a deadline, the Court could hold any act for ever. No precedent in the
       research for the length.
 
+  - id: petition-days
+    schedule: safeguards
+    name: Time to count signatures, or for sponsors to accept an assembly's draft
+    value: 30
+    show: 30 days
+    range: —
+    why: >-
+      Past it the signatures stand, and a petition goes on as it was signed, so silence
+      can't bury one. In Switzerland only an initiative's named authors can withdraw it
+      [switzerland/1976_political-rights-act]. No precedent in the research for the
+      length.
+
   - id: council-calls
     schedule: safeguards
     name: Calls for a vote of all terrans a delegate may join each year
@@ -587,6 +599,16 @@ numbers:
     why: >-
       The same 90 days it has to answer a petition. Without a limit, the Agenda Council
       could bury a petition that an assembly can't. No precedent in the research.
+
+  - id: audit-days
+    schedule: safeguards
+    name: Time to audit the result of a vote
+    value: 30
+    show: 30 days
+    range: —
+    why: >-
+      Past it the paper record is counted by hand, so no auditor can hold up a result. No
+      precedent in the research for the length.
 
   - id: ballot-cutoff
     schedule: safeguards
@@ -1136,6 +1158,41 @@ numbers:
       European human rights judges can be dismissed only by two-thirds of their peers
       [coe/1950_echr].
 
+  - id: review-judges
+    schedule: safeguards
+    name: Community judges who review the Court's rulings against an act
+    value: 15
+    show: fifteen
+    range: fifteen to 21 (estimate)
+    why: >-
+      As many as sit on the Court. Costa Rica fills gaps on its Supreme Court by lot from
+      elected substitutes [costa-rica/1949_constitution], and two US scholars would draw
+      the Supreme Court's panels of nine by lot from the appeals courts
+      [epps-sitaraman/2019_how-to-save-the-supreme-court].
+
+  - id: review-share
+    schedule: safeguards
+    name: Vote of those judges to overturn the Court
+    value: 0.6667
+    show: two-thirds
+    range: a majority to two-thirds (estimate)
+    why: >-
+      Guards an honest Court against a majority with an act that breaks the Charter. If a
+      movement held three in ten of the community judges, two-thirds would let such an act
+      through about 4% of the time, and a simple majority 23% (estimates by the
+      [simulator](../simulator/RESULTS.md)). South Korea takes six of nine judges to strike
+      down a law [south-korea/1987_constitution].
+
+  - id: review-days
+    schedule: safeguards
+    name: Time to ask for that review, and to decide it
+    value: 90
+    show: 90 days
+    range: —
+    why: >-
+      The same as the checks before a vote. If it runs out, other judges take over, as
+      with a certifying panel (4.4), so no one gains by delay. No precedent in the research.
+
   - id: ombudsmen
     schedule: safeguards
     name: Ombudsman council
@@ -1296,12 +1353,15 @@ numbers:
   - id: founding-members
     schedule: safeguards
     name: Terrans who must have joined before the founding
-    value: 100000
-    show: "100,000"
+    value: 200000
+    show: "200,000"
     range: —
     why: >-
-      Enough to fill the first bodies: the emergency pool alone takes 20,000. No
-      precedent in the research.
+      Enough to fill the first bodies at full size, if about 3% of those asked accept
+      years of service, 35% accept a few days, and those who turn down the first may be
+      asked for the second (an estimate by the
+      [simulator](../simulator/RESULTS.md#can-the-first-bodies-be-filled)). No precedent in
+      the research.
 
   - id: founding-countries
     schedule: safeguards

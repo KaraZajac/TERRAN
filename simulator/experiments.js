@@ -87,8 +87,14 @@ export const CAPTURED = [
   { name: "The Agenda Council", move: "never assigns it", act: { agenda: "stalls" } },
   { name: "The assembly", move: "never finishes it", act: { assembly: "stalls" } },
   { name: "The assembly", move: "rejects it", act: { assembly: "rejects" } },
+  { name: "The assembly", move: "rewrites it so that it fails", act: { assembly: "rewrites" } },
+  { name: "The assembly", move: "hides a flaw in it, then never mends it", act: { assembly: "flaws" } },
   { name: "The Planetary Court", move: "never answers", act: { court: "stalls" } },
-  { name: "The Planetary Court", move: "rules against it every time", act: { court: "blocks" } },
+  { name: "The Planetary Court", move: "rules against it every time, for new reasons", act: { court: "blocks" } },
+  { name: "The Planetary Court", move: "strikes it down once it is law", act: { court: "strikes" } },
+  { name: "The Planetary Court", move: "undoes every public vote on it", act: { court: "annuls", opposition: 0.02 } },
+  { name: "Whoever audits the votes", move: "never finishes", act: { audit: "stalls" } },
+  { name: "The Identity and Voting Office", move: "never counts the signatures", act: { count: "stalls" } },
   { name: "Most of the Guardians", move: "find harm in it", act: { guardians: "flags" } },
   { name: "Sixty delegates", move: "call a public vote", act: { delegatesAgainst: 60 } },
 ];
@@ -109,30 +115,43 @@ export function captured(numbers, { draft = 5, support = 0.65, runs = 400, seed 
   });
 }
 
+/**
+ * How a review of the Court turns out (7.12), worked out exactly: how often it overturns a captured
+ * Court, as it should, and an honest one, as it shouldn't. `right` is how often a community judge sees
+ * an act rightly, and `movement` the share of them who vote as the wrong side wants whatever the act says.
+ */
+export function reviewOdds(numbers, { right = ASSUME.judges, movement = 0, share = 2 / 3 } = {}) {
+  const n = numbers["review-judges"], need = share === 0.5 ? Math.floor(n / 2) + 1 : Math.ceil(share * n - 1e-9);
+  return { captured: atLeast(need, n, (1 - movement) * right), honest: atLeast(need, n, movement + (1 - movement) * (1 - right)) };
+}
+
 /** How many terrans must join before the first bodies can be filled at full size (9.11, 4.3). */
 export function foundingNeeds(numbers, { volunteers = ASSUME.volunteers, duty = ASSUME.duty, panels = 6 } = {}) {
   const n = numbers;
   const bodies = [
     { name: "Six standing assemblies", seats: 6 * n["assembly-size"], duty: false },
     { name: "Budget Assembly", seats: n["assembly-size"], duty: false },
+    { name: "Assembly that chooses judges", seats: n["assembly-size"], duty: false },
     { name: "Agenda Council", seats: n["agenda-size"], duty: false },
     { name: "Oversight Council", seats: n["oversight-size"], duty: false },
     { name: "Guardians drawn from all terrans", seats: n["guardians"] / 2, duty: false },
     { name: "Emergency pool", seats: n["emergency-pool"], duty: true },
     { name: `${panels} deciding panels a year`, seats: panels * n["panel-size"], duty: true },
   ].map((b) => ({ ...b, asked: b.seats / (b.duty ? duty : volunteers) }));
-  const seats = bodies.reduce((s, b) => s + b.seats, 0), asked = bodies.reduce((s, b) => s + b.asked, 0);
-  return { bodies, seats, asked, start: n["founding-members"] };
+  const sum = (list, key) => list.reduce((s, b) => s + b[key], 0), long = sum(bodies.filter((b) => !b.duty), "asked"), few = sum(bodies.filter((b) => b.duty), "asked");
+  // `asked` is the need if no one is asked twice; `overlap` if those who turn down a long post may be asked for a few days' duty.
+  return { bodies, seats: sum(bodies, "seats"), asked: long + few, overlap: Math.max(long, few + (long * volunteers)), start: n["founding-members"] };
 }
 
 /** A made-up proposal. `hostility` sets how often someone acts in bad faith. */
 export function randomAct(w, hostility, i) {
-  const support = Math.min(0.85, Math.max(0.3, 0.56 + 0.09 * w.normal())), bad = () => w.chance(hostility);
+  const support = Math.min(0.85, Math.max(0.3, 0.56 + 0.09 * w.normal())), bad = () => w.chance(hostility), one = (...list) => list[Math.floor(list.length * w.rand())];
   return {
     title: `Proposal ${i + 1}`, support, route: ["petition", "stewards", "guardians", "community"][Math.floor(4 * w.rand())],
-    agenda: bad() && w.chance(0.3) ? "stalls" : "assigns", assembly: bad() ? "stalls" : w.chance(0.08) ? "rejects" : "drafts",
+    agenda: bad() && w.chance(0.3) ? "stalls" : "assigns", assembly: bad() ? one("stalls", "rejects", "rewrites", "flaws") : w.chance(0.08) ? "rejects" : "drafts",
     signatures: w.chance(0.1) ? 0.012 : 0.0003,
-    court: bad() && w.chance(0.4) ? "stalls" : "clear", breaksCharter: w.chance(0.06),
+    court: bad() && w.chance(0.4) ? one("stalls", "blocks", "strikes", "annuls") : "clear", breaksCharter: w.chance(0.06), insists: bad(),
+    audit: bad() && w.chance(0.2) ? "stalls" : "done", count: bad() && w.chance(0.2) ? "stalls" : "done",
     guardians: w.chance(0.06) ? "flags" : bad() && w.chance(0.2) ? "stalls" : "clear",
     opposition: support < 0.6 && w.chance(0.15) ? 0.012 : 0, delegatesAgainst: w.chance(0.12) ? 60 : 0,
   };
@@ -146,7 +165,7 @@ export function history(numbers, { draft = 5, seed = 1, years = 30, hostility = 
   const w = new World(numbers, { draft, seed });
   let count = 0;
   w.onPublicVote = (act, r) => {
-    if (r.passed && !act.reverses && w.chance(hostility)) w.spawn(makeLaw(w, { title: `Repeal of ${act.title}`, subject: act.subject, support: 0.5 + 0.08 * w.rand(), reverses: true, reversedOn: w.day }), 200 * w.rand());
+    if (r.passed && !act.reverses && w.chance(hostility)) w.spawn(makeLaw(w, { title: `Repeal of ${act.title}`, subject: act.subject, support: 0.5 + 0.08 * w.rand(), reverses: true, reversedOn: act.votedOn }), 200 * w.rand());
   };
   for (let y = 0; y < years; y++) {
     const at = () => (y + w.rand()) * YEAR;

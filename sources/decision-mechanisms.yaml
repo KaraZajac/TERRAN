@@ -1148,3 +1148,18 @@
     on: "2026-12-21"
     result: "verified"
     note: "Read Article 75 in the Constitute Project's text (version as amended to 2020). The Senate's PDF returned an empty page."
+
+- id: "switzerland/1976_political-rights-act"
+  title: "Federal Act on Political Rights (English translation)"
+  publisher: "Fedlex, the publication platform for federal law"
+  date: "1976-12-17"
+  url: "https://www.fedlex.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/688_688_688/20221023/en/html/fedlex-data-admin-ch-eli-cc-1978-688_688_688-20221023-en-html-1.html"
+  tier: "primary"
+  kind: "law"
+  parts: ["VIII"]
+  supports: "Art. 68: the signature list for a popular initiative names at least seven and at most 27 authors, the initiative committee. Art. 73: the committee may withdraw the initiative, by an absolute majority of its members, until a date is set for the vote."
+  checked:
+    by: "claude"
+    on: "2026-12-21"
+    result: "verified"
+    note: "Read Arts. 68, 73 and 73a in the official English text, status as of 23 October 2022; later amendments not checked. The translation has no legal force."
