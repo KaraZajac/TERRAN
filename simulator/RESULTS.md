@@ -49,7 +49,7 @@ Each body plays its best legal move against a petition.
 | The Planetary Court | never answers | never | 100%, in 2.4 years | 100%, in 2.4 years | 100%, in 2.4 years |
 | The Planetary Court | rules against it every time, for new reasons | never | never | 100%, in 2.6 years | 100%, in 2.6 years |
 | The Planetary Court | strikes it down once it is law | never | never | 100%, in 4.8 years | 100%, in 4.8 years |
-| The Planetary Court | undoes every public vote on it | never | never | 100%, in 4.2 years | 100%, in 4.2 years |
+| The Planetary Court | undoes every public vote on it | never | never | 100%, in 4.2 years | 100%, in 4.1 years |
 | Whoever audits the votes | never finishes | never | never | 100%, in 2.0 years | 100%, in 2.0 years |
 | The Identity and Voting Office | never counts the signatures | 100%, in 1.9 years | 100%, in 1.9 years | 100%, in 2.0 years | 100%, in 2.0 years |
 | Most of the Guardians | find harm in it | 100%, in 2.9 years | 100%, in 2.9 years | 100%, in 2.9 years | 100%, in 2.9 years |
@@ -164,7 +164,7 @@ Yearly seats help against a faction that wins fewer than four in ten. Against a 
 
 ## How long does a law take?
 
-In the seventh draft, half of all proposals that become law do so within 1.6 years, one in ten within 1.1 years, and nine in ten within 2.5 years. The longest of 2,000 took 6.3 years.
+In the seventh draft, half of all proposals that become law do so within 1.6 years, one in ten within 1.1 years, and nine in ten within 2.5 years. The longest of 2,000 took 7.5 years.
 
 ## Can the first bodies be filled?
 

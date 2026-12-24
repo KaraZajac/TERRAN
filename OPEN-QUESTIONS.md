@@ -1,6 +1,6 @@
 # Open questions for the next draft
 
-*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 21 December 2026 for the fourth to the seventh · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
+*Compiled by Claude on 10 October 2026, from the working draft's five open questions and the first research pass · updated 12 October 2026 for the second working draft: ticked items are settled there, and "in part" notes say what remains · updated the same day for the third working draft, which split the Charter into Foundations, Articles and Schedules · updated 23 December 2026 for the fourth to the seventh · clause numbers here follow the second draft, and the [changelog](CHANGELOG.md#third-working-draft--12-october-2026) maps them to the third · tick a box when a draft settles it*
 
 The draft's five open questions now have evidence and options behind them. The research also turned up a short list of fixes and credits, where the text contradicts itself, its sources, or the precedents it credits. And it raised about seventy narrower questions, listed by Part.
 
@@ -289,6 +289,11 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [x] Should Principle VII name the review in 7.12? It lets only the Planetary Court set a law aside under Principle II, so a captured Court could claim that an Article can't touch such a ruling. *Settled in the sixth draft: yes, the Court's power there is "subject to Article 7.12".*
 - [x] What if the Statistics Office never announces that half, or nine in ten, have joined? *Settled in the seventh draft: any two of three offices can announce it (9.3, 9.4).*
 - [ ] Do the three offices that count who has joined really make separate counts, if all of them draw on the identity register (4.3, 9.3)?
+- [ ] Who checks the Court when it finds nothing wrong with a vote (4.2)? A captured one could protect a rigged result. The review in 7.12 covers only a Court that undoes a vote.
+- [ ] What if a council can't act though all its seats are full (6.3)? A panel stands in only until empty seats are refilled.
+- [ ] How long may the judges in 7.13 take? They have no deadline, so a draw could be undone after stage three begins.
+- [ ] What if an attack makes two offices late with the second count (9.4)? A late count is left out, so one lost day would cost a year.
+- [ ] Should every question get 60 days' notice before the voting day? 3.5 promises it only for an act called to a vote, not for a petition (3.10) or a change to the Charter (V.4, V.5).
 - [x] Can an assembly starve a law that began as a petition it opposed? *Settled in the seventh draft: if it hasn't approved a rule it called in within 90 days, a panel decides (5.3).*
 - [x] Should one country be kept from dominating the founding (9.11)? 200,000 terrans in ten countries could be 199,991 in one. *Settled in the sixth draft: no country may fill more than a fifth of the founding assembly's seats.*
     - Requiring 10,000 members in each country isn't enough. One could still have 55% of them, and a majority of the founding assembly 98% of the time (estimate).

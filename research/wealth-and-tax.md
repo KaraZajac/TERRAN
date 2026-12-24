@@ -2,7 +2,7 @@
 
 *Research note · Charter Part IV and open question "The numbers" · first pass, 10 October 2026 · compiled by Claude, not yet reviewed by Kara*
 
-The $10 million limit matches Ingrid Robeyns' "political limit" in size, but no country has enacted a hard cap. The "fair burden" cap (IV.6) is the weakest clause; in France, a similar cap cut the richest payers' effective rate to 0.1%. A rough estimate puts about 2.9 million adults above $10 million, with about $80 trillion above the line. The limit starts at stage two (XII.3), with up to half of humanity outside, so flight and hidden assets remain live risks.
+The $10 million limit matches Ingrid Robeyns' "political limit" in size, but no country has enacted a hard cap. The "fair burden" cap (IV.6) is the weakest clause; in France, a similar cap cut the richest payers' effective rate to 0.1%. A rough estimate puts about 2.9 million adults above $10 million, with about $79 trillion above the line. The limit starts at stage two (XII.3), with up to half of humanity outside, so flight and hidden assets remain live risks.
 
 ## What the Charter says
 

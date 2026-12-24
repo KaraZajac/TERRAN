@@ -2,7 +2,7 @@
 
 *Source verification · research doc of 9 October 2026 · first pass, 10 October 2026 · machine-performed by Claude, not yet reviewed by Kara*
 
-The research doc has 111 inline links to 110 distinct pages. I opened 109 of them and read each against the claim it supports. One PDF is dead and was never archived; an archived copy of the same report replaced it. I added 16 primary or original sources where a figure rested on Wikipedia, a reprint or an interim count. That makes 126 source records in `sources/drafting-session.yaml`: 90 verified, 35 partial (4 of them contradicted) and 1 unverified.
+The research doc has 111 inline links to 110 distinct pages. I opened 109 of them and read each against the claim it supports. One PDF is dead and was never archived, so I read the same report in a copy from another site, which was. I added 16 primary or original sources where a figure rested on Wikipedia, a reprint or an interim count. That makes 126 source records in `sources/drafting-session.yaml`: 89 verified, 36 partial (5 of them contradicted) and 1 unverified.
 
 By claim, I checked 156 statements across the doc's seven sections: 103 verified, 36 partial, 9 contradicted and 8 unverified (one claim regraded from verified to contradicted on review). All 8 unverified claims have no link at all. The rest of the doc mostly holds up, and most figures match their pages exactly.
 

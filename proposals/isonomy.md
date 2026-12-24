@@ -1,6 +1,6 @@
 # Terran isonomy: the common lot and the qualified lot
 
-*Proposal for the next draft of Articles 2, 3, 4, 7, 8 and 9 and Schedules 1, 2 and 6 · drafted by Claude from the third research round, 12 October 2026, at Kara's request, and revised after review · not yet adopted · clause numbers follow the third working draft*
+*Proposal for the next draft of Articles 2, 3, 4, 7, 8 and 9 and Schedules 1, 2 and 6 · drafted by Claude from the third research round, 12 October 2026, at Kara's request, and revised after review · partly adopted in the [fifth working draft](../CHANGELOG.md#fifth-working-draft--21-december-2026) on 21 December 2026, while the rest awaits Kara's decision · clause numbers follow the third working draft*
 
 **The proposal:** call the Charter's form of government an **isonomy**, and draw two kinds of sample instead of one.
 

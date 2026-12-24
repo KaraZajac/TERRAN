@@ -1,6 +1,6 @@
 # The seventh draft: three gaps to close
 
-*Proposal for Articles 4, 5, 7 and 9 and Schedule 1 · drafted by Claude, 21 December 2026, at Kara's request, and revised the same day after an independent reader attacked it · every option tested in the [simulator](../simulator/RESULTS.md#can-a-captured-court-keep-itself-in-power) · clause numbers follow the sixth working draft · adopted into the seventh the same day, with choice 2 and the corrections the [changelog](../CHANGELOG.md#seventh-working-draft--21-december-2026) lists*
+*Proposal for Articles 4, 5, 7 and 9 and Schedule 1 · drafted by Claude, 21 December 2026, at Kara's request, and revised the same day after an independent reader attacked it · every option tested in the [simulator](../simulator/RESULTS.md#can-a-captured-court-keep-itself-in-power) · clause numbers follow the sixth working draft · adopted into the seventh working draft the same day, with choice 2 and the corrections the [changelog](../CHANGELOG.md#seventh-working-draft--21-december-2026) lists*
 
 **The proposal.** The sixth draft leaves three places where one body can hold everyone else up. Each has a small fix.
 

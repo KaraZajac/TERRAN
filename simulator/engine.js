@@ -56,7 +56,7 @@ export const DRAFTS = {
   5: { name: "Fifth draft", panel: 0.53, regionShare: 1, lock: true, refusedNeedsPanel: true, ladder: true, confirm: 0.53, urgent: 0.6, urgentRenews: false, urgentWaitsInside: true, flaggedCanBeUrgent: false, deadlines: true, budgetContinues: true, budgetCallable: false, ceilingDefault: true, councilStop: true, v7Self: true, foundationsRegions: true, judges: "yearly", callCap: true, duty: true, stageWarning: true, leaveByVote: true, dutiesSurvive: true, floorDirect: true, founding: true, agendaLimit: true, onePercentVote: true, newEvent: 1, rejectedGoesOn: false, sponsorsAccept: false, review: false, returnDeadline: false, agendaDefault: false, revoteSoon: false, ownChoices: false, ownSeats: false, reviewChanges: false, askOnce: false, calledIn: false, twoOfThree: false },
 };
 DRAFTS[6] = { ...DRAFTS[5], name: "Sixth draft", rejectedGoesOn: true, sponsorsAccept: true, review: true, returnDeadline: true, agendaDefault: true, revoteSoon: true, countDeadline: true, auditDeadline: true };
-DRAFTS[7] = { ...DRAFTS[6], name: "Seventh draft", ownChoices: true, ownSeats: true, reviewChanges: true, askOnce: true, calledIn: true, twoOfThree: true, rightsTakeMore: true };
+DRAFTS[7] = { ...DRAFTS[6], name: "Seventh draft", ownChoices: true, ownSeats: true, reviewChanges: true, askOnce: true, calledIn: true, twoOfThree: true, rightsTakeMore: true, lateVote: true, undoDeadline: true };
 
 // Which body acts at each step, in the order the page draws them.
 export const LANES = ["Terrans", "Agenda Council", "Assemblies", "The courts", "Guardians", "Panels by lot", "Council of Communities", "Stewards", "Offices and members", "The law itself"];
@@ -121,7 +121,7 @@ export class World {
       first: v("emergency-days"), confirm: v("confirm-days"), emergencyPanel: v("emergency-panel"),
       extensionLength: v("extension-length") * MONTH, second: v("extension-second"), step: v("extension-step") / 100, cap: v("extension-cap"),
       redeclare: v("redeclare-wait") * YEAR, newEvent: v("new-event-share"), assign: v("assign-days"), cutoff: v("ballot-cutoff"), council: v("coc-size"), councilMin: v("coc-min"),
-      sponsors: v("petition-days"), audit: v("audit-days"), reviewJudges: v("review-judges"), reviewShare: 2 / 3, reviewDays: v("review-days"), changeJudges: v("change-judges"), callIn: v("call-in-days"), rulePanel: v("rule-panel"), objection: v("objection-window"),
+      sponsors: v("petition-days"), audit: v("audit-days"), undo: v("revote-days") + v("revote-ruling-days"), reviewJudges: v("review-judges"), reviewShare: 2 / 3, reviewDays: v("review-days"), changeJudges: v("change-judges"), callIn: v("call-in-days"), rulePanel: v("rule-panel"), objection: v("objection-window"),
       judges: v("judges"), judgeTerm: v("judge-term") * YEAR, stewards: v("stewards"), stewardTerm: v("steward-term") * YEAR,
       stewardRound: v("steward-round") * YEAR, fallback: v("steward-fallback") * MONTH, removal: 2 / 3,
       suspension: v("steward-suspension"), suspended: v("stewards-suspended"),
@@ -320,7 +320,7 @@ function* checks(w, act, limit) {
   if (done > limit && w.rule.deadlines) {
     yield limit;
     held = begin + Math.min(done, 3 * limit);
-    w.say("3.4", done === Infinity ? "The Court or the Guardians" : "The checks", `run past their ${Math.round(limit)} days, so the panel may vote without them. The act must still wait up to ${span(3 * limit)} in all.`, "warn", act);
+    w.say("3.4", done === Infinity ? "The Court or the Guardians" : "The checks", `run past their ${Math.round(limit)} days, so the ${w.rule.lateVote ? "vote goes ahead" : "panel may vote"} without them. The act must still wait up to ${span(3 * limit)} in all.`, "warn", act);
   } else if (done === Infinity) {
     w.say("3.4", act.court === "stalls" ? "The Planetary Court" : "The Guardians", "never finish their check, and nothing makes them.", "bad", act);
     w.settle(act, "stuck");
@@ -448,7 +448,7 @@ function* newReasons(w, act, tries = 4) {
 /** A captured Court undoes a public vote it dislikes, claiming forgery (4.2). Returns whether the vote stands in the end. */
 function* undone(w, act, ask) {
   for (;;) {
-    yield w.between([30, 270]);
+    yield w.between([30, w.rule.undoDeadline ? w.n.undo : 270]);
     act.rulings = (act.rulings || 0) + 1;
     w.say("4.2", "The Planetary Court", `claims the vote was forged, and undoes it${act.rulings > 1 ? " again" : ""}.`, "warn", act);
     if (!w.rule.revoteSoon) {
@@ -613,11 +613,7 @@ function* byPanel(w, act) {
       w.say("3.4", "The assembly", "redrafts it once more.", "step", act);
       continue;
     }
-    if (c.held > w.day) {
-      const wait = c.held - w.day;
-      yield wait;
-      w.say("3.4", "The act", `is released after the late checks, ${span(wait)} later.`, "step", act);
-    }
+    yield* released(w, act, c.held);
     if (c.flagged && !(yield* secondLook(w, act, false))) return false;
     break;
   }
@@ -631,6 +627,14 @@ function* byPanel(w, act) {
     return ok;
   }
   return act.budget && !w.rule.budgetCallable ? true : yield* callWindow(w, act);
+}
+
+/** An act whose checks run late waits for them after its vote (3.4). */
+function* released(w, act, held) {
+  if (held <= w.day) return;
+  const wait = held - w.day;
+  yield wait;
+  w.say("3.4", "The act", `is released after the late checks, ${span(wait)} later.`, "step", act);
 }
 
 /** A petition with 1% behind it goes to all terrans, after the checks (3.1, 3.10). Returns whether it passes. */
@@ -649,9 +653,10 @@ function* byEveryone(w, act) {
       if (next === "dead") return false;
       if (next === "mend") continue;
     }
-    if (c.held > w.day) yield c.held - w.day;
+    if (c.held > w.day && !w.rule.lateVote) yield c.held - w.day; // the older drafts didn't say that this vote goes ahead
     const r = yield* askEveryone(w, act, `1% of terrans signed, and ${act.own}`);
     if (!r.passed) { w.settle(act, "void"); return false; }
+    yield* released(w, act, c.held);
     return c.flagged ? yield* secondLook(w, act, true) : true;
   }
 }
@@ -1113,7 +1118,7 @@ export function* stages(w, { path, leavers = 0, leaversAt = 0, office = "honest"
       if (!w.rule.stageWarning) { w.stageThree = y; w.say("9.4", "Stage three", `begins at once: ${pct(joined)} have joined. Every member loses the right to leave today.`, "bad"); w.breach("warning-before-no-exit", "the right to leave ended with no warning"); return; }
       w.say("9.4", who, `announce${w.rule.twoOfThree ? "" : "s"} that nine in ten have joined. Members have a year to decide whether to stay.`, "step");
     } else if (announced !== null && y === announced + 1) {
-      if (joined >= w.n.stageThree) { w.stageThree = y; w.say("9.4", "Stage three", `begins: ${pct(joined)} still have. The remaining members' armies are dismantled.`, "good"); return; }
+      if (joined >= w.n.stageThree) { w.stageThree = y; w.say("9.4", "Stage three", `begins${w.rule.twoOfThree ? ", once every challenge to the count is decided" : ""}: ${pct(joined)} still have. The remaining members' armies are dismantled.`, "good"); return; }
       w.say("9.4", w.rule.twoOfThree ? "Two of the three offices" : "The Audit Office", `find${w.rule.twoOfThree ? "" : "s"} only ${pct(joined)}, not counting members on their way out. Stage three doesn't begin.`, "good");
       announced = null;
     }

@@ -2,7 +2,7 @@
 
 *Research note · Charter Preamble, Part III, Part VII.7 (with VII.4 and XI.4) · first pass, 10 October 2026 · compiled by Claude, not yet reviewed by Kara*
 
-The Charter's floor mixes Raworth's 2012 and 2017 lists, two versions behind her 2025 list, and its ceiling uses some retired names. Seven of nine boundaries were crossed as of 21 September 2026, so the no-transgression rule needs a fair-share reading. Boundary values are precautionary value judgements, revised in both 2025 and 2026, which sits badly with "not negotiable" and with naming no body to adopt them. No dataset counts people "inside the doughnut", and studies that find room for everyone assume deep cuts at the top.
+The Charter's floor mixes Raworth's 2012 and 2017 lists, which her 2025 list has replaced, and its ceiling uses some retired names. Seven of nine boundaries were crossed as of 21 September 2026, so the no-transgression rule needs a fair-share reading. Boundary values are precautionary value judgements, revised in both 2025 and 2026, which sits badly with "not negotiable" and with naming no body to adopt them. No dataset counts people "inside the doughnut", and studies that find room for everyone assume deep cuts at the top.
 
 ## What the Charter says
 
@@ -133,7 +133,7 @@ The IPCC works differently. Governments and observer bodies nominate experts, an
 
 ## Tensions and open problems
 
-- **Outdated floor.** It is two versions behind Raworth and drops connectivity and peace and justice unexplained. Part XI.4 makes fixes look like "lowering".
+- **Outdated floor.** It follows Raworth's 2012 and 2017 lists, not her 2025 one, and drops connectivity and peace and justice unexplained. Part XI.4 makes fixes look like "lowering".
 - **Resilience has no measure.** Raworth had no data for it in 2012 and dropped it afterwards [raworth/2025_evolving-doughnut].
 - **Ceiling labels.** "Freshwater use" is retired and its verdict flips. Three other labels narrow or shift meaning.
 - **"Not negotiable."** The physics is fixed; the boundary values are precautionary judgements [rockstrom/2009_planetary-boundaries-ecology-society].

@@ -30,6 +30,26 @@ Kara adopted [proposals/seventh-draft.md](proposals/seventh-draft.md), which clo
 
 - Nineteen long clauses in Articles 3 to 7 and 9 now open with their main rule and list the rest as labelled steps. They are meant to require exactly what they did before. An independent reader compared the versions rule by rule, and the ten places where an early rewrite had shifted the meaning were corrected.
 
+**Corrections, 23 December 2026**
+
+Translating the Charter turned up clauses that could be read two ways, and checking the fixes turned up gaps. Kara approved these changes:
+
+- **9.4, the second count.** The clause didn't say when it comes, or what follows if judges void a count. It now comes a year to the day after the announcement. Stage three waits until every challenge to it is decided, for which the judges have 90 days. They can void a count only if mistakes or fraud could have changed the result, and their decision is final. If they do, it all starts again with a new announcement.
+- **9.5, notice to leave.** While stage three waits for challenges, a large nation could have given notice and left as the others disarmed. Notice now outlasts the start of stage three only if it was given before the second count, and it can't be withdrawn.
+- **9.8, the way out.** Fifteen judges drawn by lot, not the Court, now check every certificate, within 30 days. A captured Court could have struck out a true one, and no one could check one about the Court itself. A postponed vote counts only if it was one of all terrans, a community leaves by a free vote of its people, and one failure can't open the way out twice unless it is still going on.
+- **7.13.** Others drawn the same way, not the Court, hear any claim that such judges were wrongly drawn. The Court could otherwise cancel their decisions.
+- **5.1, suspending a Steward.** Each council may do it once in that Steward's term, and have only one suspended at a time. With a single suspension or a common limit, a friendly council could use it up to protect a Steward.
+- **7.11, the red team.** It reviews every planetary act, as 3.4 already said, and every change to the Charter that goes to a vote, not only "major" proposals. A late or missing review never delays a vote or undoes its result.
+- **3.4, late checks.** When the checks run late, any vote goes ahead and the act waits. The clause had said so only of panels, so a Court that never finished could have kept a petition off every ballot.
+- **4.2, a vote held again.** The Court has 90 days to decide, or the result stands. Nothing stopped it from undoing a result years later.
+
+The rest make the text say what it meant:
+
+- **Articles.** The 1% in 3.1 is of all terrans of voting age, not of the million. 3.5 no longer calls an act "challenged" when it is called to a vote, since elsewhere a challenge is a claim before judges. A Steward whose term ends stays until a successor is approved or drawn by lot (5.1). Members of the Oversight Council wait five years after leaving it (5.2). When the Court can't sit, the Ombudsman council decides whether one of the three councils can't act (6.3), which the plainer wording had blurred. 9.8 applies from stage three on, not after it, since that stage never ends.
+- **Commentary and Schedules.** Passages that earlier drafts had left out of date, and labels that didn't fit every clause that uses them. One safeguard is new: the time the Court has to decide whether a vote must be held again. The commentary on Article 3 now says that until 100 million terrans of voting age have joined, a petition that goes on without its assembly nearly always goes to all terrans, not to a panel.
+- **Research notes, proposals and sources.** Small errors, such as two totals for the same wealth, and two proposals marked "not yet adopted" though the fifth draft took parts of them.
+- **The [simulator](simulator/README.md)** plays the new rules in 3.4 and 4.2.
+
 **Still open**
 
 - **Three counts from one source.** The offices that count who has joined may all draw on the same identity register (4.3, 9.3).

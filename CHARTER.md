@@ -144,7 +144,7 @@ This Charter can be wrong, so it is built to change.
 - [ ] **Transition:** Are half and nine in ten of humanity the right points for stages two and three?
 - [ ] **Dismantling:** Is ten years the right limit for dismantling weapons of mass destruction, and who verifies it (Article 9.2)?
 - [ ] **Money:** With no nations, what money does the Commonwealth use in place of US dollars?
-- [ ] **Leaving after stage three:** Beyond the safeguard in Article 9.8, may a community ever leave by choice once nations are gone, and on what terms?
+- [ ] **Leaving once stage three begins:** Beyond the safeguard in Article 9.8, may a community ever leave by choice once nations are gone, and on what terms?
 - [ ] **Sharing the ceiling:** Are equal shares per person, reached over 25 years, the right default (Part III), and what should replace them if not?
 - [ ] **Regions:** Which classification should start the world regions in [Schedule 3](schedules/3-regions.md)?
 - [ ] **Hazards:** Is the short list of hazards in [Schedule 5](schedules/5-hazards.md) right, and is anything missing from what is never a hazard?

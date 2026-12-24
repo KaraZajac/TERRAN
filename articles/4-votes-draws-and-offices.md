@@ -7,7 +7,7 @@ Every terran's vote is secret and checked, every draw by lot is public, and no s
 1. **Secure votes.** A terran's digital identity proves they may vote but never reveals how they voted. Terrans may vote online or in person. An in-person vote is final and replaces any online vote, whenever cast. Among online votes, the last counts. Online voting closes before in-person voting does, so a vote made online under pressure can be replaced until voting closes.
 2. **Every vote is checked.** Every result is audited before it takes effect. Where an audit fails, or is not done within [30 days][audit-days], the paper record is counted by hand.
     - **Paper.** In a vote of all terrans, every vote leaves a paper copy, and online voters send one in, so no result depends on software alone.
-    - **A new vote** is held only if, on a claim made within [30 days][revote-days], the Planetary Court finds that votes were lost, forged, coerced, or blocked in numbers that could have changed the result. The result stands until it does. The Court sets the new date, no later than the next voting day (3.5).
+    - **A new vote** is held only if, on a claim made within [30 days][revote-days], the Planetary Court finds that votes were lost, forged, coerced, or blocked in numbers that could have changed the result. The Court has [90 days][revote-ruling-days] from the claim to find this, and the result stands unless it does. It also sets the new date, no later than the next voting day (3.5).
     - **Disruption.** If an attack or a disaster disrupts voting, the Identity and Voting Office may extend it once, by up to [seven days][poll-extension]. That does not count as postponing a vote.
     - **Keys.** Voting keys and systems are held by [five][key-holders] independent bodies. Any [three][key-quorum] of them can act together, so no single failure can lose a vote.
 3. **Drawn fairly.** These rules apply to every draw by lot:
@@ -39,4 +39,5 @@ Every terran's vote is secret and checked, every draw by lot is public, and no s
 [poll-extension]: ../schedules/1-safeguards.md#poll-extension
 [register-custodians]: ../schedules/1-safeguards.md#register-custodians
 [revote-days]: ../schedules/1-safeguards.md#revote-days
+[revote-ruling-days]: ../schedules/1-safeguards.md#revote-ruling-days
 [roster-lapse]: ../schedules/2-settings.md#roster-lapse

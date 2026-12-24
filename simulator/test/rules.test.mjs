@@ -169,6 +169,23 @@ const petition = (spec, options = {}) => {
   return { act: w.acts[0], w, text: w.log.map((e) => `${e.clause} ${e.who} ${e.what}`).join("\n") };
 };
 
+test("3.4: late checks don't keep a petition off the ballot, and the act waits for them", () => {
+  const run = (draft, seed) => {
+    const { act, w } = petition({ assembly: "rejects", signatures: 0.012, court: "stalls" }, { draft, seed }), day = (rx) => w.log.find((e) => rx.test(e.what)).day;
+    assert.equal(act.status, "in force");
+    return { late: day(/run past their 90 days/), vote: day(/^vote \d/), force: day(/takes effect|becomes law|in force/) };
+  };
+  let sooner = 0;
+  for (let seed = 1; seed <= 60; seed++) {
+    const now = run(7, seed), before = run(6, seed);
+    assert.ok(now.vote - now.late <= YEAR + 60, `the vote waits ${now.vote - now.late} days`);
+    assert.ok(now.force - now.late >= 180 - 1e-6, "the act doesn't wait for the checks");
+    assert.ok(before.vote - before.late >= 180, "the sixth draft's vote didn't wait");
+    if (now.vote < before.vote) sooner++;
+  }
+  assert.ok(sooner > 0);
+});
+
 test("3.10: a rejected petition goes to a panel, or to all terrans if 1% signed, but never to all terrans on the ceiling", () => {
   const panel = petition({ assembly: "rejects" }), all = petition({ assembly: "rejects", signatures: 0.012 }), ceiling = petition({ assembly: "rejects", signatures: 0.012, ceiling: true, support: 0.8, regional: REGIONS.map(() => 0.8) });
   assert.equal(panel.act.status, "in force");
@@ -239,6 +256,15 @@ test("4.2, 7.12: a Court that undoes public votes gets two, and the new vote com
     assert.equal(act.status, "in force");
     assert.ok(undone.length >= 2 && undone[1].day - undone[0].day < YEAR + 60 + 270);
   }
+});
+
+test("4.2: the Court can undo a vote for 120 days, and in the sixth draft for longer", () => {
+  const longest = (draft) => Math.max(...Array.from({ length: 80 }, (_, i) => {
+    const { w } = petition({ court: "annuls", opposition: 0.02 }, { draft, seed: i + 1 }), day = (rx) => w.log.find((e) => rx.test(e.what)).day;
+    return day(/undoes it/) - day(/^vote \d/);
+  }));
+  assert.ok(longest(7) <= NUMBERS["revote-days"] + NUMBERS["revote-ruling-days"]);
+  assert.ok(longest(6) > 120);
 });
 
 test("7.12: an honest Court is upheld against a majority that won't change its act", () => {

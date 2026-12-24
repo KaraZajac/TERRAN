@@ -987,7 +987,6 @@
     on: "2026-10-10"
     result: "verified"
     note: "Verified on review via Wayback capture 20251117222635 (the live page did not load): 'Fra og med 1. juli 2025 vil politiet i Norge være bevæpnet i daglig tjeneste.'"
-    note: "Page returned only a script shell; the claim rests on the page title and secondary reports, not on read text."
 
 - id: "garda/2025_taser-pilot"
   title: "Tasers: Taser pilot"

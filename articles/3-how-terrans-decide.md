@@ -48,7 +48,7 @@ A panel that rejects an act sends it back to its assembly once. A petition goes 
 
 1. **Anyone may propose.** Any terran may put forward a proposal, and so may the Stewards, the Guardians, and member communities. What a proposal is owed depends on how many terrans back it:
     - **An answer.** A proposal backed by [100,000][answer-signatures] terrans of voting age receives a reasoned public answer from the Agenda Council within [90 days][answer-days].
-    - **An assembly.** One backed by [one million][assembly-signatures] terrans of voting age, or [1%][vote-petition] of them if that is fewer, across [a quarter of the regions][petition-spread] is a petition, and goes to an assembly. A petition's text and sponsors are fixed before anyone signs, and the sponsors speak for it.
+    - **An assembly.** One backed by [one million][assembly-signatures] terrans of voting age, or by [1%][vote-petition] of all terrans of voting age if that is fewer, across [a quarter of the regions][petition-spread] is a petition, and goes to an assembly. A petition's text and sponsors are fixed before anyone signs, and the sponsors speak for it.
     - **Counting.** Signatures count if they are gathered within [twelve months][signature-window]. The Identity and Voting Office counts them within [30 days][petition-days], or they stand. Where they must span regions, here or in 3.5, a region counts only if it supplies at least [5%][petition-region-share] of the number needed.
 2. **Common ground first.** Open online discussion maps where terrans agree and disagree, so debate starts from what they share. Every assembly takes the maps as input.
 3. **Assemblies chosen by lot.** Terrans drawn by lot fill three kinds of body:
@@ -64,14 +64,14 @@ A panel that rejects an act sends it back to its assembly once. A petition goes 
     An assembly this Charter calls for elsewhere also has [450][assembly-size] members, unless it says otherwise.
 4. **Terrans decide.** Each act an assembly drafts goes, exactly as the assembly wrote it, to a fresh panel of at least [1,000][panel-size] terrans drawn by lot.
     - **The checks.** Before the vote, the Planetary Court checks the act against this Charter, the red team reviews it (7.11), and the Guardians prepare their statement (8.4). They work side by side, within [90 days][check-days].
-    - **If the checks run late,** the panel may vote, but the act waits until the Court and the Guardians have finished, or until three times as long has passed. Only then does the time in 3.5 begin.
+    - **If the checks run late,** any vote on the act goes ahead, but the act waits until the Court and the Guardians have finished, or until three times as long has passed. Only then does the time in 3.5 begin.
     - **The vote.** The panel hears advocates for and against, chosen by the assembly's majority and minority, then votes in secret. An act passes with at least [53%][panel-majority] of the votes, except where this Charter requires more.
     - **If a panel rejects it,** an act returns to its assembly once. If rejected again, it may not return for [two years][rejected-wait].
     - **If the Court rules against it,** before its vote or after, an act returns to whoever wrote it to be mended. Two such rulings can lead to a review (7.12).
 5. **A vote of all terrans.** An act a panel passes takes effect unless a vote of all terrans is called within [100 days][veto-days].
     - **Who can call one.** [0.5%][veto-petition] of terrans of voting age across [a quarter of the regions][petition-spread], or [a quarter][veto-council] of the Council of Communities. A delegate may join at most [three][council-calls] such calls a year.
     - **What can't be called.** Ceiling acts and budgets cannot be called to such a vote, and take effect once checked and approved.
-    - **When it is held.** Votes of all terrans are held together on one voting day, the same date each year. A challenged act waits for the next one at least [60 days][ballot-cutoff] away.
+    - **When it is held.** Votes of all terrans are held together on one voting day, the same date each year. An act called to such a vote waits for the next voting day at least [60 days][ballot-cutoff] away.
     - **The question.** The assembly concerned words it and writes a fair summary, with the case for and against in each side's own words.
     - **The vote.** Terrans aged [16][voting-age] or over may sign and vote. A majority of the votes cast decides, except on changes to this Charter (Part V).
 6. **The ceiling.** Ceiling acts set limits within the Earth Science Panel's range (Part III), and Schedule 4 records both.
