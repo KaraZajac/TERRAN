@@ -321,10 +321,10 @@ numbers:
     show: 1%
     range: 1% to 1.8%
     why: >-
-      Keeps the route rare, since a Swiss-sized agenda is about ten questions a year.
+      Keeps votes of all terrans rare, since a Swiss-sized agenda is about ten questions a year.
       Madrid let 1% force a vote, and 2 of 25,418 proposals got there
       [royo/2020_decide-madrid]. A Swiss initiative needs about 1.8%
-      [swissvotes/2026_dataset]. Until 100 million terrans of voting age have joined, it is
+      [swissvotes/2026_dataset]. Until 100 million terrans of voting age have joined, 1% is
       fewer than a million signatures, so every petition has it (3.1).
 
   - id: petition-region-share
@@ -969,8 +969,8 @@ numbers:
     range: —
     why: >-
       One for each council, so neither can use up the other's. At least five of the seven
-      always remain, so suspension can't be used to empty the council. No precedent in the
-      research.
+      always remain, so suspension can't be used to empty the Council of Stewards. No
+      precedent in the research.
 
   # ---- Article 6: Emergencies --------------------------------------------------
 

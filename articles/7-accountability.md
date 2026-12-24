@@ -32,7 +32,7 @@ The Charter is enforced in the open, what was taken is reclaimed, and punishment
     - **After the rulings fall,** the Court may stop it again only if a majority of judges drawn the same way agree, and may ask them only once in [two years][rejected-wait].
 
     Other rules, emergency measures, and urgent acts have no such review.
-13. **The Court never judges its own case.** A case about who may sit on the Planetary Court, how its judges are chosen, or a review of its rulings (7.12) goes instead to [fifteen][review-judges] judges drawn as in 7.12. So does any claim that judges drawn this way were wrongly drawn.
+13. **The Court never judges its own case.** A case about who may sit on the Planetary Court, how its judges are chosen, or a review of its rulings (7.12) goes instead to [fifteen][review-judges] judges drawn as in 7.12. A claim that such judges were wrongly drawn goes to others drawn the same way.
     - **What they decide.** They settle which cases are theirs, and their decision is final. One such fifteen hears every claim about the same choice, draw, or review.
     - **What they may undo.** Only [two-thirds][review-share] of them may undo a choice, a draw, or a review, on a claim made within [30 days][claim-days] and for a breach of this Charter. It stands until they do, and none of them may take a seat that falls empty as a result.
     - **Changes to this Charter.** The Court's check of a proposed change is not such a case (V.4, V.5). A claim about the review of that change is, and goes to [31][change-judges] judges.

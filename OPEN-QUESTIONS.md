@@ -140,11 +140,11 @@ Whatever the choice, fix VIII.5, and hold keys on a k-of-n threshold with recove
 - **A privacy floor for any digital money.**
 - Avoid "terra" as a name.
 
-### 5. Leaving after stage three
+### 5. Leaving once stage three begins
 
 > Once nations are gone, may a community ever leave the Commonwealth, and on what terms?
 
-*Second draft: XII.8 adds a way out if safeguards fail. The people keep their floor rights, the community keeps its ceiling duties, and the Court keeps its authority over past acts (option B below). Leaving by choice after stage three is still open. Fourth draft: a community that leaves also stays bound by the ban on weapons of mass destruction (9.8).*
+*Second draft: XII.8 adds a way out if safeguards fail. The people keep their floor rights, the community keeps its ceiling duties, and the Court keeps its authority over past acts (option B below). Leaving by choice once stage three begins is still open. Fourth draft: a community that leaves also stays bound by the ban on weapons of mass destruction (9.8).*
 
 **What the research says**
 
@@ -280,8 +280,8 @@ B is the only exit option that directly answers the ceiling problem. It pairs wi
 - [ ] Who owes the floor before stage two? ([lineage](research/lineage.md)) *In part: the Commonwealth owes it from stage two (V.9 in the fourth draft). Who owes it until then is open.*
 - [ ] Who verifies that a joining nation has dismantled its weapons of mass destruction? The fifth draft allows ten years at most (9.2). The nuclear ban treaty's parties set ten years, extendable by five [sipri/2023_tpnw-first-msp]. ([commonwealth](research/commonwealth.md))
 - [x] Should leaving take a vote of the people, as joining now does (9.1 and 9.5)? *Settled in the fifth draft: a community, city or nation leaves by a free vote of its people and a year's notice.*
-- [ ] May a community that leaves after stage three raise an army? 9.8 holds it only to the ban on weapons of mass destruction.
-- [x] After stage three, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count? *Settled in the fifth draft: only terrans who have joined ever count (9.9).*
+- [ ] May a community that leaves under 9.8 raise an army? That clause holds it only to the ban on weapons of mass destruction.
+- [x] Once stage three begins, 9.9 no longer limits votes, draws and seats to terrans who have joined. Do the up to one in ten who never joined then vote, serve and count? *Settled in the fifth draft: only terrans who have joined ever count (9.9).*
 - [x] How can a captured majority of the Planetary Court be removed? *Settled in the seventh draft: it can't last. One or two seats open each year, and judges drawn by lot, not the Court, decide cases about who fills them (7.13). They must also agree before a judge is removed (7.2), and may review its rulings against an act or a change to the Charter (7.12).*
 - [x] What if a captured assembly rejects a petition that most terrans want? *Settled in the sixth draft: the petition goes on without it (3.10).*
 - [x] How many terrans must join before the founding? *Set at 200,000 in the sixth draft (9.11).*

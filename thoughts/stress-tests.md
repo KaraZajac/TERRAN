@@ -2,7 +2,7 @@
 
 *Stress tests of the third working draft · by Claude, 14 October 2026 · scenarios played against the text · where this reading and Kara's intent differ, hers governs*
 
-These tests play twelve scenarios against the third working draft. Each move cites the clause it relies on; where the text is silent, the silence is the finding. They walk the paths in the [threat model](../research/failure-modes.md) against the clauses as written, and flag findings that repeat one of the [pressure points](pressure-points.md). The [isonomy proposal](../proposals/isonomy.md) isn't adopted, so it appears only where it would help or hurt.
+These tests play twelve scenarios against the third working draft. Each move cites the clause it relies on; where the text is silent, the silence is the finding. They walk the paths in the [threat model](../research/failure-modes.md) against the clauses as written, and flag findings that repeat one of the [pressure points](pressure-points.md). The [isonomy proposal](../proposals/isonomy.md) wasn't part of that draft, so it appears only where it would help or hurt.
 
 **Outcomes.** *Holds*: settled as the Charter intends. *Bends*: settled late, at a cost, or only on a contestable reading. *Breaks*: a result the Charter's purpose forbids, or no lawful result.
 
